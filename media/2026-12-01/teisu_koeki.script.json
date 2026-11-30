@@ -1,0 +1,320 @@
+{
+ "direction": "1本目は国会の採決なので紫の pop で『定数削減法案 委員会で可決』を1コマ目に、morph で176→145の比例の議席と『比例復活を厳しく』、custom で賛成・反対の党を2枚のカードに並べて対立の構図を見せ、珊瑚『背景』・ミント『これからどうなる？』。2本目は白地の headline（ガベル）で切り替え、用語→morph（3000万円・1年以内は推定）→黄『私たちへの影響』。11/13の同じ話題（headline＋議席の帯）とは冒頭・並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.01 TUE",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "衆院定数削減法案、委員会で可決｜内部通報への報復に刑事罰",
+ "cover": {
+  "label": "政治｜社会　きょうの2本",
+  "title": "定数削減法案\n*委員会で可決*\n通報者を守る改正法も",
+  "sub": "参院で成立する？\n報復の解雇には刑事罰"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信／共同通信",
+   "bg": "violet",
+   "kicker": "衆院・政治改革特別委　11月30日",
+   "text": "定数削減法案\n *委員会で可決*",
+   "size": 118,
+   "icon": "vote",
+   "marquee": "定数",
+   "sub": "比例代表を31減らす法案",
+   "beats": [
+    {
+     "say": "衆議院の定数を削減する法案が、30日、特別委員会で可決されました。",
+     "reading": "しゅうぎいんの、ていすうを削減する法案が、さんじゅうにち、特別委員会で可決されました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信／共同通信",
+   "anchor_offset": 1,
+   "shots": [
+    {
+     "bg": "blue",
+     "icon": "dot",
+     "visual": "ripple",
+     "kicker": "比例代表は176議席から",
+     "number": 145,
+     "unit": "議席",
+     "big": "比例を\n *31減らす*"
+    },
+    {
+     "bg": "navy",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "あわせて",
+     "big": "比例での *復活* \nを厳しく"
+    }
+   ],
+   "beats": [
+    {
+     "say": "比例代表の議席を、176から145に減らす内容です。",
+     "reading": "ひれいだいひょうの議席を、ひゃくななじゅうろくから、ひゃくよんじゅうごに減らす内容です。"
+    },
+    {
+     "say": "比例復活の条件も厳しくします。",
+     "reading": "ひれいふっかつの条件も、厳しくします。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信／共同通信",
+   "title": "賛成と *反対*",
+   "html": "<div class=\"vcard\" style=\"top:470px\"><div class=\"vlab yes\">賛成</div><div class=\"vchips\">\n<span class=\"vchip y\" data-at=\"A0\">自民</span><span class=\"vchip y\" data-at=\"A1\">維新</span><span class=\"vchip y\" data-at=\"A2\">国民民主</span></div></div>\n<div class=\"vcard\" style=\"top:700px\"><div class=\"vlab no\">反対</div><div class=\"vchips\">\n<span class=\"vchip n\" data-at=\"B0\">公明</span><span class=\"vchip n\" data-at=\"B1\">参政</span><span class=\"vchip n\" data-at=\"B2\">共産</span><span class=\"vchip m\" data-at=\"B3\">など</span></div></div>\n<div class=\"vnote\" data-at=\"C0\"><span class=\"vic\">{{picto:people:84:5.1}}</span><span>多様な民意が<br><b>反映されにくくなる</b></span></div>",
+   "css": ".vcard{position:absolute;left:96px;right:150px;height:214px;background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(14,30,70,.10);padding:24px 36px;box-sizing:border-box}\n.vlab{display:inline-block;font-size:36px;font-weight:900;color:#fff;border-radius:999px;padding:8px 28px;margin-bottom:14px}\n.vlab.yes{background:var(--blue)}.vlab.no{background:#5B6680}\n.vchips{display:flex;gap:18px}\n.vchip{font-size:46px;font-weight:900;padding:4px 24px;border-radius:18px;opacity:0}\n.vchip.y{background:var(--pale);color:var(--blue)}.vchip.n{background:#EEF1F6;color:#26324A}.vchip.m{color:var(--sub);font-weight:700;font-size:42px;padding:12px 6px}\n.vnote{position:absolute;left:96px;right:150px;top:930px;display:flex;align-items:center;gap:24px;font-size:44px;line-height:1.3;color:#26324A;opacity:0}\n.vnote b{color:#E8831C;font-weight:900}\n.vic{width:96px;height:96px;flex:none;display:flex;align-items:center;justify-content:center}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={A0:__B[0]+0.25,A1:__B[0]+0.55,A2:__B[0]+0.85,B0:__B[0]+1.9,B1:__B[0]+2.15,B2:__B[0]+2.4,B3:__B[0]+2.65,C0:__B[1]+0.2};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const u=ez((t-T[e.dataset.at])/0.3);e.style.opacity=u.toFixed(3);e.style.transform='translateY('+(24*(1-u)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "自民・維新・国民民主が賛成し、公明党や共産党などは反対しました。",
+     "reading": "じみん、いしん、こくみんみんしゅが賛成し、こうめいとうや、きょうさんとうなどは、反対しました。"
+    },
+    {
+     "say": "反対の党は、民意が反映されにくくなると訴えます。",
+     "reading": "反対の党は、みんいが反映されにくくなると、訴えます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信／共同通信",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "自民党は2月の衆院選で定数の削減を公約に掲げていました。",
+     "reading": "じみんとうは、にがつの、しゅういんせんで、ていすうの削減を、こうやくに掲げていました。",
+     "kw": [
+      "自民党は2月の衆院選で",
+      {
+       "t": "定数の *削減* を",
+       "icon": "vote"
+      },
+      "公約に掲げていました"
+     ]
+    },
+    {
+     "say": "31減は人口減少の推計をもとにした折衷案です。",
+     "reading": "さんじゅういちげんは、人口減少の推計をもとにした、せっちゅうあんです。",
+     "kw": [
+      {
+       "t": "31減は *人口減少* の",
+       "icon": "people"
+      },
+      "推計をもとにした折衷案です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信／共同通信",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "法案はきょう衆議院を通過する見通しです。",
+     "reading": "法案は、きょう、しゅうぎいんを通過する見通しです。",
+     "kw": [
+      {
+       "t": "きょう *衆議院* を通過",
+       "icon": "gov"
+      },
+      "する見通しです"
+     ]
+    },
+    {
+     "say": "ただ参議院での成立は不透明です。",
+     "reading": "ただ、さんぎいんでの成立は、ふとうめいです。",
+     "kw": [
+      "ただ参議院での",
+      {
+       "t": " *成立* は不透明です",
+       "icon": "alert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "story": 2,
+   "section": "社会｜働き方",
+   "source": "NHK",
+   "open": true,
+   "icon": "gavel",
+   "eyebrow": "2本目｜改正法が施行",
+   "eyebrow_sub": "12月1日",
+   "text": "内部通報の報復に\n *刑事罰*",
+   "size": 112,
+   "sub": "改正公益通報者保護法",
+   "beats": [
+    {
+     "say": "2本目です。内部通報した人を解雇した会社などに、刑事罰を科す改正法が、きょう施行されました。",
+     "reading": "にほんめです。ないぶつうほうした人を解雇した会社などに、けいじばつを科す改正法が、きょう施行されました。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "社会｜働き方",
+   "source": "NHK",
+   "term": "公益通報",
+   "reading": "こうえきつうほう",
+   "eyebrow": "今日の用語",
+   "definition": "働く人が、勤め先の法令違反などを、社内の窓口や行政機関などに知らせること。",
+   "icon": "doc",
+   "beats": [
+    {
+     "say": "公益通報は、勤め先の不正を、社内の窓口や役所などに知らせることです。",
+     "reading": "こうえきつうほうは、勤め先の不正を、社内の窓口や、役所などに知らせることです。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "社会｜働き方",
+   "source": "NHK",
+   "anchor_offset": 2,
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "会社などへの罰金",
+     "number": 3000,
+     "unit": "万円",
+     "big": "法人への\n *罰金* の上限"
+    },
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "icon2": "lock",
+     "icon2_at": 0.6,
+     "visual": "ripple",
+     "kicker": "通報から1年以内の解雇は",
+     "big": "通報が理由と\n *推定*"
+    }
+   ],
+   "beats": [
+    {
+     "say": "通報を理由に解雇などをすると、会社には最大3000万円の罰金です。",
+     "reading": "通報を理由に、解雇などをすると、会社には、最大さんぜんまんえんの罰金です。"
+    },
+    {
+     "say": "通報から1年以内の解雇などは、通報が理由だと推定されます。",
+     "reading": "通報から、いちねんいないの解雇などは、通報が理由だと、すいていされます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "社会｜働き方",
+   "source": "NHK",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "フリーランスも新たに保護の対象になりました。",
+     "reading": "フリーランスも、新たに保護の対象になりました。",
+     "kw": [
+      "フリーランスも新たに",
+      {
+       "t": " *保護* の対象に",
+       "icon": "person"
+      }
+     ]
+    },
+    {
+     "say": "通報者探しも正当な理由がなければ禁止です。",
+     "reading": "つうほうしゃさがしも、正当な理由がなければ、禁止です。",
+     "kw": [
+      {
+       "t": " *通報者探し* も",
+       "icon": "alert"
+      },
+      "正当な理由がなければ禁止です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "時事通信／共同通信／NHK",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "定数削減",
+     "state": "比例31減を委員会で可決",
+     "icon": "vote"
+    },
+    {
+     "label": "公益通報",
+     "state": "報復に刑事罰",
+     "icon": "doc"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを押さえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
