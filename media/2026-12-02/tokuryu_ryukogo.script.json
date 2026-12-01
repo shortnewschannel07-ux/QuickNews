@@ -1,0 +1,278 @@
+{
+ "direction": "1本目は治安の法案なので青の pop で『トクリュウ対策法案 委員会で可決』を1コマ目に、すぐ用語でトクリュウを説明し、custom で『裁判官の許可→端末に接続→必要な情報だけ』の3段の手順を縦に積んで仕組みを見せ、珊瑚『なぜ大事？』（被害防止と通信の秘密）・ミント『これからどうなる？』。2本目は流行語大賞を navy→white の morph で切り替え、紫『背景』で大逆転、橙『時事の言葉も』。前日（紫 pop→morph→賛否カード）とは冒頭色・並び・custom の形を変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.02 WED",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "トクリュウ対策法案、参院委で可決｜流行語大賞は「りくりゅう」",
+ "cover": {
+  "label": "政治｜暮らし　きょうの2本",
+  "title": "トクリュウ対策法案\n*参院委で可決*\n流行語大賞も",
+  "sub": "警察がスマホを遠隔で調査へ\n年間大賞は「りくりゅう」"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜治安",
+   "source": "NHK ほか",
+   "bg": "blue",
+   "kicker": "参院・内閣委員会　12月1日",
+   "text": "トクリュウ\n対策法案が\n *委員会で可決*",
+   "size": 116,
+   "icon": "phone",
+   "marquee": "トクリュウ",
+   "sub": "スマホの中身を遠隔で調べる",
+   "beats": [
+    {
+     "say": "トクリュウ対策で、警察がスマホの中身を遠隔で調べられるようにする法案が、1日、参議院の委員会で可決されました。",
+     "reading": "トクリュウ対策で、警察が、スマホの中身を、えんかくで調べられるようにする法案が、ついたち、さんぎいんの、委員会で可決されました。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜治安",
+   "source": "NHK ほか",
+   "term": "匿流",
+   "reading": "とくりゅう＝匿名・流動型犯罪グループ",
+   "eyebrow": "今日の用語",
+   "definition": "SNSで集まり、入れ替わりながら詐欺や強盗を繰り返す集団。",
+   "icon": "people",
+   "beats": [
+    {
+     "say": "トクリュウは、SNSなどで集まる、匿名・流動型犯罪グループの略です。",
+     "reading": "トクリュウは、エスエヌエスなどで集まる、とくめい、りゅうどうがた、はんざいグループの、りゃくです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜治安",
+   "source": "NHK ほか",
+   "title": "どう *調べる？*",
+   "html": "<div class=\"stp\" data-at=\"A0\" style=\"top:450px\"><div class=\"sn\">1</div><div class=\"si\">{{picto:gavel:88:0.6}}</div><div class=\"st\"><small>事前に</small><b>裁判官の許可</b></div></div>\n<div class=\"arw\" data-at=\"A1\" style=\"top:610px\"></div>\n<div class=\"stp\" data-at=\"A1\" style=\"top:640px\"><div class=\"sn\">2</div><div class=\"si\">{{picto:phone:88:2.4}}</div><div class=\"st\"><small>犯人の端末に</small><b>回線ごしに接続</b></div></div>\n<div class=\"arw\" data-at=\"B0\" style=\"top:800px\"></div>\n<div class=\"stp last\" data-at=\"B0\" style=\"top:830px\"><div class=\"sn\">3</div><div class=\"si\">{{picto:key:88:4.6}}</div><div class=\"st\"><small>被害を防ぐ情報だけ</small><b>名前・住所など</b></div></div>",
+   "css": ".stp{position:absolute;left:96px;right:150px;height:150px;background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(14,30,70,.10);display:flex;align-items:center;gap:26px;padding:0 34px;box-sizing:border-box;opacity:0}\n.stp.last{background:var(--pale);border:4px solid var(--blue)}.stp.last .st b{color:var(--blue)}\n.sn{width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;font-size:38px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none}\n.si{width:96px;height:96px;flex:none;display:flex;align-items:center;justify-content:center}\n.st{display:flex;flex-direction:column}.st small{font-size:36px;color:#5B6680;font-weight:700}.st b{font-size:54px;color:#14213D;font-weight:900;line-height:1.2}\n.arw{position:absolute;left:150px;width:0;height:0;border-left:22px solid transparent;border-right:22px solid transparent;border-top:30px solid #E8831C;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={A0:__B[0]+0.6,A1:__B[0]+2.2,B0:__B[1]+0.3};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const u=ez((t-T[e.dataset.at])/0.35);e.style.opacity=u.toFixed(3);e.style.transform='translateY('+(28*(1-u)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "事前に裁判官の許可を得て、犯人の端末に回線ごしに接続します。",
+     "reading": "じぜんに、さいばんかんの許可を得て、犯人の、たんまつに、かいせんごしに接続します。"
+    },
+    {
+     "say": "狙われている人の名前や住所など、被害を防ぐための情報だけを取り出します。",
+     "reading": "狙われている人の、名前や住所など、被害を防ぐための情報だけを、取り出します。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜治安",
+   "source": "NHK ほか",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "捜査ではなく、被害を防ぐための新しい仕組みです。",
+     "reading": "そうさではなく、被害を防ぐための、新しい仕組みです。",
+     "kw": [
+      "捜査ではなく",
+      {
+       "t": " *被害を防ぐ* ための",
+       "icon": "alert"
+      },
+      "新しい仕組みです"
+     ]
+    },
+    {
+     "say": "一方で、通信の秘密やプライバシーが脅かされるという懸念もあります。",
+     "reading": "いっぽうで、つうしんのひみつや、プライバシーが、おびやかされるという、けねんもあります。",
+     "kw": [
+      {
+       "t": "一方で *通信の秘密* や",
+       "icon": "phone"
+      },
+      "プライバシーが脅かされる",
+      "という懸念も"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜治安",
+   "source": "NHK ほか",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "参議院の本会議で可決されれば、成立します。",
+     "reading": "さんぎいんの、ほんかいぎで可決されれば、成立します。",
+     "kw": [
+      {
+       "t": "参議院の *本会議* で",
+       "icon": "gov"
+      },
+      "可決されれば成立します"
+     ]
+    },
+    {
+     "say": "施行は、公布から6カ月以内の予定です。",
+     "reading": "せこうは、こうふから、ろっかげついないの予定です。",
+     "kw": [
+      {
+       "t": " *施行* は",
+       "icon": "calendar"
+      },
+      "公布から6カ月以内の予定です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜話題",
+   "source": "NHK／自由国民社",
+   "anchor_offset": 2,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "bubble",
+     "visual": "ripple",
+     "kicker": "2本目｜新語・流行語大賞",
+     "big": "年間大賞は\n *りくりゅう*"
+    },
+    {
+     "bg": "white",
+     "icon": "dot",
+     "icon2": "globe",
+     "icon2_at": 0.5,
+     "visual": "records",
+     "kicker": "ミラノ・コルティナ五輪",
+     "big": "ペアで\n *金メダル*"
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目です。今年の新語・流行語大賞は、りくりゅう、に決まりました。",
+     "reading": "にほんめです。ことしの、しんご、りゅうこうご大賞は、りくりゅう、に決まりました。"
+    },
+    {
+     "say": "フィギュアスケートのペアで金メダルを取った、三浦璃来さんと木原龍一さんのことです。",
+     "reading": "フィギュアスケートのペアで、金メダルを取った、みうらりくさんと、きはらりゅういちさんのことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜話題",
+   "source": "NHK／自由国民社",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "ショートプログラム5位から、フリーで世界歴代1位を出す大逆転でした。",
+     "reading": "ショートプログラムごいから、フリーで、せかいれきだいいちいを出す、だいぎゃくてんでした。",
+     "kw": [
+      "ショートプログラム5位から",
+      {
+       "t": "フリーで *世界歴代1位*",
+       "icon": "up"
+      },
+      "を出す大逆転でした"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜話題",
+   "source": "NHK／自由国民社",
+   "label": "時事の言葉も",
+   "label_icon": "key",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "トップテンには、消費税1％やナフサなど、政治や国際情勢の言葉も入りました。",
+     "reading": "トップテンには、しょうひぜいいちパーセントや、ナフサなど、政治や、こくさいじょうせいの言葉も入りました。",
+     "kw": [
+      "トップテンには",
+      {
+       "t": " *消費税1％* やナフサなど",
+       "icon": "yen"
+      },
+      "政治や国際情勢の言葉も"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK ほか",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "トクリュウ",
+     "state": "遠隔調査の法案が参院委で可決",
+     "icon": "phone"
+    },
+    {
+     "label": "流行語大賞",
+     "state": "大賞は「りくりゅう」",
+     "icon": "key"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを押さえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
