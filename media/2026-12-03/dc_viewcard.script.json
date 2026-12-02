@@ -1,0 +1,256 @@
+{
+ "direction": "1本目は経済の政策なので sun（黄）の pop で『データセンターに優先地域』を1コマ目に出し、用語のあと custom で『発電所・変電所 →（点線）→ データセンター』を左右に置き、下に『優先誘導エリア』の帯と相談窓口が入る横の図で仕組みを見せ、紫『なぜ大事？』・ミント『これからどうなる？』。2本目は個人情報の漏えいを navy（鍵）→ white（カード）の morph で切り替え、珊瑚『気をつけること』で行動につなげる。前日（青 pop→用語→縦3段の手順）・前々日（紫 pop）と冒頭の色と custom の形を変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.03 THU",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "データセンターに「優先地域」｜ビューカード、個人情報4838件漏えい",
+ "cover": {
+  "label": "経済｜暮らし　きょうの2本",
+  "title": "データセンターに\n*優先地域*\nカード会員情報も漏えい",
+  "sub": "電力の近くにAIの施設を誘導へ\nビューカード、4838件が流出"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜AI・電力",
+   "source": "NHK ほか",
+   "bg": "sun",
+   "kicker": "GX実行会議　12月2日",
+   "text": "データセンター\nに *優先地域*",
+   "size": 118,
+   "icon": "chip",
+   "marquee": "データセンター",
+   "sub": "電力を早く届けられる場所へ誘導",
+   "beats": [
+    {
+     "say": "政府は2日、AI向けのデータセンターの建設を急ぐため、電力を早く届けられる、優先誘導エリアをつくる方針を示しました。",
+     "reading": "政府は、ふつか、エーアイむけの、データセンターの建設を急ぐため、電力を早く届けられる、ゆうせんゆうどうエリアを、つくる方針を示しました。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜AI・電力",
+   "source": "NHK ほか",
+   "term": "データセンター",
+   "reading": "",
+   "eyebrow": "今日の用語",
+   "definition": "たくさんのサーバーを置き、データの保存や計算をする施設。AIにも欠かせない。",
+   "icon": "chip",
+   "beats": [
+    {
+     "say": "データセンターは、たくさんのサーバーを置いて、データの保存や計算をする施設のことです。",
+     "reading": "データセンターは、たくさんのサーバーを置いて、データのほぞんや、けいさんをする、しせつのことです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜AI・電力",
+   "source": "共同通信 ほか",
+   "title": "どう *進める？*",
+   "html": "<div class=\"bx\" data-at=\"L\" style=\"left:96px\"><div class=\"bi\">{{picto:bolt:96:0.4}}</div><small>電力に余裕</small><b>発電所・<br>変電所</b></div>\n<div class=\"ln\" data-at=\"LN\"></div>\n<div class=\"bx dc\" data-at=\"R\" style=\"left:644px\"><div class=\"bi\">{{picto:chip:96:2.0}}</div><small>近くに建設</small><b>データ<br>センター</b></div>\n<div class=\"ar\" data-at=\"AREA\"><small>政府が選ぶ</small><b>優先誘導エリア</b><span>大きな電力を早く使える</span></div>\n<div class=\"dk\" data-at=\"DESK\"><div class=\"di\">{{picto:doc:72:0}}</div><div><small>相談窓口</small><b>建てやすい場所を紹介</b></div></div>",
+   "css": ".bx{position:absolute;top:470px;width:340px;height:240px;background:#fff;border-radius:30px;box-shadow:0 10px 40px rgba(14,30,70,.10);display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;opacity:0}\n.bx.dc{border:4px solid var(--blue)}\n.bi{width:104px;height:104px;display:flex;align-items:center;justify-content:center}\n.bx small{font-size:32px;color:#5B6680;font-weight:700;margin-top:2px}\n.bx b{font-size:44px;color:#14213D;font-weight:900;line-height:1.15;text-align:center}\n.bx.dc b{color:var(--blue)}\n.ln{position:absolute;top:590px;left:446px;width:188px;height:0;border-top:8px dashed #E8831C;transform-origin:left center;transform:scaleX(0)}\n.ar{position:absolute;top:735px;left:96px;right:96px;height:170px;background:var(--pale);border:4px solid var(--blue);border-radius:30px;display:flex;flex-direction:column;justify-content:center;padding:0 44px;box-sizing:border-box;opacity:0}\n.ar small{font-size:32px;color:#5B6680;font-weight:700}\n.ar b{font-size:62px;color:var(--blue);font-weight:900;line-height:1.2}\n.ar span{font-size:36px;color:#14213D;font-weight:700}\n.dk{position:absolute;top:925px;left:96px;right:96px;height:120px;background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(14,30,70,.10);display:flex;align-items:center;gap:28px;padding:0 40px;box-sizing:border-box;opacity:0}\n.di{width:80px;height:80px;flex:none;display:flex;align-items:center;justify-content:center}\n.dk small{display:block;font-size:30px;color:#5B6680;font-weight:700}\n.dk b{font-size:46px;color:#14213D;font-weight:900}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={L:__B[0]+0.3,LN:__B[0]+1.3,R:__B[0]+1.8,AREA:__B[0]+2.8,DESK:__B[1]+0.3};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const u=ez((t-T[e.dataset.at])/0.4);if(e.classList.contains('ln')){e.style.transform='scaleX('+u.toFixed(3)+')';}else{e.style.opacity=u.toFixed(3);e.style.transform='translateY('+(28*(1-u)).toFixed(1)+'px)';}});});",
+   "beats": [
+    {
+     "say": "送電網に余裕がある、発電所や変電所の近くを、優先誘導エリアに選びます。",
+     "reading": "そうでんもうに、よゆうがある、はつでんしょや、へんでんしょの近くを、ゆうせんゆうどうエリアに選びます。"
+    },
+    {
+     "say": "相談窓口も設けて、電力をすぐ確保できる場所へ、事業者を案内します。",
+     "reading": "そうだんまどぐちも設けて、電力をすぐ確保できる場所へ、じぎょうしゃを、あんないします。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜AI・電力",
+   "source": "共同通信 ほか",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "AIの普及で、今後5年で10ギガワットを超える、投資の需要が見込まれています。",
+     "reading": "エーアイの普及で、こんご、ごねんで、じゅうギガワットを超える、とうしの、じゅようが、見込まれています。",
+     "kw": [
+      "AIの普及で",
+      {
+       "t": "今後5年で *10ギガワット* を超える",
+       "icon": "bolt"
+      },
+      "投資の需要が見込まれています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜AI・電力",
+   "source": "共同通信 ほか",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "条件付きで、送電網に優先してつなぐ仕組みも検討します。",
+     "reading": "じょうけんつきで、そうでんもうに、ゆうせんして、つなぐ仕組みも、けんとうします。",
+     "kw": [
+      "条件付きで",
+      {
+       "t": "送電網に *優先して* つなぐ",
+       "icon": "key"
+      },
+      "仕組みも検討します"
+     ]
+    },
+    {
+     "say": "中東情勢の悪化を受けたエネルギー対策として、年内にまとめる戦略に盛り込みます。",
+     "reading": "ちゅうとうじょうせいの、あっかを受けた、エネルギーたいさくとして、ねんないにまとめる、せんりゃくに、もりこみます。",
+     "kw": [
+      "中東情勢の悪化を受けた",
+      "エネルギー対策として",
+      {
+       "t": " *年内* にまとめる戦略に",
+       "icon": "calendar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜情報漏えい",
+   "source": "NHK ほか",
+   "anchor_offset": 2,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "lock",
+     "visual": "records",
+     "kicker": "2本目｜ビューカード",
+     "big": "個人情報\n *4838件* 漏えい"
+    },
+    {
+     "bg": "white",
+     "icon": "dot",
+     "icon2": "card",
+     "icon2_at": 0.5,
+     "visual": "cards",
+     "kicker": "会員サイトに不正アクセス",
+     "big": "サイトと\nアプリを *停止*"
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目です。JR東日本の子会社、ビューカードの会員サイトが不正アクセスを受け、個人情報4838件が漏えいしました。",
+     "reading": "にほんめです。ジェイアールひがしにほんの、こがいしゃ、ビューカードの会員サイトが、ふせいアクセスを受け、こじんじょうほう、よんせんはっぴゃくさんじゅうはっけんが、ろうえいしました。"
+    },
+    {
+     "say": "漏れたのは氏名や住所、電話番号などで、会員サイトとアプリを止めています。",
+     "reading": "もれたのは、しめいや、じゅうしょ、でんわばんごうなどで、会員サイトと、アプリを止めています。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜情報漏えい",
+   "source": "NHK ほか",
+   "label": "気をつけること",
+   "label_icon": "phone",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "カード番号の漏えいは、確認されていないということです。",
+     "reading": "カードばんごうの、ろうえいは、確認されていないということです。",
+     "kw": [
+      {
+       "t": " *カード番号* の漏えいは",
+       "icon": "card"
+      },
+      "確認されていないということです"
+     ]
+    },
+    {
+     "say": "ただ、ビューカードを装った電話やSMSには、注意しましょう。",
+     "reading": "ただ、ビューカードを、よそおった、でんわや、エスエムエスには、注意しましょう。",
+     "kw": [
+      "ビューカードを装った",
+      {
+       "t": " *電話やSMS* には",
+       "icon": "phone"
+      },
+      "注意しましょう"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK ほか",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "データセンター",
+     "state": "電力の近くに優先地域",
+     "icon": "key"
+    },
+    {
+     "label": "ビューカード",
+     "state": "4838件が漏えい",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを押さえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
