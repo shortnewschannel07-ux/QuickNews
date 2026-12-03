@@ -1,0 +1,276 @@
+{
+ "direction": "1本目は経済なのでオレンジの pop で『春闘の賃上げ 6%中心に』を1コマ目に出し、custom で『定期昇給 ＋ ベースアップ ＝ 6%中心・5%以上』を縦に積む式で中身を見せてから用語（ベア）、紫『背景』・ミント『これからどうなる？』。2本目は暮らしの話題として headline（home）で入り、white（書類カード）→ navy（広がり）の morph で仕組み、青『私たちへの影響』で締める。前日（黄 pop→用語→横並びの custom）・前々日（青 pop）と冒頭の色と custom の形（横→縦の式）を変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.04 FRI",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "春闘の賃上げ「6%中心」に｜出産費用は全国一律へ",
+ "cover": {
+  "label": "経済｜暮らし　きょうの2本",
+  "title": "春闘の賃上げ\n*6%中心*\n出産費用は全国一律へ",
+  "sub": "連合が来年の要求方針を決定\n出産無償化の素案も明らかに"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜賃金",
+   "source": "NHK・共同通信",
+   "bg": "orange",
+   "kicker": "連合・12月2日",
+   "text": "春闘の賃上げ\n *6%中心* に",
+   "size": 118,
+   "icon": "up",
+   "marquee": "賃上げ",
+   "sub": "5%以上を求める方針を決定",
+   "beats": [
+    {
+     "say": "連合は2日、来年の春闘で、6%を中心に、5%以上の賃上げを求める方針を決めました。",
+     "reading": "れんごうは、ふつか、らいねんの、しゅんとうで、ろくパーセントを中心に、ごパーセントいじょうの、ちんあげを求める方針を決めました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜賃金",
+   "source": "共同通信",
+   "title": "6%の *中身* は？",
+   "html": "<div class=\"rw\" data-at=\"A\" style=\"top:460px\"><div class=\"ri\">{{picto:calendar:84:0.3}}</div><div><small>年齢などで上がる</small><b>定期昇給</b></div></div>\n<div class=\"op\" data-at=\"P\" style=\"top:578px\">＋</div>\n<div class=\"rw\" data-at=\"B\" style=\"top:631px\"><div class=\"ri\">{{picto:up:84:1.2}}</div><div><small>基本給の底上げ</small><b>ベースアップ</b></div></div>\n<div class=\"op\" data-at=\"E\" style=\"top:749px\">＝</div>\n<div class=\"rs\" data-at=\"R\"><small>来年の要求</small><b>6%中心・5%以上</b></div>\n<div class=\"sm\" data-at=\"S\"><span>中小企業の労組は</span><b>6%以上</b></div>",
+   "css": ".rw{position:absolute;left:96px;right:96px;height:115px;background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(14,30,70,.10);display:flex;align-items:center;gap:30px;padding:0 44px;box-sizing:border-box;opacity:0}\n.ri{width:92px;height:92px;flex:none;display:flex;align-items:center;justify-content:center}\n.rw small{display:block;font-size:30px;color:#5B6680;font-weight:700}\n.rw b{font-size:52px;color:#14213D;font-weight:900;line-height:1.15}\n.op{position:absolute;left:0;right:0;text-align:center;font-size:56px;font-weight:900;color:#E8831C;line-height:50px;opacity:0}\n.rs{position:absolute;top:802px;left:96px;right:96px;height:130px;background:var(--pale);border:4px solid var(--blue);border-radius:30px;display:flex;flex-direction:column;justify-content:center;padding:0 44px;box-sizing:border-box;opacity:0}\n.rs small{font-size:30px;color:#5B6680;font-weight:700}\n.rs b{font-size:64px;color:var(--blue);font-weight:900;line-height:1.15}\n.sm{position:absolute;top:947px;left:96px;right:96px;height:85px;display:flex;align-items:center;gap:24px;padding:0 44px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 10px 40px rgba(14,30,70,.10);opacity:0}\n.sm span{font-size:40px;color:#14213D;font-weight:700}\n.sm b{font-size:54px;color:#E8831C;font-weight:900}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={A:__B[0]+0.3,P:__B[0]+1.0,B:__B[0]+1.4,E:__B[0]+2.4,R:__B[0]+2.8,S:__B[1]+0.4};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const u=ez((t-T[e.dataset.at])/0.4);e.style.opacity=u.toFixed(3);e.style.transform='translateY('+(28*(1-u)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "これは、定期昇給と、基本給を底上げするベースアップを、合わせた数字です。",
+     "reading": "これは、ていきしょうきゅうと、きほんきゅうを、そこあげする、ベースアップを、あわせた数字です。"
+    },
+    {
+     "say": "中小企業の労組は、別に6%以上を掲げます。",
+     "reading": "ちゅうしょうきぎょうの、ろうそは、べつに、ろくパーセントいじょうを、かかげます。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜賃金",
+   "source": "共同通信",
+   "term": "ベースアップ",
+   "reading": "",
+   "eyebrow": "今日の用語",
+   "definition": "年齢や勤続年数による昇給とは別に、基本給の水準そのものを引き上げること。略して「ベア」。",
+   "icon": "yen",
+   "beats": [
+    {
+     "say": "ベースアップは、基本給の水準そのものを引き上げることです。",
+     "reading": "ベースアップは、きほんきゅうの、すいじゅんそのものを、ひきあげることです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜賃金",
+   "source": "共同通信",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "賃上げ5%以上は、3年連続で達成され、実質賃金もプラスに転じました。",
+     "reading": "ちんあげ、ごパーセントいじょうは、さんねんれんぞくで、たっせいされ、じっしつちんぎんも、プラスに転じました。",
+     "kw": [
+      "賃上げ5%以上は",
+      {
+       "t": " *3年連続* で達成され",
+       "icon": "up"
+      },
+      "実質賃金もプラスに"
+     ]
+    },
+    {
+     "say": "それでも、暮らしが良くなったと感じる人は少ないとして、目標を上げました。",
+     "reading": "それでも、くらしが、よくなったと、かんじる人は、すくないとして、もくひょうを、あげました。",
+     "kw": [
+      "暮らしが良くなったと",
+      {
+       "t": "感じる人は *少ない* として",
+       "icon": "people"
+      },
+      "目標を上げました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜賃金",
+   "source": "NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "ただ企業からは、これ以上は難しいという、賃上げ疲れの声も出ています。",
+     "reading": "ただ、きぎょうからは、これいじょうは、むずかしいという、ちんあげづかれの、こえも出ています。",
+     "kw": [
+      "ただ企業からは",
+      "これ以上は難しいという",
+      {
+       "t": " *賃上げ疲れ* の声も",
+       "icon": "factory"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "story": 2,
+   "section": "暮らし｜出産",
+   "source": "NHK",
+   "open": true,
+   "icon": "home",
+   "eyebrow": "2本目｜出産の無償化",
+   "eyebrow_sub": "論点の素案",
+   "text": "出産費用は\n *全国一律* に",
+   "size": 112,
+   "sub": "厚生労働省の検討会が素案",
+   "beats": [
+    {
+     "say": "2本目です。出産費用の無償化に向けた、国の検討会の素案が明らかになりました。",
+     "reading": "にほんめです。しゅっさんひようの、むしょうかに向けた、くにの、けんとうかいの、そあんが、あきらかになりました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜出産",
+   "source": "NHK・共同通信",
+   "anchor_offset": 1,
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "dot",
+     "icon2": "card",
+     "icon2_at": 0.5,
+     "visual": "cards",
+     "kicker": "公的医療保険から給付",
+     "big": "基本単価は\n *全国一律*"
+    },
+    {
+     "bg": "navy",
+     "icon": "chart",
+     "visual": "ripple",
+     "kicker": "緊急の処置ができる病院など",
+     "big": "費用を\n *上乗せ*"
+    }
+   ],
+   "beats": [
+    {
+     "say": "正常な出産の基本単価は、全国一律のルールで決め、全額を公的医療保険で賄います。",
+     "reading": "せいじょうな、しゅっさんの、きほんたんかは、ぜんこくいちりつの、ルールで決め、ぜんがくを、こうてきいりょうほけんで、まかないます。"
+    },
+    {
+     "say": "緊急の処置ができる病院などには、上乗せする方向です。",
+     "reading": "きんきゅうの、しょちができる、びょういんなどには、うわのせする、ほうこうです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜出産",
+   "source": "共同通信",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "ねらいは、出産する人の経済的な負担を、軽くすることです。",
+     "reading": "ねらいは、しゅっさんする人の、けいざいてきな、ふたんを、かるくすることです。",
+     "kw": [
+      "ねらいは",
+      {
+       "t": "出産する人の *経済的な負担* を",
+       "icon": "home"
+      },
+      "軽くすることです"
+     ]
+    },
+    {
+     "say": "上乗せする病院の基準は年内にまとめ、2028年6月までの開始をめざします。",
+     "reading": "うわのせする、びょういんの、きじゅんは、ねんないに、まとめ、にせんにじゅうはちねん、ろくがつまでの、かいしを、めざします。",
+     "kw": [
+      "上乗せする病院の基準は",
+      {
+       "t": " *年内* にまとめ",
+       "icon": "calendar"
+      },
+      "2028年6月までの開始を"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・共同通信",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "春闘",
+     "state": "連合が6%中心を要求へ",
+     "icon": "key"
+    },
+    {
+     "label": "出産費用",
+     "state": "基本単価は全国一律に",
+     "icon": "home"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを押さえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
