@@ -1,0 +1,303 @@
+{
+ "direction": "1本目は予算の方針なので紺の pop で『来年度予算の基本方針 決定』を1コマ目に出し、すぐ custom の天びん（強い経済⇔財政の持続が水平に釣り合う）で『両立』を見せ、紫『お金はどこから？』→用語（租特）を後半に→珊瑚『これからどうなる？』。2本目は暮らしの疑問の headline（car）から、custom の時間軸（0〜4時の灰色の帯→22〜翌5時の青い帯が伸びる）で変更点を見せ、ミント『何が変わる？』・橙『私たちへの影響』。前4日の pop→用語/縦積み・2本目 morph の並びを避け、天びん・時間軸という新しい形にした。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.05 SAT",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "来年度予算の基本方針を決定｜高速の深夜割引、2月に変更",
+ "cover": {
+  "label": "政治｜暮らし　きょうの2本",
+  "title": "来年度予算の\n*基本方針*決定\n深夜割引も変わる",
+  "sub": "強い経済と財政の両立へ\n高速は2月4日から新ルール"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜予算",
+   "source": "共同通信",
+   "bg": "navy",
+   "kicker": "政府・12月4日",
+   "text": "来年度予算の\n *基本方針* 決定",
+   "size": 116,
+   "icon": "gov",
+   "marquee": "予算",
+   "sub": "2027年度の予算づくりの方針を閣議決定",
+   "beats": [
+    {
+     "say": "政府は4日、来年度の予算づくりの基本方針を、閣議決定しました。",
+     "reading": "せいふは、よっか、らいねんどの、よさんづくりの、きほんほうしんを、かくぎけっていしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜予算",
+   "source": "共同通信・デイリー",
+   "title": "めざすのは *両立*",
+   "html": "<div class=\"bal\"><div class=\"bm\" id=\"bm\"></div>\n<div class=\"fu\"></div>\n<div class=\"pn\" id=\"pl\"><div class=\"pi\">{{picto:up:76:0.3}}</div><b>強い経済</b></div>\n<div class=\"pn\" id=\"pr\"><div class=\"pi\">{{picto:yen:76:0.6}}</div><b>財政の持続</b></div></div>\n<div class=\"rs\" data-at=\"R\"><small>2027年度予算の方針</small><b>両立をめざす</b></div>\n<div class=\"ch\" data-at=\"C1\" style=\"left:96px\">必要十分な規模</div>\n<div class=\"ch\" data-at=\"C2\" style=\"left:552px\">市場の信認</div>",
+   "css": ".bal{position:absolute;left:0;top:600px;width:1080px;height:310px}\n.bm{position:absolute;left:150px;width:780px;top:208px;height:14px;border-radius:7px;background:#14213D;transform-origin:50% 50%}\n.fu{position:absolute;left:490px;top:222px;width:0;height:0;border-left:50px solid transparent;border-right:50px solid transparent;border-bottom:86px solid #1F5BD8}\n.pn{position:absolute;width:370px;height:150px;background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(14,30,70,.12);display:flex;align-items:center;gap:20px;padding:0 30px;box-sizing:border-box}\n.pi{width:80px;height:80px;flex:none;display:flex;align-items:center;justify-content:center}\n.pn b{white-space:nowrap;font-size:44px;font-weight:900;color:#14213D}\n.rs{position:absolute;top:950px;left:96px;right:96px;height:120px;background:var(--pale);border:4px solid var(--blue);border-radius:30px;display:flex;flex-direction:column;justify-content:center;padding:0 44px;box-sizing:border-box;opacity:0}\n.rs small{font-size:30px;color:#5B6680;font-weight:700}\n.rs b{font-size:62px;color:var(--blue);font-weight:900;line-height:1.1}\n.ch{position:absolute;top:1092px;width:432px;height:84px;border-radius:42px;background:#fff;box-shadow:0 8px 30px rgba(14,30,70,.10);font-size:42px;font-weight:900;color:#14213D;display:flex;align-items:center;justify-content:center;opacity:0;border:3px solid #E8831C;box-sizing:border-box}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={R:__B[0]+2.4,C1:__B[1]+0.3,C2:__B[1]+1.3};\nconst bm=document.getElementById('bm'),pl=document.getElementById('pl'),pr=document.getElementById('pr');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{\n const u=ez((t-(__B[0]+0.9))/1.4);\n const a=-9*(1-u);\n bm.style.transform='rotate('+a.toFixed(2)+'deg)';\n const r=a*Math.PI/180, L=300;\n const ly=215-Math.sin(r)*L, ry=215+Math.sin(r)*L;\n const ap=ez((t-0.15)/0.45);\n pl.style.left=(540-L-185)+'px'; pl.style.top=(ly-165).toFixed(1)+'px'; pl.style.opacity=ap.toFixed(3);\n pr.style.left=(540+L-185)+'px'; pr.style.top=(ry-165).toFixed(1)+'px'; pr.style.opacity=ez((t-0.45)/0.45).toFixed(3);\n els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.4);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(26*(1-v)).toFixed(1)+'px)';});\n});",
+   "beats": [
+    {
+     "say": "強い経済と、財政の持続の、両立をめざします。",
+     "reading": "つよい、けいざいと、ざいせいの、じぞくの、りょうりつを、めざします。"
+    },
+    {
+     "say": "規模は必要十分とし、市場の信認も保つとしました。",
+     "reading": "きぼは、ひつようじゅうぶんとし、しじょうの、しんにんも、たもつとしました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜予算",
+   "source": "デイリースポーツ（共同）",
+   "label": "お金はどこから？",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "重点政策の財源のため、基金や補助金、租税特別措置を、徹底して見直します。",
+     "reading": "じゅうてんせいさくの、ざいげんのため、ききんや、ほじょきん、そぜいとくべつそちを、てっていして、みなおします。",
+     "kw": [
+      "重点政策の財源のため",
+      {
+       "t": "基金や補助金、 *租税特別措置* を",
+       "icon": "doc"
+      },
+      "徹底して見直します"
+     ]
+    },
+    {
+     "say": "税金以外の収入として、外為特会の剰余金なども活用します。",
+     "reading": "ぜいきんいがいの、しゅうにゅうとして、がいためとっかいの、じょうよきんなども、かつようします。",
+     "kw": [
+      "税金以外の収入として",
+      {
+       "t": " *外為特会* の剰余金なども",
+       "icon": "coin"
+      },
+      "活用します"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜予算",
+   "source": "財務省",
+   "term": "租税特別措置",
+   "reading": "",
+   "eyebrow": "今日の用語",
+   "definition": "政策のため税を軽くする特例（租特）。",
+   "icon": "doc",
+   "beats": [
+    {
+     "say": "租税特別措置は、特定の政策のために、税を軽くするなどの特例のことです。",
+     "reading": "そぜいとくべつそちは、とくていの、せいさくのために、ぜいを、かるくするなどの、とくれいのことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜予算",
+   "source": "共同通信",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "この方針に沿って、来年度の予算案がまとめられます。",
+     "reading": "このほうしんに、そって、らいねんどの、よさんあんが、まとめられます。",
+     "kw": [
+      "この方針に沿って",
+      {
+       "t": "来年度の *予算案* が",
+       "icon": "calendar"
+      },
+      "まとめられます"
+     ]
+    },
+    {
+     "say": "政府は、食料品の消費税減税や、防衛費の増額もめざしています。",
+     "reading": "せいふは、しょくりょうひんの、しょうひぜいげんぜいや、ぼうえいひの、ぞうがくも、めざしています。",
+     "kw": [
+      "政府は",
+      {
+       "t": "食料品の *消費税減税* や",
+       "icon": "home"
+      },
+      "防衛費の増額も"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "story": 2,
+   "section": "暮らし｜交通",
+   "source": "NEXCO中日本",
+   "open": true,
+   "icon": "car",
+   "eyebrow": "2本目｜高速道路",
+   "eyebrow_sub": "NEXCO各社が発表",
+   "text": "深夜割引は\n *どう変わる？*",
+   "size": 112,
+   "sub": "2027年2月4日の0時から新しいルールに",
+   "beats": [
+    {
+     "say": "2本目です。高速道路の深夜割引が、来年2月4日から変わります。",
+     "reading": "にほんめです。こうそくどうろの、しんやわりびきが、らいねん、にがつよっかから、かわります。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "暮らし｜交通",
+   "source": "NEXCO中日本",
+   "title": "割引の *時間帯* が拡大",
+   "html": "<div class=\"lb\" data-at=\"A\" style=\"top:600px\">いま</div>\n<div class=\"tr\" style=\"top:660px\"></div><div class=\"br old\" id=\"b1\" style=\"top:660px;left:451px\"><span>0時〜4時</span></div>\n<div class=\"lb\" data-at=\"B\" style=\"top:790px;color:#1F5BD8\">2027年2月4日から</div>\n<div class=\"tr\" style=\"top:850px\"></div><div class=\"br nw\" id=\"b2\" style=\"top:850px;left:274px\"><span>22時〜翌5時</span></div>\n<div class=\"tk\" style=\"left:36px\">20時</div><div class=\"tl\" style=\"left:95px\"></div><div class=\"tk\" style=\"left:214px\">22時</div><div class=\"tl\" style=\"left:273px\"></div><div class=\"tk\" style=\"left:391px\">0時</div><div class=\"tl\" style=\"left:450px\"></div><div class=\"tk\" style=\"left:569px\">2時</div><div class=\"tl\" style=\"left:628px\"></div><div class=\"tk\" style=\"left:746px\">4時</div><div class=\"tl\" style=\"left:805px\"></div><div class=\"tk\" style=\"left:924px\">6時</div><div class=\"tl\" style=\"left:983px\"></div>\n<div class=\"mo\">{{picto:car:84:0.4}}</div>\n<div class=\"nt\" data-at=\"N\">夜10時から、朝5時まで</div>",
+   "css": ".lb{position:absolute;left:96px;font-size:42px;font-weight:900;color:#14213D;opacity:0}\n.tr{position:absolute;left:96px;width:888px;height:96px;border-radius:20px;background:#EEF2F8}\n.br{position:absolute;height:96px;border-radius:20px;overflow:hidden;width:0;display:flex;align-items:center;box-sizing:border-box;white-space:nowrap}\n.br span{margin-left:24px;font-size:44px;font-weight:900;color:#fff}\n.old{background:#8A94AB}.nw{background:#1F5BD8}\n.tl{position:absolute;top:640px;width:2px;height:330px;background:rgba(20,33,61,.15)}\n.tk{position:absolute;top:980px;width:120px;text-align:center;font-size:36px;font-weight:700;color:#5B6680}\n.mo{position:absolute;right:96px;top:570px;width:90px;height:90px;display:flex;align-items:center;justify-content:center}\n.nt{position:absolute;top:1046px;left:96px;right:96px;height:96px;border-radius:30px;background:var(--pale);border:4px solid var(--blue);display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:var(--blue);opacity:0;box-sizing:border-box}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst W1=355.2,W2=621.6;\nconst T={A:0.3,B:__B[0]+1.2,N:__B[0]+2.6};\nconst b1=document.getElementById('b1'),b2=document.getElementById('b2');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{\n b1.style.width=(W1*ez((t-0.5)/0.9)).toFixed(1)+'px';\n b2.style.width=(W2*ez((t-(__B[0]+1.5))/1.1)).toFixed(1)+'px';\n els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.4);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(24*(1-v)).toFixed(1)+'px)';});\n});",
+   "beats": [
+    {
+     "say": "割引の時間帯は、いまの0時から4時が、夜10時から朝5時までに広がります。",
+     "reading": "わりびきの、じかんたいは、いまの、れいじから、よじが、よるじゅうじから、あさごじまでに、ひろがります。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜交通",
+   "source": "NEXCO中日本",
+   "label": "何が変わる？",
+   "label_icon": "key",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "割引されるのは、この時間帯に走った分だけになります。",
+     "reading": "わりびきされるのは、このじかんたいに、はしったぶんだけに、なります。",
+     "kw": [
+      "割引されるのは",
+      {
+       "t": "この時間帯に *走った分だけ* に",
+       "icon": "car"
+      },
+      "なります"
+     ]
+    },
+    {
+     "say": "割引の額は、後日、ETCマイレージなどに還元されます。",
+     "reading": "わりびきの、がくは、ごじつ、イーティーシーマイレージなどに、かんげんされます。",
+     "kw": [
+      "割引の額は",
+      {
+       "t": " *後日* 、ETCマイレージなどに",
+       "icon": "card"
+      },
+      "還元されます"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜交通",
+   "source": "NEXCO中日本",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "ETCマイレージで受け取るには、事前の登録が必要です。",
+     "reading": "イーティーシーマイレージで、うけとるには、じぜんの、とうろくが、ひつようです。",
+     "kw": [
+      "ETCマイレージで受け取るには",
+      {
+       "t": " *事前の登録* が必要です",
+       "icon": "calendar"
+      }
+     ]
+    },
+    {
+     "say": "割引をねらった速度超過などを、なくすのがねらいです。",
+     "reading": "わりびきを、ねらった、そくどちょうかなどを、なくすのが、ねらいです。",
+     "kw": [
+      "割引をねらった",
+      {
+       "t": " *速度超過* などを",
+       "icon": "alert"
+      },
+      "なくすのがねらいです"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "共同通信・NEXCO中日本",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "予算方針",
+     "state": "強い経済と財政の両立",
+     "icon": "key"
+    },
+    {
+     "label": "深夜割引",
+     "state": "22時〜翌5時、走った分だけ",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを押さえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
