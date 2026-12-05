@@ -1,0 +1,294 @@
+{
+ "direction": "1本目は国際の核軍縮なので青の pop で『核禁条約の会議 政治宣言で閉幕』を出し、custom の『参加／不参加』の2列（締約国・オーストラリア⇔核保有国・日本）で日本の立ち位置を一目で見せ、紫『宣言のポイント』→用語（核抑止）→珊瑚『これからどうなる？』。2本目は morph（ripple で25%→地球儀でバヌアツ）から入り、custom の棒グラフ（今年→来年＋2105トン）で増え方を見せ、ミント『なぜ大事？』。前日の天びん・時間軸、headline 始まりを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.06 SUN",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "核禁条約の会議、政治宣言で閉幕｜大型クロマグロ漁獲枠25%増",
+ "cover": {
+  "label": "国際｜経済　きょうの2本",
+  "title": "核禁条約会議\n*政治宣言*で閉幕\nマグロ枠25%増",
+  "sub": "日本は会議に参加せず\nクロマグロは来年1万トン超に"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "国際｜核軍縮",
+   "source": "NHK・TBS NEWS DIG",
+   "bg": "blue",
+   "kicker": "国連・12月4日",
+   "text": "核禁条約の会議\n *政治宣言* で閉幕",
+   "size": 112,
+   "icon": "globe",
+   "marquee": "核廃絶",
+   "sub": "核兵器禁止条約の初めての再検討会議",
+   "beats": [
+    {
+     "say": "核兵器禁止条約の初めての再検討会議が4日、政治宣言を採択して閉幕しました。",
+     "reading": "かくへいききんしじょうやくの、はじめての、さいけんとうかいぎが、よっか、せいじせんげんを、さいたくして、へいまくしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "国際｜核軍縮",
+   "source": "NHK・TBS NEWS DIG",
+   "title": "会議に *いた国・いない国*",
+   "html": "<div class=\"col\" style=\"left:96px\"><div class=\"hd in\" data-at=\"A\">参加</div>\n<div class=\"ch on\" data-at=\"A1\"><span class=\"ic\">{{picto:globe:64:0.4}}</span>条約の締約国</div>\n<div class=\"ch ob\" data-at=\"A2\"><span class=\"ic\">{{picto:person:64:0.9}}</span>オーストラリア<small>オブザーバー</small></div></div>\n<div class=\"col\" style=\"left:556px\"><div class=\"hd out\" data-at=\"B\">不参加</div>\n<div class=\"ch off\" data-at=\"B1\"><span class=\"ic\">{{picto:alert:64:1.0}}</span>核保有国<small>米・ロなど</small></div>\n<div class=\"ch jp\" data-at=\"B2\"><span class=\"ic\">{{picto:home:64:1.0}}</span>日本<small>唯一の戦争被爆国</small></div></div>",
+   "css": ".col{position:absolute;top:600px;width:428px}\n.hd{font-size:46px;font-weight:900;padding:6px 0 14px;border-bottom:6px solid;margin-bottom:26px;opacity:0}\n.hd.in{color:#1F5BD8;border-color:#1F5BD8}.hd.out{color:#5B6680;border-color:#8A94AB}\n.ch{position:relative;background:#fff;border-radius:28px;box-shadow:0 10px 36px rgba(14,30,70,.12);height:150px;margin-bottom:22px;padding:20px 16px 0 96px;box-sizing:border-box;font-size:40px;font-weight:900;color:#14213D;line-height:1.2;opacity:0}\n.ch small{display:block;font-size:30px;font-weight:700;color:#5B6680;margin-top:4px}\n.ch .ic{position:absolute;left:18px;top:22px;width:70px;height:70px;display:flex;align-items:center;justify-content:center}\n.ch.on{border:4px solid #1F5BD8}.ch.ob{border:4px dashed #1F5BD8}.ch.off{border:4px solid #C9CFDB;background:#F3F5F9}\n.ch.jp{border:5px solid #E8831C}.ch.jp small{color:#E8831C}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={A:0.2,A1:0.5,A2:0.9,B:__B[1]-0.1,B1:__B[1]+0.2,B2:__B[1]+1.2};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.45);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(30*(1-v)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "会議には締約国のほか、オーストラリアがオブザーバーで参加しました。",
+     "reading": "かいぎには、ていやくこくのほか、オーストラリアが、オブザーバーで、さんかしました。"
+    },
+    {
+     "say": "アメリカやロシアなどの核保有国、そして日本は、参加しませんでした。",
+     "reading": "アメリカや、ロシアなどの、かくほゆうこく、そして、にほんは、さんかしませんでした。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜核軍縮",
+   "source": "NHK・TBS NEWS DIG",
+   "label": "宣言のポイント",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "宣言は、核兵器の全面廃絶が、使用を防ぐ唯一確実な道だとしました。",
+     "reading": "せんげんは、かくへいきの、ぜんめんはいぜつが、しようを、ふせぐ、ゆいいつ、かくじつな、みちだと、しました。",
+     "kw": [
+      "宣言は",
+      {
+       "t": "核兵器の *全面廃絶* が",
+       "icon": "globe"
+      },
+      "使用を防ぐ唯一確実な道"
+     ]
+    },
+    {
+     "say": "核抑止の考え方は、誤りだとしています。",
+     "reading": "かくよくしの、かんがえかたは、あやまりだと、しています。",
+     "kw": [
+      {
+       "t": " *核抑止* の考え方は",
+       "icon": "alert"
+      },
+      "誤りだとしています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "国際｜核軍縮",
+   "source": "NHK・TBS NEWS DIG",
+   "term": "核抑止",
+   "reading": "かくよくし",
+   "eyebrow": "今日の用語",
+   "definition": "核兵器を持つことで、相手に攻撃を思いとどまらせる考え方。",
+   "icon": "scale",
+   "beats": [
+    {
+     "say": "核抑止は、核兵器を持つことで、相手に攻撃を思いとどまらせる考え方のことです。",
+     "reading": "かくよくしは、かくへいきを、もつことで、あいてに、こうげきを、おもいとどまらせる、かんがえかたの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜核軍縮",
+   "source": "NHK・TBS NEWS DIG",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "宣言は、核保有国などとの、対話を強めるとしています。",
+     "reading": "せんげんは、かくほゆうこくなどとの、たいわを、つよめると、しています。",
+     "kw": [
+      "宣言は",
+      "核保有国などとの",
+      {
+       "t": " *対話* を強めるとしています",
+       "icon": "people"
+      }
+     ]
+    },
+    {
+     "say": "どう軍縮につなげるか、日本の役割も問われます。",
+     "reading": "どう、ぐんしゅくに、つなげるか、にほんの、やくわりも、とわれます。",
+     "kw": [
+      "どう軍縮につなげるか",
+      {
+       "t": "日本の *役割* も問われます",
+       "icon": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "経済｜水産",
+   "source": "NHK・テレビ朝日",
+   "anchor_offset": 2,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "icon2": "chart",
+     "icon2_at": 0.5,
+     "visual": "ripple",
+     "kicker": "2本目｜太平洋クロマグロ",
+     "big": "大型魚の枠\n *25%* 増"
+    },
+    {
+     "bg": "white",
+     "icon": "globe",
+     "visual": "globe",
+     "target": [
+      168.3,
+      -17.7
+     ],
+     "hl": [
+      "548"
+     ],
+     "pin": "バヌアツ",
+     "kicker": "国際会議が5日に閉会",
+     "big": "日本の枠が\n正式に *決定*"
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目です。太平洋クロマグロの、日本の大型魚の漁獲枠が、25%増えることになりました。",
+     "reading": "にほんめです。タイヘイヨー、クロマグロの、にほんの、おおがたぎょの、ぎょかくわくが、にじゅうごパーセント、ふえることに、なりました。"
+    },
+    {
+     "say": "バヌアツでの国際会議で、正式に決まりました。",
+     "reading": "バヌアツでの、こくさいかいぎで、せいしきに、きまりました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "経済｜水産",
+   "source": "NHK・テレビ朝日",
+   "title": "日本の枠は *1万トン超* に",
+   "html": "<div class=\"row\" style=\"top:640px\"><div class=\"lb\" data-at=\"A\">今年</div><div class=\"bar g\" id=\"b1\"></div><div class=\"vl\" data-at=\"A1\">8,421トン</div></div>\n<div class=\"row\" style=\"top:850px\"><div class=\"lb\" data-at=\"B\" style=\"color:#1F5BD8\">来年</div><div class=\"bar b\" id=\"b2\"></div><div class=\"add\" id=\"ad\">＋2,105</div><div class=\"vl bl\" data-at=\"B1\">10,526トン</div></div>\n<div class=\"nt\" data-at=\"N\"><span class=\"ic\">{{picto:ship:70:1.0}}</span>日本・韓国・台湾に配分</div>",
+   "css": ".row{position:absolute;left:96px;width:888px;height:180px}\n.lb{font-size:42px;font-weight:900;color:#14213D;opacity:0}\n.bar{position:absolute;left:0;top:62px;height:96px;border-radius:20px;width:0}\n.g{background:#8A94AB}.b{background:#1F5BD8}\n.add{position:absolute;top:62px;height:96px;border-radius:0 20px 20px 0;background:#E8831C;color:#fff;font-size:40px;font-weight:900;display:flex;align-items:center;justify-content:center;width:0;overflow:hidden;white-space:nowrap}\n.vl{position:absolute;right:0;top:0;font-size:46px;font-weight:900;color:#14213D;opacity:0}.vl.bl{color:#1F5BD8}\n.nt{position:absolute;top:1080px;left:96px;right:96px;height:110px;border-radius:30px;background:var(--pale);border:4px solid var(--blue);display:flex;align-items:center;justify-content:center;gap:18px;font-size:48px;font-weight:900;color:var(--blue);opacity:0;box-sizing:border-box}\n.nt .ic{width:74px;height:74px;display:flex;align-items:center;justify-content:center}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst F=888/10526, W1=8421*F, W2=2105*F;\nconst T={A:0.2,A1:1.1,B:__B[0]+0.8,B1:__B[0]+2.4,N:__B[1]+0.2};\nconst b1=document.getElementById('b1'),b2=document.getElementById('b2'),ad=document.getElementById('ad');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{\n b1.style.width=(W1*ez((t-0.4)/0.9)).toFixed(1)+'px';\n b2.style.width=(W1*ez((t-(__B[0]+1.0))/0.8)).toFixed(1)+'px';\n const a=ez((t-(__B[0]+1.8))/0.7); ad.style.left=W1.toFixed(1)+'px'; ad.style.width=(W2*a).toFixed(1)+'px';\n els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.4);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(24*(1-v)).toFixed(1)+'px)';});\n});",
+   "beats": [
+    {
+     "say": "日本の枠は来年、2105トン多い、1万526トンになります。",
+     "reading": "にほんの、わくは、らいねん、にせんひゃくごトン、おおい、いちまんごひゃくにじゅうろくトンに、なります。"
+    },
+    {
+     "say": "増えた分は、日本、韓国、台湾に配分されます。",
+     "reading": "ふえたぶんは、にほん、かんこく、たいわんに、はいぶんされます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜水産",
+   "source": "NHK・テレビ朝日",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "背景には、クロマグロの資源量の回復があります。",
+     "reading": "はいけいには、クロマグロの、しげんりょうの、かいふくが、あります。",
+     "kw": [
+      "背景には",
+      "クロマグロの",
+      {
+       "t": " *資源量の回復* があります",
+       "icon": "up"
+      }
+     ]
+    },
+    {
+     "say": "国内の漁獲は、上限に迫っていました。",
+     "reading": "こくないの、ぎょかくは、じょうげんに、せまっていました。",
+     "kw": [
+      "国内の漁獲は",
+      {
+       "t": " *上限* に迫っていました",
+       "icon": "ship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・TBS NEWS DIG・テレビ朝日",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "核禁条約",
+     "state": "核抑止は誤りと宣言",
+     "icon": "key"
+    },
+    {
+     "label": "クロマグロ",
+     "state": "日本の枠は1万526トンへ",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここを押さえましょう。",
+     "reading": "きょうの、にほん、ここを、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
