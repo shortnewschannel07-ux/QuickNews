@@ -1,0 +1,303 @@
+{
+ "direction": "1本目は国会なので紫の pop で『消費減税法案 首相出席で審議』を出し、custom の日めくり（12/7 首相出席→12/12 会期末）で残り日数を見せ、橙『法案の中身』→用語（廃案）→珊瑚『これからどうなる？』。2本目は暮らしの疑問として headline（mail）から入り、custom の送信の流れ（アプリ→外部企業へ矢印、送られた情報のチップ）で何が起きたかを見せ、ミント『なぜ問題？』・黄『私たちが気をつけること』。前日の2列の比較・棒グラフ、morph 始まりを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.07 MON",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "消費減税法案、きょう首相出席で審議｜Yahoo!メールの件名を無断送信",
+ "cover": {
+  "label": "政治｜暮らし　きょうの2本",
+  "title": "消費減税法案\n*会期末*へ攻防\nメール件名が外部へ",
+  "sub": "成立か、廃案か。会期末は12日\nYahoo!メールで何が送られた？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・産経新聞",
+   "bg": "violet",
+   "kicker": "参議院・12月7日",
+   "text": "消費減税法案\n *首相出席* で審議",
+   "size": 112,
+   "icon": "gov",
+   "marquee": "消費税",
+   "sub": "参院の特別委員会　会期末は12日",
+   "beats": [
+    {
+     "say": "消費減税法案の参議院での審議に、きょう、高市首相が出席します。",
+     "reading": "しょうひげんぜいほうあんの、さんぎいんでの、しんぎに、きょう、たかいちしゅしょうが、しゅっせきします。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・産経新聞",
+   "title": "会期末まで *あと5日*",
+   "html": "<div class=\"q7d q7o\" data-at=\"D0\" style=\"left:96px\"><small>12月</small><b>7</b><i>月</i></div><div class=\"q7d\" data-at=\"D1\" style=\"left:244px\"><small>12月</small><b>8</b><i>火</i></div><div class=\"q7d\" data-at=\"D2\" style=\"left:392px\"><small>12月</small><b>9</b><i>水</i></div><div class=\"q7d\" data-at=\"D3\" style=\"left:540px\"><small>12月</small><b>10</b><i>木</i></div><div class=\"q7d\" data-at=\"D4\" style=\"left:688px\"><small>12月</small><b>11</b><i>金</i></div><div class=\"q7d q7e\" data-at=\"D5\" style=\"left:836px\"><small>12月</small><b>12</b><i>土</i></div><div class=\"q7g q7t1\" data-at=\"G1\" style=\"left:96px\"><span class=\"ic\">{{picto:gov:56:0.6}}</span>首相が出席</div><div class=\"q7g q7t2\" data-at=\"G2\" style=\"left:600px\"><span class=\"ic\">{{picto:calendar:56:1.0}}</span>会期末</div><div class=\"q7b\" data-at=\"X\"><b>6時間</b>の審議のうち<br><b>3時間</b>を首相が答弁</div>",
+   "css": ".q7d{position:absolute;top:620px;width:132px;height:190px;border-radius:24px;background:#fff;box-shadow:0 8px 30px rgba(14,30,70,.12);text-align:center;box-sizing:border-box;padding-top:16px;opacity:0;border:3px solid #E1E6EF}\n.q7d small{display:block;font-size:26px;color:#5B6680;font-weight:700}.q7d b{display:block;font-size:72px;font-weight:900;color:#14213D;line-height:1.1}.q7d i{display:block;font-style:normal;font-size:28px;color:#5B6680;font-weight:700}\n.q7d.q7o{background:#1F5BD8;border-color:#1F5BD8}.q7d.q7o b,.q7d.q7o small,.q7d.q7o i{color:#fff}\n.q7d.q7e{border:5px solid #E8831C}.q7d.q7e b{color:#E8831C}\n.q7g{position:absolute;top:836px;height:84px;border-radius:42px;padding:0 30px 0 20px;display:flex;align-items:center;gap:10px;font-size:40px;font-weight:900;opacity:0;box-sizing:border-box;white-space:nowrap}\n.q7g .ic{width:60px;height:60px;display:flex;align-items:center;justify-content:center}\n.q7t1{background:var(--pale);color:#1F5BD8;border:3px solid #1F5BD8}.q7t2{background:#FFF3E6;color:#E8831C;border:3px solid #E8831C}\n.q7b{position:absolute;top:990px;left:96px;right:96px;height:190px;border-radius:30px;background:#fff;box-shadow:0 10px 36px rgba(14,30,70,.12);display:flex;align-items:center;justify-content:center;text-align:center;font-size:46px;font-weight:700;color:#14213D;line-height:1.5;opacity:0;box-sizing:border-box}\n.q7b b{font-size:60px;color:#1F5BD8;font-weight:900}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={D0:0.2,D1:0.35,D2:0.5,D3:0.65,D4:0.8,D5:0.95,G1:0.7,X:__B[0]+0.9,G2:__B[1]+0.2};\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.45);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(28*(1-v)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "審議は6時間で、首相はそのうち3時間、答弁します。",
+     "reading": "しんぎわ、ろくじかんで、しゅしょうわ、そのうち、さんじかん、とうべんします。"
+    },
+    {
+     "say": "国会の会期末は、12日に迫っています。",
+     "reading": "こっかいの、かいきまつわ、じゅうににちに、せまっています。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・産経新聞",
+   "label": "法案の中身",
+   "label_icon": "doc",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "法案は、食料品の消費税を、来年4月から2年間、1%に下げます。",
+     "reading": "ほうあんわ、しょくりょうひんの、しょうひぜいを、らいねん、しがつから、にねんかん、いちパーセントに、さげます。",
+     "kw": [
+      "食料品の消費税を",
+      {
+       "t": "来年4月から2年間、 *1%* に",
+       "icon": "yen"
+      }
+     ]
+    },
+    {
+     "say": "ただ参議院では、与党が過半数に届いていません。",
+     "reading": "ただ、さんぎいんでわ、よとうが、かはんすうに、とどいていません。",
+     "kw": [
+      "ただ参議院では",
+      {
+       "t": "与党が *過半数* に届いていません",
+       "icon": "vote"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・産経新聞",
+   "term": "廃案",
+   "reading": "はいあん",
+   "eyebrow": "今日の用語",
+   "definition": "会期中に成立しなかった法案が、原則として廃止されること。",
+   "icon": "doc",
+   "beats": [
+    {
+     "say": "廃案は、会期中に成立しなかった法案が、原則として廃止されることです。",
+     "reading": "はいあんわ、かいきちゅうに、せいりつしなかった、ほうあんが、げんそくとして、はいしされることです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・産経新聞",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "与党は、成立へ野党の協力を求めています。",
+     "reading": "よとうわ、せいりつえ、やとうの、きょうりょくを、もとめています。",
+     "kw": [
+      "与党は、成立へ",
+      {
+       "t": "野党の *協力* を求めています",
+       "icon": "people"
+      }
+     ]
+    },
+    {
+     "say": "野党からは、負担軽減策が不明確だとの声が出ました。",
+     "reading": "やとうからわ、ふたんけいげんさくが、ふめいかくだとの、こえが、でました。",
+     "kw": [
+      "野党からは",
+      {
+       "t": " *負担軽減策* が不明確だと",
+       "icon": "alert"
+      },
+      "の声が出ました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "story": 2,
+   "section": "暮らし｜IT",
+   "source": "サイバーセキュリティ.com・すまほん!!・NHK",
+   "open": true,
+   "icon": "mail",
+   "eyebrow": "2本目｜Yahoo!メール",
+   "eyebrow_sub": "LINEヤフーが12月4日に発表",
+   "text": "メールの件名\nを *無断で* 外部へ",
+   "size": 104,
+   "sub": "利用者に無断で送られていました",
+   "beats": [
+    {
+     "say": "2本目。Yahoo!メールの件名などが、無断で外部に送られていました。",
+     "reading": "にほんめ。ヤフーメールの、けんめいなどが、むだんで、がいぶに、おくられていました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "暮らし｜IT",
+   "source": "サイバーセキュリティ.com・すまほん!!・NHK",
+   "title": "何が *送られた？*",
+   "html": "<div class=\"q7n q7p\" data-at=\"A\"><span class=\"ic\">{{picto:phone:96:0.3}}</span><b>利用者のアプリ</b><small>Yahoo!メールなど</small></div><div class=\"ar\" id=\"ar\"></div><div class=\"ah\" id=\"ah\"></div><div class=\"q7n q7x\" data-at=\"B\"><span class=\"ic\">{{picto:chart:96:0.9}}</span><b>外部の企業</b><small>広告効果の測定サービス</small></div><div class=\"q7c\" data-at=\"C1\" style=\"top:920px;left:96px\"><span class=\"ic\">{{picto:mail:52:1.2}}</span>メールの件名</div><div class=\"q7c\" data-at=\"C2\" style=\"top:920px;left:540px\">送り主のアドレス</div><div class=\"q7c q7r\" data-at=\"C3\" style=\"top:1030px;left:96px\"><span class=\"ic\">{{picto:key:52:0.2}}</span>電話番号などを含む情報（9アプリ）</div>",
+   "css": ".q7n{position:absolute;top:600px;width:380px;height:262px;border-radius:30px;background:#fff;box-shadow:0 10px 36px rgba(14,30,70,.12);text-align:center;box-sizing:border-box;padding-top:18px;opacity:0}\n.q7n .ic{display:flex;justify-content:center;height:110px;align-items:center}.q7n b{display:block;font-size:42px;font-weight:900;color:#14213D;margin-top:10px}.q7n small{display:block;font-size:30px;color:#5B6680;font-weight:700;margin-top:4px}\n.q7p{left:96px;border:4px solid #1F5BD8}.q7x{left:604px;border:4px solid #C9CFDB}\n.ar{position:absolute;top:724px;left:486px;height:14px;width:0;background:#E8831C;border-radius:7px}\n.ah{position:absolute;top:707px;left:570px;width:0;height:0;border-top:24px solid transparent;border-bottom:24px solid transparent;border-left:34px solid #E8831C;opacity:0}\n.q7c{position:absolute;height:88px;border-radius:44px;background:#FFF3E6;border:3px solid #E8831C;color:#14213D;font-size:40px;font-weight:900;display:flex;align-items:center;gap:10px;padding:0 30px;box-sizing:border-box;white-space:nowrap;opacity:0}\n.q7c .ic{width:56px;height:56px;display:flex;align-items:center;justify-content:center}\n.q7c.q7r{background:#FDECEC;border-color:#D64545}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={A:0.15,B:0.6,C1:1.4,C2:2.0,C3:__B[1]+0.3};\nconst ar=document.getElementById('ar'),ah=document.getElementById('ah');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{const a=ez((t-0.9)/0.6);ar.style.width=(100*a).toFixed(1)+'px';ah.style.opacity=(a>0.95?1:0);\nels.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.45);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(28*(1-v)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "件名や送り主のアドレスが、広告効果の測定サービスに送られました。",
+     "reading": "けんめいや、おくりぬしの、アドレスが、こうこくこうかの、そくてい、サービスに、おくられました。"
+    },
+    {
+     "say": "9つのアプリでは、電話番号などを含む情報も送られていました。",
+     "reading": "ここのつの、アプリでわ、でんわばんごうなどを、ふくむ、じょうほうも、おくられていました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜IT",
+   "source": "サイバーセキュリティ.com・すまほん!!・NHK",
+   "label": "なぜ問題？",
+   "label_icon": "alert",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "法律で守られる、通信の秘密に触れるおそれがあると報じられています。",
+     "reading": "ほうりつで、まもられる、つうしんのひみつに、ふれる、おそれが、あると、ほうじられています。",
+     "kw": [
+      "法律で守られる",
+      {
+       "t": " *通信の秘密* に触れるおそれ",
+       "icon": "doc"
+      },
+      "があると報じられています"
+     ]
+    },
+    {
+     "say": "LINEヤフーは7月にも、総務省から行政指導を受けています。",
+     "reading": "ラインヤフーわ、しちがつにも、そうむしょうから、ぎょうせいしどうを、うけています。",
+     "kw": [
+      "LINEヤフーは7月にも",
+      {
+       "t": "総務省から *行政指導* を",
+       "icon": "gov"
+      },
+      "受けています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜IT",
+   "source": "サイバーセキュリティ.com・すまほん!!・NHK",
+   "label": "私たちが気をつけること",
+   "label_icon": "home",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "送信は止まり、口座やカードの番号は含まれないとしています。",
+     "reading": "そうしんわ、とまり、こうざや、カードの、ばんごうわ、ふくまれないと、しています。",
+     "kw": [
+      "送信は止まり",
+      {
+       "t": "口座やカードの番号は *含まれない*",
+       "icon": "card"
+      }
+     ]
+    },
+    {
+     "say": "不審なメールのリンクは、開かないようにしましょう。",
+     "reading": "ふしんな、メールの、リンクわ、ひらかないように、しましょう。",
+     "kw": [
+      {
+       "t": " *不審なメール* のリンクは",
+       "icon": "mail"
+      },
+      "開かないようにしましょう"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・産経新聞・サイバーセキュリティ.com・すまほん!!",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "消費減税法案",
+     "state": "会期末12日までに成立か",
+     "icon": "calendar"
+    },
+    {
+     "label": "Yahoo!メール",
+     "state": "件名などを無断で外部へ",
+     "icon": "mail"
+    }
+   ],
+   "beats": [
+    {
+     "say": "ここを押さえましょう。",
+     "reading": "ここを、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
