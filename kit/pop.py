@@ -109,7 +109,7 @@ def t_pop(s, B, D):
     if s.get("number") is not None:
         body.append(f'<div class="pnum mono" style="top:{y2}px"><small>{esc(s.get("prefix", ""))}</small><b id="pn">0</b><small>{esc(s.get("unit", ""))}</small></div>')
         js = counter_js("pn", s["number"], 0.35, 0.9, s.get("decimals", 0))
-        y2 += 190
+        y2 += 215
     if s.get("sub"):
         body.append(f'<div class="psub" style="top:{y2}px">{esc(s["sub"])}</div>')
     css = """
