@@ -1,0 +1,281 @@
+{
+ "direction": "1本目は防衛費。青の pop で『5年で66.3兆円』を1コマ目から出し、自由演出の横棒で『いまの約43兆円→66.3兆円』を実寸の比で伸ばし、黄『なぜ大事？（GDP比3%）』→用語『GDP』→珊瑚『私たちへの影響（法人課税）』。2本目は外交なので globe の route でワシントン→モスクワを結んで始め、自由演出のカレンダーで停戦の6日間を順に点灯→紫『ウクライナは？』→陽色『これからどうなる？』。前日の紫 pop・nodes・headline 始まりを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.13 SUN",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "防衛費、5年で66.3兆円に｜米ロ首脳、一時停戦で合意",
+ "cover": {
+  "label": "政治｜国際　きょうの2本",
+  "title": "防衛費 5年で\n *66.3兆円* に\n米ロが一時停戦で合意",
+  "sub": "財源はどうする？\n停戦はいつ？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜防衛",
+   "source": "NHK・日本テレビ",
+   "bg": "blue",
+   "kicker": "安保関連3文書の改定へ",
+   "text": "防衛費\n5年で *66.3兆円* ",
+   "size": 112,
+   "icon": "gov",
+   "marquee": "防衛費",
+   "marquee_top": 790,
+   "sub": "来年度からの5年間の総額",
+   "beats": [
+    {
+     "say": "高市総理大臣は、来年度からの5年間の防衛費を、66.3兆円程度とする方針を表明しました。",
+     "reading": "たかいち、そうりだいじんわ、らいねんどからの、ごねんかんの、ぼうえいひを、ろくじゅうろくてんさんちょうえん、ていどとする、ほうしんを、ひょうめいしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜防衛",
+   "source": "NHK・日本テレビ",
+   "title": "いまの計画と *比べると*",
+   "html": "<div class=\"qbl\" data-at=\"L1\" style=\"top:640px\">いまの計画（5年間）</div><div class=\"qbar qb1\" id=\"qb1\" style=\"top:705px\"><span data-at=\"V1\">約43兆円</span></div><div class=\"qbl\" data-at=\"L2\" style=\"top:880px\">来年度からの5年間</div><div class=\"qbar qb2\" id=\"qb2\" style=\"top:945px\"><span data-at=\"V2\">約66.3兆円</span></div><div class=\"qch\" data-at=\"C\"><span class=\"ic\">{{picto:up:60:1.6}}</span>20兆円以上の増額</div>",
+   "css": ".qbl{position:absolute;left:96px;font-size:42px;font-weight:700;color:#5B6680;opacity:0}\n.qbar{position:absolute;left:96px;height:120px;width:0;border-radius:0 24px 24px 0;display:flex;align-items:center;justify-content:flex-end;box-sizing:border-box;padding-right:30px;overflow:hidden}\n.qbar span{font-size:58px;font-weight:900;white-space:nowrap;opacity:0}\n.qb1{background:#C9CFDB}.qb1 span{color:#14213D}.qb2{background:#1F5BD8}.qb2 span{color:#fff}\n.qch{position:absolute;left:96px;top:1120px;height:96px;border-radius:48px;padding:0 36px 0 22px;display:flex;align-items:center;gap:12px;font-size:46px;font-weight:900;background:#FFF3E6;color:#E8831C;border:4px solid #E8831C;opacity:0;box-sizing:border-box;white-space:nowrap}\n.qch .ic{width:64px;height:64px;display:flex;align-items:center;justify-content:center}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={L1:0.1,V1:0.75,L2:0.5,V2:1.35,C:1.7};\nconst b1=document.getElementById('qb1'),b2=document.getElementById('qb2');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{b1.style.width=(576*ez((t-0.2)/0.7)).toFixed(1)+'px';b2.style.width=(888*ez((t-0.6)/0.9)).toFixed(1)+'px';els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.4);e.style.opacity=v.toFixed(3);});});",
+   "beats": [
+    {
+     "say": "いまの計画の約43兆円から、20兆円以上増えます。",
+     "reading": "いまの、けいかくの、やく、よんじゅうさんちょうえんから、にじゅっちょうえんいじょう、ふえます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜防衛",
+   "source": "NHK・日本テレビ",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "安保関連費は、2031年度に、GDPのおよそ3%になる見通しです。",
+     "reading": "あんぽかんれんひわ、にせんさんじゅういちねんどに、ジーディーピーの、およそ、さんパーセントに、なる、みとおしです。",
+     "kw": [
+      "安保関連費は、",
+      "2031年度に、",
+      {
+       "t": "GDPの *およそ3%* になる見通しです",
+       "icon": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜防衛",
+   "source": "NHK・日本テレビ",
+   "term": "GDP",
+   "reading": "ジーディーピー（国内総生産）",
+   "eyebrow": "今日の用語",
+   "definition": "国内で1年間に生み出された、モノやサービスの価値の合計。国の経済の大きさを表す。",
+   "icon": "chart",
+   "beats": [
+    {
+     "say": "GDPは、国内で1年間に生み出された、モノやサービスの価値の合計のことです。",
+     "reading": "ジーディーピーわ、こくないで、いちねんかんに、うみだされた、モノや、サービスの、かちの、ごうけいの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜防衛",
+   "source": "NHK・日本テレビ",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "新たな財源の一部は、法人課税も含めた税制措置を、来年末に向けて検討します。",
+     "reading": "あらたな、ざいげんの、いちぶわ、ほうじんかぜいも、ふくめた、ぜいせいそちを、らいねんまつに、むけて、けんとうします。",
+     "kw": [
+      "新たな財源の一部は、",
+      {
+       "t": " *法人課税* も含めた税制措置を、",
+       "icon": "yen"
+      },
+      "来年末に向けて検討します"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "globe",
+   "mode": "route",
+   "open": true,
+   "story": 2,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・AFP通信・財経新聞",
+   "title": "米ロ *一時停戦* で合意",
+   "from": [
+    "ワシントン",
+    "トランプ大統領"
+   ],
+   "from_at": [
+    -77.04,
+    38.9
+   ],
+   "from_id": "840",
+   "to": [
+    "モスクワ",
+    "プーチン大統領"
+   ],
+   "to_at": [
+    37.62,
+    55.75
+   ],
+   "to_id": "643",
+   "chip": "dot",
+   "beats": [
+    {
+     "say": "2本目。トランプ大統領によると、ロシアのプーチン大統領が、ウクライナでの一時停戦に同意しました。",
+     "reading": "にほんめ。トランプだいとうりょうに、よると、ロシアの、プーチンだいとうりょうが、ウクライナでの、いちじていせんに、どういしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・AFP通信・財経新聞",
+   "title": "停戦は *いつ？*",
+   "html": "<div class=\"qd\" data-at=\"D0\" style=\"left:96px\"><small>12月</small><b>31</b><i>木</i></div><div class=\"qd\" data-at=\"D1\" style=\"left:228px\"><small>1月</small><b>1</b><i>金</i></div><div class=\"qd\" data-at=\"D2\" style=\"left:360px\"><small>1月</small><b>2</b><i>土</i></div><div class=\"qd\" data-at=\"D3\" style=\"left:552px\"><small>1月</small><b>6</b><i>水</i></div><div class=\"qd qdx\" data-at=\"D4\" style=\"left:684px\"><small>1月</small><b>7</b><i>木</i></div><div class=\"qd\" data-at=\"D5\" style=\"left:816px\"><small>1月</small><b>8</b><i>金</i></div><div class=\"qg qg1\" data-at=\"G1\">{{picto:calendar:52:0.8}}年末年始</div><div class=\"qg qg2\" data-at=\"G2\">正教のクリスマス</div><div class=\"qbx\" data-at=\"X\">停戦は <b>2回</b>・合わせて <b>6日間</b></div>",
+   "css": ".qd{position:absolute;top:640px;width:120px;height:180px;border-radius:22px;background:#fff;border:3px solid #E1E6EF;box-shadow:0 8px 30px rgba(14,30,70,.12);text-align:center;box-sizing:border-box;padding-top:14px;opacity:0}\n.qd small{display:block;font-size:26px;color:#5B6680;font-weight:700}.qd b{display:block;font-size:70px;font-weight:900;color:#14213D;line-height:1.1}.qd i{display:block;font-style:normal;font-size:28px;color:#5B6680;font-weight:700}\n.qd.on{background:#1F5BD8;border-color:#1F5BD8}.qd.on b,.qd.on small,.qd.on i{color:#fff}.qd.qdx.on{border:5px solid #E8831C}\n.qg{position:absolute;top:850px;height:80px;border-radius:40px;padding:0 26px 0 18px;display:flex;align-items:center;gap:8px;font-size:38px;font-weight:900;opacity:0;box-sizing:border-box;white-space:nowrap}\n.qg1{left:96px;background:var(--pale);color:#1F5BD8;border:3px solid #1F5BD8}.qg2{left:552px;padding-left:26px;background:#FFF3E6;color:#E8831C;border:3px solid #E8831C}\n.qbx{position:absolute;top:990px;left:96px;right:96px;height:170px;border-radius:30px;background:#fff;box-shadow:0 10px 36px rgba(14,30,70,.12);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:700;color:#14213D;opacity:0;box-sizing:border-box}.qbx b{font-size:64px;color:#1F5BD8;font-weight:900;margin:0 8px}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={D0:0.15,D1:0.3,D2:0.45,D3:0.9,D4:1.05,D5:1.2,G1:0.6,G2:2.4+0.1,X:2.4+0.6};\nconst ON=[0.7,0.85,1.0,1.4,1.55,1.7];\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{els.forEach(e=>{const k=e.dataset.at;const v=ez((t-T[k])/0.4);e.style.opacity=v.toFixed(3);e.style.transform='translateY('+(26*(1-v)).toFixed(1)+'px)';if(k[0]=='D'){e.classList.toggle('on',t>=ON[+k.slice(1)]);}});});",
+   "beats": [
+    {
+     "say": "停戦は、12月31日から1月2日までと、1月6日から8日までの2回です。",
+     "reading": "ていせんわ、じゅうにがつ、さんじゅういちにちから、いちがつ、ふつかまでと、いちがつ、むいかから、ようかまでの、にかいです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・AFP通信・財経新聞",
+   "label": "ウクライナは？",
+   "label_icon": "globe",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "ウクライナ側は、報道によると、12月24日から26日も、対象に含めるよう求めました。",
+     "reading": "ウクライナがわわ、ほうどうに、よると、じゅうにがつ、にじゅうよっかから、にじゅうろくにちも、たいしょうに、ふくめるよう、もとめました。",
+     "kw": [
+      "ウクライナ側は、報道によると、",
+      {
+       "t": " *12月24日から26日* も、",
+       "icon": "calendar"
+      },
+      "対象に含めるよう求めました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・AFP通信・財経新聞",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "捕虜を、双方1702人ずつ解放することでも、合意しました。",
+     "reading": "ほりょを、そうほう、せんななひゃくににんずつ、かいほうすることでも、ごういしました。",
+     "kw": [
+      "捕虜を、双方1702人ずつ",
+      {
+       "t": " *解放* することでも、",
+       "icon": "people"
+      },
+      "合意しました"
+     ]
+    },
+    {
+     "say": "ただ、和平協議は、これまで何度も行き詰まっています。",
+     "reading": "ただ、わへいきょうぎわ、これまで、なんども、いきづまっています。",
+     "kw": [
+      {
+       "t": "ただ、 *和平協議* は、",
+       "icon": "globe"
+      },
+      "これまで何度も",
+      "行き詰まっています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・日本テレビ・AFP通信・財経新聞（報道）",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "防衛費",
+     "state": "5年で66.3兆円",
+     "icon": "key"
+    },
+    {
+     "label": "米ロ首脳",
+     "state": "年末年始に一時停戦",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ],
+   "min_dur": 3.0
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
