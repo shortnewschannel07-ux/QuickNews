@@ -1,0 +1,337 @@
+{
+ "direction": "1本目は米中首脳会談。紺の pop で『米中首脳が夕食会へ』を1コマ目から出し、用語『G20』は世界地図で米中日が光る形、nodes で『取り決め→期限1月10日→延長が焦点』の流れを見せ、ミント『なぜ大事？』→陽色『これからどうなる？』。2本目は暮らしなので morph の書類カードから『最大78万円』へ変形して始め、自由演出の縦の時間軸で『受付終了→1月登録分→4月以降に申請』の空白を見せ、珊瑚『私たちへの影響』。前日の青 pop・横棒・カレンダー・route 始まりを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.14 MON",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "米中首脳、15日に夕食会｜EV補助金、1月登録分から再開へ",
+ "cover": {
+  "label": "国際｜暮らし　きょうの2本",
+  "title": "米中首脳が\n *夕食会* へ\nEV補助は1月再開へ",
+  "sub": "貿易の休戦は延びる？\n補助はいくら？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "国際｜米中関係",
+   "source": "テレビ朝日・ABEMA・NHK",
+   "bg": "navy",
+   "kicker": "G20に合わせて・15日",
+   "text": "米中首脳が\n *夕食会* へ",
+   "size": 116,
+   "icon": "globe",
+   "marquee": "米中",
+   "marquee_top": 790,
+   "sub": "対面の会談は ことし4回目",
+   "beats": [
+    {
+     "say": "アメリカと中国の首脳が、15日に、夕食を交えて会談します。",
+     "reading": "アメリカと、ちゅうごくの、しゅのうが、じゅうごにちに、ゆうしょくを、まじえて、かいだんします。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "国際｜米中関係",
+   "source": "テレビ朝日・ABEMA・NHK",
+   "term": "G20",
+   "reading": "ジートゥエンティー（主要20か国・地域）",
+   "eyebrow": "今日の用語",
+   "icon": "globe",
+   "members": [
+    {
+     "label": "米国",
+     "id": "840",
+     "at": [
+      -98,
+      39
+     ]
+    },
+    {
+     "label": "中国",
+     "id": "156",
+     "at": [
+      104,
+      35
+     ]
+    },
+    {
+     "label": "日本",
+     "id": "392",
+     "at": [
+      139,
+      36
+     ]
+    }
+   ],
+   "extra": {
+    "label": "ほかの国・地域",
+    "ids": [
+     "032",
+     "036",
+     "076",
+     "124",
+     "250",
+     "276",
+     "356",
+     "360",
+     "380",
+     "484",
+     "643",
+     "682",
+     "710",
+     "410",
+     "792",
+     "826"
+    ]
+   },
+   "beats": [
+    {
+     "say": "G20は、主要20か国・地域の首脳会議で、今回はアメリカのフロリダ州で開かれます。",
+     "reading": "ジートゥエンティーわ、しゅよう、にじゅっかこく、ちいきの、しゅのうかいぎで、こんかいわ、アメリカの、フロリダしゅうで、ひらかれます。"
+    }
+   ]
+  },
+  {
+   "type": "nodes",
+   "story": 1,
+   "section": "国際｜米中関係",
+   "source": "テレビ朝日・ABEMA・NHK",
+   "title": "焦点は *貿易の休戦*",
+   "nodes": [
+    {
+     "key": "いまの取り決め",
+     "value": "関税の引き上げを見送る",
+     "icon": "scale"
+    },
+    {
+     "key": "期限",
+     "value": "来年1月10日",
+     "icon": "calendar"
+    },
+    {
+     "key": "15日の会談",
+     "value": "延長が焦点に",
+     "icon": "globe"
+    }
+   ],
+   "beats": [
+    {
+     "say": "米中は、関税の引き上げなどを、見送ることで合意しています。",
+     "reading": "べいちゅうわ、かんぜいの、ひきあげなどを、みおくることで、ごういしています。"
+    },
+    {
+     "say": "その期限が、来年1月10日に迫っています。",
+     "reading": "その、きげんが、らいねん、いちがつ、とおかに、せまっています。"
+    },
+    {
+     "say": "会談では、延長が焦点とみられます。",
+     "reading": "かいだんでわ、えんちょうが、しょうてんと、みられます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜米中関係",
+   "source": "テレビ朝日・ABEMA・NHK",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "アメリカと中国は、世界1位と2位の経済大国です。",
+     "reading": "アメリカと、ちゅうごくわ、せかい、いちいと、にいの、けいざいたいこくです。",
+     "kw": [
+      "アメリカと中国は、",
+      {
+       "t": "世界1位と2位の *経済大国* です",
+       "icon": "coin"
+      }
+     ]
+    },
+    {
+     "say": "両国の関税は、日本企業の取り引きにも響きます。",
+     "reading": "りょうこくの、かんぜいわ、にほんきぎょうの、とりひきにも、ひびきます。",
+     "kw": [
+      "両国の関税は、",
+      {
+       "t": " *日本企業* の取り引きにも響きます",
+       "icon": "ship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜米中関係",
+   "source": "テレビ朝日・ABEMA・NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "トランプ大統領は、記者団に、休戦を延長する意向を示しました。",
+     "reading": "トランプだいとうりょうわ、きしゃだんに、きゅうせんを、えんちょうする、いこうを、しめしました。",
+     "kw": [
+      "トランプ大統領は、記者団に、",
+      {
+       "t": "休戦を *延長* する意向を示しました",
+       "icon": "calendar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜EV",
+   "source": "NHK・経済産業省",
+   "shots": [
+    {
+     "bg": "blue",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "2本目は 暮らし",
+     "big": "EV補助金\n *1月から* 再び"
+    },
+    {
+     "bg": "white",
+     "icon": "dot",
+     "icon2": "bolt",
+     "icon2_at": 0.5,
+     "kicker": "EVの補助の上限（1月登録分から）",
+     "big": "最大 *78万円*",
+     "size": 110
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。電気自動車などの購入補助が、来月の登録分から、再び対象になる方向です。",
+     "reading": "にほんめ。でんきじどうしゃなどの、こうにゅうほじょが、らいげつの、とうろくぶんから、ふたたび、たいしょうになる、ほうこうです。"
+    },
+    {
+     "say": "上限は、EVで最大78万円が軸です。",
+     "reading": "じょうげんわ、イーブイで、さいだい、ななじゅうはちまんえんが、じくです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "暮らし｜EV",
+   "source": "NHK・経済産業省",
+   "title": "補助の *空白* と再開",
+   "html": "<div class=\"qrail\" id=\"qrail\"></div><div class=\"qrow\" data-at=\"R0\" style=\"top:540px\"><div class=\"qdot\"></div><div class=\"qdt\">11月20日</div><div class=\"qtx\"><span class=\"ic\">{{picto:alert:54:0.4}}</span>予算がなくなり受付終了</div></div><div class=\"qrow qon\" data-at=\"R1\" style=\"top:715px\"><div class=\"qdot\"></div><div class=\"qdt\">来年1月〜</div><div class=\"qtx\"><span class=\"ic\">{{picto:car:54:1.3}}</span>登録した車が再び対象に</div></div><div class=\"qrow\" data-at=\"R2\" style=\"top:890px\"><div class=\"qdot qor\"></div><div class=\"qdt\">来年4月以降</div><div class=\"qtx\"><span class=\"ic\">{{picto:doc:54:2.4}}</span>申請を受け付け、さかのぼって支給</div></div>",
+   "css": ".qrail{position:absolute;left:126px;top:580px;width:6px;height:0;background:#C9D5EE;border-radius:3px}\n.qrow{position:absolute;left:96px;right:96px;height:190px;opacity:0}\n.qdot{position:absolute;left:8px;top:22px;width:44px;height:44px;border-radius:50%;background:#fff;border:8px solid #5B6680;box-sizing:border-box}\n.qon .qdot{border-color:#1F5BD8;background:#1F5BD8}\n.qdot.qor{border-color:#E8831C}\n.qdt{position:absolute;left:90px;top:8px;font-size:48px;font-weight:900;color:#14213D}\n.qon .qdt{color:#1F5BD8}\n.qtx{position:absolute;left:90px;right:0;top:84px;height:92px;border-radius:24px;background:#fff;box-shadow:0 8px 30px rgba(14,30,70,.12);display:flex;align-items:center;gap:14px;padding:0 24px;font-size:42px;font-weight:700;color:#14213D;box-sizing:border-box;white-space:nowrap}\n.qtx .ic{width:58px;height:58px;display:flex;align-items:center;justify-content:center;flex:none}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst T={R0:0.2,R1:Math.max(1.0,(__B[1]||1.2)-0.1),R2:Math.max(2.0,(__B[1]||1.2)+1.0)};\nconst rail=document.getElementById('qrail');\nconst els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{rail.style.height=(350*ez((t-0.3)/Math.max(1.5,T.R2))).toFixed(1)+'px';els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.45);e.style.opacity=v.toFixed(3);e.style.transform='translateX('+(40*(1-v)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "補助は、予算がなくなり、11月20日で受付を終えていました。",
+     "reading": "ほじょわ、よさんが、なくなり、じゅういちがつ、はつかで、うけつけを、おえていました。"
+    },
+    {
+     "say": "1月以降に登録した車は、4月以降に、さかのぼって申請できる見通しです。",
+     "reading": "いちがついこうに、とうろくした、くるまわ、しがついこうに、さかのぼって、しんせいできる、みとおしです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜EV",
+   "source": "NHK・経済産業省",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "EVの上限は、これまでの130万円から下がります。",
+     "reading": "イーブイの、じょうげんわ、これまでの、ひゃくさんじゅうまんえんから、さがります。",
+     "kw": [
+      "EVの上限は、",
+      {
+       "t": "これまでの *130万円* から下がります",
+       "icon": "down"
+      }
+     ]
+    },
+    {
+     "say": "代金は先に払い、補助は、あとから振り込まれます。",
+     "reading": "だいきんわ、さきに、はらい、ほじょわ、あとから、ふりこまれます。",
+     "kw": [
+      "代金は先に払い、",
+      {
+       "t": "補助は、 *あとから* 振り込まれます",
+       "icon": "yen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "テレビ朝日・ABEMA・NHK・経済産業省（報道・発表）",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "米中首脳",
+     "state": "15日会談・休戦延長が焦点",
+     "icon": "key"
+    },
+    {
+     "label": "EV補助金",
+     "state": "1月登録分から再開へ",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ],
+   "min_dur": 3.0
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
