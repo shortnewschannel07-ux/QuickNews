@@ -1,0 +1,266 @@
+{
+ "direction": "1本目は国会。紫の pop で『消費減税法が成立』を1コマ目から出し、自由演出の票の棒グラフで『賛成126・反対117』を実数の比で伸ばして委員会否決からの逆転を見せ、黄『何が変わる？』→珊瑚『なぜ大事？（初の引き下げ）』。2本目は景気なので morph の spark で『＋27』の数字が動いて始め、用語『日銀短観』→橙『これからどうなる？（18日の日銀会合）』。前日の紺 pop・G20の地図・nodes・時間軸、前々日の青 pop を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.15 TUE",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "消費減税法が成立、食料品1%へ｜短観、製造業7期連続改善",
+ "cover": {
+  "label": "政治｜経済　きょうの2本",
+  "title": "消費減税法が\n *成立* \n短観は7期連続改善",
+  "sub": "いつから、何が1%に？\n日銀は利上げする？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信",
+   "bg": "violet",
+   "kicker": "参院本会議・14日",
+   "text": "消費減税法が\n *成立*",
+   "size": 120,
+   "icon": "vote",
+   "marquee": "消費税",
+   "sub": "食料品の税率 来年4月から1%に",
+   "beats": [
+    {
+     "say": "食料品の消費税を下げる法律が、14日、成立しました。",
+     "reading": "しょくりょうひんの、しょうひぜいを、さげる、ほうりつが、じゅうよっかに、せいりつしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信",
+   "title": "参院で *逆転可決*",
+   "html": "<div class=\"vrow\" data-at=\"A\" style=\"top:560px\"><div class=\"vlb\"><span class=\"ic\">{{picto:vote:52:0.3}}</span>賛成</div><div class=\"vbar vyes\" id=\"vy\"></div><div class=\"vn vny\" id=\"vny\">126</div></div><div class=\"vrow\" data-at=\"B\" style=\"top:740px\"><div class=\"vlb\"><span class=\"ic\">{{picto:people:52:0.6}}</span>反対</div><div class=\"vbar vno\" id=\"vn\"></div><div class=\"vn\" id=\"vnn\">117</div></div><div class=\"vnote\" data-at=\"C\"><span class=\"ic\">{{picto:gavel:50:1.5}}</span>11日の委員会では 19対20で否決</div>",
+   "css": ".vrow{position:absolute;left:96px;right:96px;height:150px;opacity:0}\n.vlb{position:absolute;left:0;top:0;font-size:46px;font-weight:900;color:#14213D;display:flex;align-items:center;gap:12px}\n.vlb .ic,.vnote .ic{width:56px;height:56px;display:flex;align-items:center;justify-content:center;flex:none}\n.vbar{position:absolute;left:0;top:72px;height:64px;width:0;border-radius:14px}\n.vyes{background:#1F5BD8}\n.vno{background:#9AA6BF}\n.vn{position:absolute;top:58px;font-size:64px;font-weight:900;color:#5B6680;font-feature-settings:'tnum'}\n.vny{color:#1F5BD8}\n.vnote{position:absolute;left:96px;right:96px;top:950px;height:100px;border-radius:24px;background:#fff;box-shadow:0 8px 30px rgba(14,30,70,.12);display:flex;align-items:center;gap:14px;padding:0 26px;font-size:42px;font-weight:700;color:#14213D;box-sizing:border-box;white-space:nowrap;opacity:0;border-left:10px solid #E8831C}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst W=690;\nconst T={A:0.2,B:0.5,C:Math.max(1.6,(__B[1]||1.8)-0.1)};\nconst els=[...document.querySelectorAll('[data-at]')];\nconst vy=document.getElementById('vy'),vn=document.getElementById('vn'),ny=document.getElementById('vny'),nn=document.getElementById('vnn');\n__tick.push(t=>{els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.45);e.style.opacity=v.toFixed(3);e.style.transform='translateX('+(40*(1-v)).toFixed(1)+'px)';});const a=ez((t-0.4)/1.1),b=ez((t-0.7)/1.1);vy.style.width=(W*a).toFixed(1)+'px';vn.style.width=(W*117/126*b).toFixed(1)+'px';ny.style.left=(W*a+20).toFixed(1)+'px';nn.style.left=(W*117/126*b+20).toFixed(1)+'px';ny.textContent=Math.round(126*a);nn.textContent=Math.round(117*b);});",
+   "beats": [
+    {
+     "say": "参議院の本会議で、賛成126票、反対117票で可決されました。",
+     "reading": "さんぎいんの、ほんかいぎで、さんせい、ひゃくにじゅうろっぴょう、はんたい、ひゃくじゅうななひょうで、かけつされました。"
+    },
+    {
+     "say": "11日の委員会では、19対20で否決されていました。",
+     "reading": "じゅういちにちの、いいんかいでわ、じゅうきゅう、たい、にじゅうで、ひけつ、されていました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信",
+   "label": "何が変わる？",
+   "label_icon": "key",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "来年4月から2年間、食料品の税率が、8%から1%になります。",
+     "reading": "らいねん、しがつから、にねんかん、しょくりょうひんの、ぜいりつが、はちパーセントから、いちパーセントに、なります。",
+     "kw": [
+      "来年4月から2年間、",
+      {
+       "t": "食料品の税率が、8%から *1%* に",
+       "icon": "down"
+      }
+     ]
+    },
+    {
+     "say": "残る1%分も、働く人への給付で補い、実質ゼロをめざします。",
+     "reading": "のこる、いちパーセントぶんも、はたらく、ひとへの、きゅうふで、おぎない、じっしつ、ゼロを、めざします。",
+     "kw": [
+      "残る1%分も、",
+      "働く人への給付で補い、",
+      {
+       "t": " *実質ゼロ* をめざす",
+       "icon": "people"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "税率の引き下げは、1989年の消費税導入以来、初めてです。",
+     "reading": "ぜいりつの、ひきさげわ、せんきゅうひゃくはちじゅうきゅうねんの、しょうひぜい、どうにゅう、いらい、はじめてです。",
+     "kw": [
+      "税率の引き下げは、",
+      "1989年の消費税導入以来、",
+      {
+       "t": " *初めて* です",
+       "icon": "yen"
+      }
+     ]
+    },
+    {
+     "say": "委員会で否決された法案の逆転可決は、47年ぶりです。",
+     "reading": "いいんかいで、ひけつされた、ほうあんの、ぎゃくてんかけつわ、よんじゅうななねんぶりです。",
+     "kw": [
+      "委員会で否決された法案の",
+      {
+       "t": " *逆転可決* は、47年ぶりです",
+       "icon": "gavel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "経済｜景気",
+   "source": "NHK・日本銀行",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "chart",
+     "visual": "spark",
+     "kicker": "2本目は 景気・日銀短観",
+     "big": "大企業製造業",
+     "number": 27,
+     "prefix": "+",
+     "unit": "ポイント"
+    },
+    {
+     "bg": "white",
+     "icon": "arrow",
+     "kicker": "3か月前より 3ポイント改善",
+     "big": " *7期連続* で改善",
+     "size": 104
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。日銀短観で、大企業製造業の景気の実感は、プラス27ポイントでした。",
+     "reading": "にほんめ。にちぎんたんかんで、だいきぎょう、せいぞうぎょうの、けいきの、じっかんわ、プラス、にじゅうななポイントでした。"
+    },
+    {
+     "say": "3か月前より3ポイント上がり、7期連続の改善です。",
+     "reading": "さんかげつまえより、さんポイント、あがり、ななきれんぞくの、かいぜんです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "経済｜景気",
+   "source": "NHK・日本銀行",
+   "term": "日銀短観",
+   "reading": "にちぎんたんかん（全国企業短期経済観測調査）",
+   "eyebrow": "今日の用語",
+   "icon": "chart",
+   "beats": [
+    {
+     "say": "日銀短観は、日本銀行が3か月ごとに、企業に景気の実感を聞く調査です。",
+     "reading": "にちぎんたんかんわ、にっぽんぎんこうが、さんかげつごとに、きぎょうに、けいきの、じっかんを、きく、ちょうさです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜景気",
+   "source": "NHK・OANDA証券",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "日銀は、18日までの会合で、追加の利上げを判断します。",
+     "reading": "にちぎんわ、じゅうはちにちまでの、かいごうで、ついかの、りあげを、はんだんします。",
+     "kw": [
+      "日銀は、18日までの会合で、",
+      {
+       "t": "追加の *利上げ* を判断します",
+       "icon": "up"
+      }
+     ]
+    },
+    {
+     "say": "利上げになれば、住宅ローンや預金の金利にも響きます。",
+     "reading": "りあげに、なれば、じゅうたくローンや、よきんの、きんりにも、ひびきます。",
+     "kw": [
+      "利上げになれば、",
+      {
+       "t": " *住宅ローン* や",
+       "icon": "home"
+      },
+      "預金の金利にも響きます"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "時事通信・NHK・日本銀行（報道・発表）",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "消費減税法",
+     "state": "来年4月から食料品1%",
+     "icon": "key"
+    },
+    {
+     "label": "日銀短観",
+     "state": "製造業+27・7期連続改善",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ],
+   "min_dur": 3.0
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
