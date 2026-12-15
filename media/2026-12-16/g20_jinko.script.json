@@ -1,0 +1,306 @@
+{
+ "direction": "1本目は国際会議。青の pop で『G20でロシアに非難相次ぐ』を1コマ目から出し、globe の route でモスクワ→マイアミを結んで『プーチン氏はオンライン参加』を見せ、ミント『欧州は？』→陽色『アメリカは？』→橙『これからどうなる？』で立場の違いを順に整理。2本目は暮らしなので白地の headline（people のピクト）で『人口が増えた186市区町村』から入り、自由演出の点グラフで186個の点のうち92個が青に変わる形で『約半数は外国人住民の増加』を一目で見せ、珊瑚『背景』→紫『なぜ大事？』。前日の紫 pop・票の棒グラフ・spark・用語場面を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.16 WED",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "G20でロシアに非難相次ぐ｜人口増の市区町村、半数は外国人住民増で",
+ "cover": {
+  "label": "国際｜暮らし　きょうの2本",
+  "title": "G20で\n *ロシアに非難* \n人口増の半数は外国人",
+  "sub": "ウクライナの停戦は続く？\n人口が増えた町の理由は？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "国際｜G20",
+   "source": "NHK・AFP通信",
+   "bg": "blue",
+   "kicker": "G20首脳会議・アメリカ",
+   "text": "G20で\n *ロシアに非難* ",
+   "size": 116,
+   "icon": "globe",
+   "marquee": "G20",
+   "marquee_top": 790,
+   "sub": "ウクライナ情勢が 主な議題に",
+   "beats": [
+    {
+     "say": "アメリカで開かれたG20首脳会議で、ウクライナ情勢が議題になりました。",
+     "reading": "アメリカで、ひらかれた、ジートゥエンティー、しゅのうかいぎで、ウクライナじょうせいが、ぎだいに、なりました。"
+    }
+   ]
+  },
+  {
+   "type": "globe",
+   "mode": "route",
+   "open": true,
+   "story": 1,
+   "section": "国際｜G20",
+   "source": "NHK・AFP通信",
+   "title": "プーチン氏は *オンライン*",
+   "from": [
+    "モスクワ",
+    "プーチン大統領"
+   ],
+   "from_at": [
+    37.62,
+    55.75
+   ],
+   "from_id": "643",
+   "to": [
+    "マイアミ",
+    "G20の会場"
+   ],
+   "to_at": [
+    -80.19,
+    25.76
+   ],
+   "to_id": "840",
+   "chip": "dot",
+   "beats": [
+    {
+     "say": "ロシアのプーチン大統領は、オンラインで参加しました。",
+     "reading": "ロシアの、プーチンだいとうりょうわ、オンラインで、さんかしました。"
+    },
+    {
+     "say": "AFP通信によると、侵攻を正当化し、欧米の制裁を非難しました。",
+     "reading": "エーエフピーつうしんに、よると、しんこうを、せいとうかし、おうべいの、せいさいを、ひなんしました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜G20",
+   "source": "NHK・AFP通信",
+   "label": "ヨーロッパは？",
+   "label_icon": "globe",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "英仏独の首脳は、そろってプーチン氏を非難し、戦争の終結を求めました。",
+     "reading": "イギリス、フランス、ドイツの、しゅのうわ、そろって、プーチンしを、ひなんし、せんそうの、しゅうけつを、もとめました。",
+     "kw": [
+      "英仏独の首脳は、",
+      "そろってプーチン氏を非難し、",
+      {
+       "t": " *戦争の終結* を求めました",
+       "icon": "alert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜G20",
+   "source": "NHK・AFP通信",
+   "label": "アメリカは？",
+   "label_icon": "gov",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "議長のトランプ大統領は、ウクライナ側の同意も必要だという考えを示しました。",
+     "reading": "ぎちょうの、トランプだいとうりょうわ、ウクライナがわの、どういも、ひつようだという、かんがえを、しめしました。",
+     "kw": [
+      "議長のトランプ大統領は、",
+      {
+       "t": "ウクライナ側の *同意* も必要だ",
+       "icon": "scale"
+      },
+      "という考えを示しました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜G20",
+   "source": "NHK・AFP通信",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "フランスの大統領は、年末年始の停戦を、恒久的な停戦につなげるよう提案しました。",
+     "reading": "フランスの、だいとうりょうわ、ねんまつねんしの、ていせんを、こうきゅうてきな、ていせんに、つなげるよう、ていあんしました。",
+     "kw": [
+      "フランスの大統領は、",
+      {
+       "t": "年末年始の *停戦* を、",
+       "icon": "calendar"
+      },
+      "恒久的な停戦につなげるよう提案"
+     ]
+    },
+    {
+     "say": "停戦が守られるかが、これからの焦点です。",
+     "reading": "ていせんが、まもられるかが、これからの、しょうてんです。",
+     "kw": [
+      {
+       "t": "停戦が *守られるか* が、",
+       "icon": "key"
+      },
+      "これからの焦点です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "open": true,
+   "story": 2,
+   "section": "暮らし｜人口",
+   "source": "NHK",
+   "icon": "people",
+   "eyebrow": "2本目は 暮らし・人口",
+   "text": "人口が増えた\n *186* 市区町村",
+   "size": 116,
+   "sub": "ことしの人口が 去年より増えた（NHKまとめ）",
+   "beats": [
+    {
+     "say": "2本目。ことし人口が去年より増えた市区町村は、全国で186でした。",
+     "reading": "にほんめ。ことし、じんこうが、きょねんより、ふえた、しくちょうそんわ、ぜんこくで、ひゃくはちじゅうろくでした。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "暮らし｜人口",
+   "source": "NHK",
+   "title": "増えた理由は *外国人住民*",
+   "html": "<div class=\"dg\" id=\"dg\"></div><div class=\"dlg\" data-at=\"A\"><span class=\"sw sw1\"></span>人口が増えた 186</div><div class=\"dlg\" data-at=\"B\" style=\"top:1020px\"><span class=\"sw sw2\"></span>うち 外国人住民の増加で 92</div>",
+   "css": ".dg{position:absolute;left:96px;top:640px;width:888px;height:288px}\n.dg i{position:absolute;width:28px;height:28px;border-radius:50%;background:#C9CFDB;opacity:0}\n.dg i.f{background:#1F5BD8}\n.dlg{position:absolute;left:96px;top:958px;font-size:44px;font-weight:900;color:#14213D;display:flex;align-items:center;gap:16px;opacity:0;white-space:nowrap}\n.sw{width:34px;height:34px;border-radius:50%;display:inline-block;flex:none}\n.sw1{background:#C9CFDB}.sw2{background:#1F5BD8}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst g=document.getElementById('dg');const N=186,F=92,C=24,P=36;const ds=[];\nfor(let i=0;i<N;i++){const d=document.createElement('i');d.style.left=((i%C)*P)+'px';d.style.top=(Math.floor(i/C)*P)+'px';g.appendChild(d);ds.push(d);}\nconst tB=1.1;\nconst T={A:0.9,B:tB+0.5};const els=[...document.querySelectorAll('[data-at]')];\n__tick.push(t=>{ds.forEach((d,i)=>{const v=ez((t-0.1-i*0.004)/0.35);d.style.opacity=v.toFixed(3);d.style.transform='scale('+(0.4+0.6*v).toFixed(3)+')';\n if(i<F){const w=ez((t-tB-i*0.008)/0.3);if(w>0.5)d.classList.add('f');else d.classList.remove('f');}});\n els.forEach(e=>{const v=ez((t-T[e.dataset.at])/0.4);e.style.opacity=v.toFixed(3);e.style.transform='translateX('+(40*(1-v)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "そのおよそ半数では、日本人の住民は減っていました。",
+     "reading": "その、およそ、はんすうでわ、にほんじんの、じゅうみんわ、へっていました。"
+    },
+    {
+     "say": "外国人の住民が増えたことで、全体の人口が増えたのです。",
+     "reading": "がいこくじんの、じゅうみんが、ふえたことで、ぜんたいの、じんこうが、ふえたのです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜人口",
+   "source": "NHK",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "日本全体では、人口の減少が続いています。",
+     "reading": "にほんぜんたいでわ、じんこうの、げんしょうが、つづいています。",
+     "kw": [
+      "日本全体では、",
+      {
+       "t": "人口の *減少* が続いています",
+       "icon": "down"
+      }
+     ]
+    },
+    {
+     "say": "外国人住民による増加は、都市部でも見られます。",
+     "reading": "がいこくじん、じゅうみんによる、ぞうかわ、としぶでも、みられます。",
+     "kw": [
+      "外国人住民による増加は、",
+      {
+       "t": " *都市部* でも見られます",
+       "icon": "home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜人口",
+   "source": "NHK",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "多くの地域で、外国人の住民が、人口を支える形になっています。",
+     "reading": "おおくの、ちいきで、がいこくじんの、じゅうみんが、じんこうを、ささえる、かたちに、なっています。",
+     "kw": [
+      "多くの地域で、",
+      {
+       "t": "外国人の住民が、 *人口を支える* ",
+       "icon": "people"
+      },
+      "形になっています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・AFP通信（報道）",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "G20",
+     "state": "欧州がロシアに終戦を要求",
+     "icon": "key"
+    },
+    {
+     "label": "人口増の市区町村",
+     "state": "186・約半数は外国人増",
+     "icon": "home"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ],
+   "min_dur": 3.0
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
