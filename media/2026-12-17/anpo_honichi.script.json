@@ -1,0 +1,311 @@
+{
+ "direction": "1本目は国内政治。紫の pop で『安保3文書 きょうにも合意へ』を1コマ目から出し、自由演出で非核三原則の3枚の札（持たず・作らず・持ち込ませず）を並べて『持ち込ませず』だけに焦点の枠が付く形で論点を一目で見せ、ミント『原潜は？』→陽色『なぜ大事？』→橙『これからどうなる？』。2本目は経済・観光なので、白地から青へ広がる morph（地球儀→数字 362万人）で始め、黄『なぜ増えた？』→珊瑚『注目は？』。前日の青 pop・route・headline・点グラフを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.17 THU",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "安保3文書、与党きょうにも合意へ｜11月の訪日客、過去最多362万人",
+ "cover": {
+  "label": "政治｜経済　きょうの2本",
+  "title": "安保3文書\n *きょうにも合意* へ\n訪日客は11月最多",
+  "sub": "非核三原則はどうなる？\n訪日客が増えた理由は？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜安全保障",
+   "source": "共同通信・NHK",
+   "bg": "violet",
+   "kicker": "自民党と日本維新の会",
+   "text": "安保3文書\n *きょうにも合意* へ",
+   "size": 112,
+   "icon": "gov",
+   "marquee": "安保",
+   "marquee_top": 790,
+   "sub": "合意すれば あす閣議決定の方針",
+   "beats": [
+    {
+     "say": "安全保障関連の3文書の改定で、自民党と維新の会が、きょうにも大筋合意する見通しです。",
+     "reading": "あんぜんほしょう、かんれんの、さんぶんしょの、かいていで、じみんとうと、いしんのかいが、きょうにも、おおすじ、ごういする、みとおしです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜安全保障",
+   "source": "共同通信・NHK・時事通信",
+   "title": "焦点は *非核三原則*",
+   "html": "<div class=\"nk\"><div class=\"nc\" data-i=\"0\"><span class=\"nn\">1</span>核を<b>持たず</b></div><div class=\"nc\" data-i=\"1\"><span class=\"nn\">2</span>核を<b>作らず</b></div><div class=\"nc\" data-i=\"2\" id=\"nc3\"><span class=\"nn\">3</span>核を<b>持ち込ませず</b></div></div><div class=\"ntag\" id=\"ntag\">維新は 見直しを主張</div>",
+   "css": ".nk{position:absolute;left:96px;top:560px;width:888px}\n.nc{position:relative;height:108px;margin-bottom:22px;border-radius:24px;background:#fff;border:4px solid #D5DBE7;display:flex;align-items:center;gap:28px;padding-left:32px;font-size:58px;font-weight:700;color:#14213D;opacity:0;box-sizing:border-box}\n.nc b{font-weight:900;color:#1F5BD8}\n.nn{width:64px;height:64px;border-radius:50%;background:#14213D;color:#fff;font-size:38px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none}\n.nc.hot{border-color:#F28C28}\n.ntag{position:absolute;left:96px;top:980px;font-size:46px;font-weight:900;color:#fff;background:#F28C28;padding:10px 26px;border-radius:14px;opacity:0}\n.nnote{position:absolute;left:96px;top:1150px;font-size:42px;font-weight:700;color:#14213D;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst cs=[...document.querySelectorAll('.nc')];const c3=document.getElementById('nc3');const tg=document.getElementById('ntag');\nconst tH=(__B[1]||1.6)+0.2;\n__tick.push(t=>{cs.forEach((c,i)=>{const v=ez((t-0.15-i*0.25)/0.4);c.style.opacity=(i<2&&t>tH?(1-0.55*ez((t-tH)/0.4)):v).toFixed(3);c.style.transform='translateX('+(60*(1-v)).toFixed(1)+'px)';});\nif(t>tH)c3.classList.add('hot');else c3.classList.remove('hot');\nconst a=ez((t-tH-0.1)/0.4);tg.style.opacity=a.toFixed(3);tg.style.transform='translateY('+(20*(1-a)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "焦点の一つは、核を持たず、作らず、持ち込ませずという、非核三原則の扱いです。",
+     "reading": "しょうてんの、ひとつわ、かくを、もたず、つくらず、もちこませずという、ひかくさんげんそくの、あつかいです。"
+    },
+    {
+     "say": "維新は、持ち込ませずを見直すべきだと主張してきました。",
+     "reading": "いしんわ、もちこませずを、みなおすべきだと、しゅちょうしてきました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜安全保障",
+   "source": "共同通信・NHK・時事通信",
+   "label": "原潜は？",
+   "label_icon": "ship",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "原子力潜水艦を持つかどうかも、もう一つの焦点です。",
+     "reading": "げんしりょく、せんすいかんを、もつかどうかも、もうひとつの、しょうてんです。",
+     "kw": [
+      {
+       "t": " *原子力潜水艦* を",
+       "icon": "ship"
+      },
+      "持つかどうかも、",
+      "もう一つの焦点です"
+     ]
+    },
+    {
+     "say": "16日の協議で、両党の歩み寄りが見られたと報じられています。",
+     "reading": "じゅうろくにちの、きょうぎで、りょうとうの、あゆみよりが、みられたと、ほうじられています。",
+     "kw": [
+      "16日の協議で、",
+      {
+       "t": "両党の *歩み寄り* が",
+       "icon": "scale"
+      },
+      "見られたと報じられています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜安全保障",
+   "source": "共同通信・NHK",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "3文書は、日本の防衛政策の土台になる文書です。",
+     "reading": "さんぶんしょわ、にほんの、ぼうえいせいさくの、どだいになる、ぶんしょです。",
+     "kw": [
+      "3文書は、",
+      {
+       "t": "日本の *防衛政策* の",
+       "icon": "doc"
+      },
+      "土台になる文書です"
+     ]
+    },
+    {
+     "say": "非核三原則は、長く国是とされてきた原則です。",
+     "reading": "ひかくさんげんそくわ、ながく、こくぜとされてきた、げんそくです。",
+     "kw": [
+      "非核三原則は、",
+      {
+       "t": "長く *国是* とされてきた",
+       "icon": "key"
+      },
+      "原則です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜安全保障",
+   "source": "共同通信・NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "政府は、与党が合意すれば、あす3文書を閣議決定する方針です。",
+     "reading": "せいふわ、よとうが、ごういすれば、あす、さんぶんしょを、かくぎけっていする、ほうしんです。",
+     "kw": [
+      "政府は、与党が合意すれば、",
+      {
+       "t": "あす *閣議決定* する方針",
+       "icon": "calendar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "経済｜観光",
+   "source": "日本政府観光局",
+   "anchor_offset": 1,
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "globe",
+     "visual": "globe",
+     "kicker": "2本目は 経済・観光",
+     "big": "11月の訪日客\n *過去最多*",
+     "target": [
+      139.7,
+      35.7
+     ],
+     "pin": "日本",
+     "hl": [
+      "392"
+     ]
+    },
+    {
+     "bg": "blue",
+     "icon": "globe",
+     "visual": "records",
+     "number": 362,
+     "unit": "万人",
+     "prefix": "11月",
+     "kicker": "去年の11月より3.0%増",
+     "big": "11月として\n *過去最多*",
+     "target": [
+      139.7,
+      35.7
+     ]
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。11月の訪日客は、11月として過去最多でした。",
+     "reading": "にほんめ。じゅういちがつの、ほうにちきゃくわ、じゅういちがつとして、かこさいたでした。"
+    },
+    {
+     "say": "およそ362万人で、去年の11月より3パーセント増えました。",
+     "reading": "およそ、さんびゃくろくじゅうにまんにんで、きょねんの、じゅういちがつより、さんパーセント、ふえました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜観光",
+   "source": "日本政府観光局",
+   "label": "なぜ増えた？",
+   "label_icon": "key",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "日本政府観光局によると、紅葉の季節で、旅行の需要が高まりました。",
+     "reading": "にほんせいふ、かんこうきょくに、よると、こうようの、きせつで、りょこうの、じゅようが、たかまりました。",
+     "kw": [
+      "日本政府観光局によると、",
+      {
+       "t": " *紅葉の季節* で",
+       "icon": "plane"
+      },
+      "旅行の需要が高まりました"
+     ]
+    },
+    {
+     "say": "東南アジアの一部では、祝日に合わせた旅行も増えました。",
+     "reading": "とうなんアジアの、いちぶでわ、しゅくじつに、あわせた、りょこうも、ふえました。",
+     "kw": [
+      "東南アジアの一部では、",
+      {
+       "t": " *祝日* に合わせた旅行も",
+       "icon": "calendar"
+      },
+      "増えました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜観光",
+   "source": "日本政府観光局",
+   "label": "注目は？",
+   "label_icon": "globe",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "韓国からの旅行者は、11月までの合計で、1つの国や地域として初めて1000万人を超えました。",
+     "reading": "かんこくからの、りょこうしゃわ、じゅういちがつまでの、ごうけいで、ひとつの、くにや、ちいきとして、はじめて、いっせんまんにんを、こえました。",
+     "kw": [
+      "韓国からの旅行者は、11月までの合計で、",
+      {
+       "t": "初めて *1000万人* 超え",
+       "icon": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "共同通信・NHK・時事通信・日本政府観光局",
+   "title": "ここだけ *押さえる*",
+   "rows": [
+    {
+     "label": "安保3文書",
+     "state": "非核三原則・原潜が焦点",
+     "icon": "key"
+    },
+    {
+     "label": "11月の訪日客",
+     "state": "362万人で11月の最多",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ],
+   "min_dur": 3.0
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
