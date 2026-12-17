@@ -1,0 +1,311 @@
+{
+ "direction": "1本目は財政。橙の pop で『来年度予算案 140兆円超へ』を1コマ目から出し、自由演出で今年度122.3兆円と来年度140兆円超の棒を実数の比で伸ばして『過去最大』を一目で見せ、紺『お金はどこから？』→用語『国債』→紫『なぜ大事？（利払い費）』。2本目は国際なので白地の headline（地球のピクト）で入り、nodes で日本→世界銀行→ウクライナのお金の流れを示し、青『G7では？』→ミント『これからどうなる？』。前日の紫 pop・3枚の札・地球儀の morph・黄/珊瑚の kw を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.18 FRI",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "来年度予算案、140兆円超へ｜ウクライナ支援に5600億円",
+ "cover": {
+  "label": "経済｜国際　きょうの2本",
+  "title": "来年度予算案\n *140兆円超* へ\nウクライナ支援も",
+  "sub": "お金はどこから集める？\n日本は5600億円を拠出"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "共同通信",
+   "bg": "orange",
+   "kicker": "2027年度・共同通信",
+   "text": "来年度予算案\n *140兆円超* へ",
+   "size": 112,
+   "icon": "yen",
+   "marquee": "予算",
+   "sub": "3年連続で 過去最大を更新",
+   "beats": [
+    {
+     "say": "共同通信によると、来年度の国の予算案は、140兆円を超える見通しです。",
+     "reading": "きょうどうつうしんに、よると、らいねんどの、くにの、よさんあんわ、ひゃくよんじゅっちょうえんを、こえる、みとおしです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "共同通信",
+   "title": "今年度より *大きく増加*",
+   "html": "<div class=\"bw\"><div class=\"br\"><div class=\"bl\">2026年度 当初予算　<b style=\"color:#14213D\">122.3兆円</b></div><div class=\"bt\"></div></div><div class=\"br n\"><div class=\"bl\">2027年度 予算案　<b style=\"color:#1F5BD8;font-size:52px\">140兆円超</b></div><div class=\"bt\"></div></div><div class=\"ft\"><div class=\"btag\" id=\"btag\">3年連続で 過去最大</div><div class=\"why\" id=\"why\"><div>防衛費の増加</div><div>成長への投資</div></div></div></div>",
+   "css": ".bw{position:absolute;left:96px;top:600px;width:888px}\n.br{position:relative;margin-bottom:56px;opacity:0}\n.bl{font-size:42px;font-weight:700;color:#5A6478;margin-bottom:14px;white-space:nowrap}\n.bt{height:96px;border-radius:18px;background:#C9CFDB;width:0}\n.br.n .bt{background:#1F5BD8}\n.bv{position:absolute;right:0;top:0;font-size:52px;font-weight:900;color:#14213D;white-space:nowrap}\n.br.n .bv{color:#1F5BD8}\n.ft{position:relative;height:100px;margin-top:20px}\n.btag{position:absolute;left:0;top:0;font-size:46px;font-weight:900;color:#fff;background:#F28C28;padding:10px 26px;border-radius:14px;opacity:0;white-space:nowrap}\n.why{position:absolute;left:0;top:0;display:flex;gap:24px;opacity:0}\n.why div{font-size:46px;font-weight:900;color:#14213D;background:#fff;border:4px solid #1F5BD8;border-radius:18px;padding:14px 26px;white-space:nowrap}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst rs=[...document.querySelectorAll('.br')];const W=[776,888];\nconst tg=document.getElementById('btag');const wy=document.getElementById('why');\nconst t2=(__B[1]||3.0);\n__tick.push(t=>{rs.forEach((r,i)=>{const s0=0.15+i*0.7;const v=ez((t-s0)/0.4);r.style.opacity=v.toFixed(3);\n r.querySelector('.bt').style.width=(W[i]*ez((t-s0-0.1)/0.8)).toFixed(1)+'px';});\n const a=ez((t-1.7)/0.4);const b=ez((t-t2)/0.4);\n tg.style.opacity=(a*(1-b)).toFixed(3);tg.style.transform='translateY('+(20*(1-a)).toFixed(1)+'px)';\n wy.style.opacity=b.toFixed(3);wy.style.transform='translateY('+(30*(1-b)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "今年度の当初予算を大きく上回り、3年連続で過去最大です。",
+     "reading": "こんねんどの、とうしょよさんを、おおきく、うわまわり、さんねんれんぞくで、かこさいだいです。"
+    },
+    {
+     "say": "防衛費の増加や、成長に向けた投資の拡大が理由です。",
+     "reading": "ぼうえいひの、ぞうかや、せいちょうに、むけた、とうしの、かくだいが、りゆうです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "共同通信",
+   "label": "お金はどこから？",
+   "label_icon": "coin",
+   "bg": "navy",
+   "beats": [
+    {
+     "say": "税収は、90兆円以上を見込んでいます。",
+     "reading": "ぜいしゅうわ、きゅうじゅっちょうえん、いじょうを、みこんでいます。",
+     "kw": [
+      "税収は、",
+      {
+       "t": " *90兆円以上* を見込んでいます",
+       "icon": "yen"
+      }
+     ]
+    },
+    {
+     "say": "国債の発行は、40兆円程度に抑える方針です。",
+     "reading": "こくさいの、はっこうわ、よんじゅっちょうえん、ていどに、おさえる、ほうしんです。",
+     "kw": [
+      {
+       "t": " *国債* の発行は",
+       "icon": "doc"
+      },
+      "40兆円程度に抑える方針です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "共同通信",
+   "term": "国債",
+   "reading": "こくさい",
+   "eyebrow": "今日の用語",
+   "definition": "国がお金を借りるために発行する債券。国の借金にあたる。",
+   "icon": "coin",
+   "beats": [
+    {
+     "say": "国債は、国がお金を借りるために発行する債券です。",
+     "reading": "こくさいわ、くにが、おかねを、かりるために、はっこうする、さいけんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "共同通信",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "金利の上昇で、国債の利払い費も過去最大となる見通しです。",
+     "reading": "きんりの、じょうしょうで、こくさいの、利払い費も、かこさいだいと、なる、みとおしです。",
+     "kw": [
+      "金利の上昇で、",
+      {
+       "t": "国債の *利払い費* も",
+       "icon": "up"
+      },
+      "過去最大となる見通しです"
+     ]
+    },
+    {
+     "say": "国債の発行を抑えるのは、市場の信頼を保つためです。",
+     "reading": "こくさいの、はっこうを、おさえるのわ、しじょうの、しんらいを、たもつためです。",
+     "kw": [
+      "国債の発行を抑えるのは、",
+      {
+       "t": "市場の *信頼* を",
+       "icon": "key"
+      },
+      "保つためです"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "open": true,
+   "story": 2,
+   "section": "国際｜ウクライナ支援",
+   "source": "共同通信・日本経済新聞",
+   "icon": "globe",
+   "eyebrow": "2本目は 国際",
+   "text": "ウクライナ支援\n *5600億円* 追加",
+   "size": 108,
+   "sub": "G7財務相会議で 日本が表明",
+   "beats": [
+    {
+     "say": "2本目。日本は、ウクライナに5600億円の追加支援を行うと表明しました。",
+     "reading": "にほんめ。にほんわ、ウクライナに、ごせんろっぴゃくおくえんの、ついか、しえんを、おこなうと、ひょうめいしました。"
+    }
+   ]
+  },
+  {
+   "type": "nodes",
+   "story": 2,
+   "section": "国際｜ウクライナ支援",
+   "source": "共同通信・日本経済新聞",
+   "title": "お金の *流れ*",
+   "nodes": [
+    {
+     "key": "日本",
+     "value": "35億ドルを追加で拠出",
+     "icon": "yen"
+    },
+    {
+     "key": "世界銀行",
+     "value": "支援を実施",
+     "icon": "globe"
+    },
+    {
+     "key": "ウクライナ",
+     "value": "ロシアの侵攻を受ける",
+     "icon": "people"
+    }
+   ],
+   "beats": [
+    {
+     "say": "日本は35億ドルを出し、",
+     "reading": "にほんわ、さんじゅうごおくドルを、だし、"
+    },
+    {
+     "say": "世界銀行を通じて、",
+     "reading": "せかいぎんこうを、つうじて、"
+    },
+    {
+     "say": "ロシアの侵攻を受けるウクライナを支えます。",
+     "reading": "ロシアの、しんこうを、うける、ウクライナを、ささえます。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜ウクライナ支援",
+   "source": "共同通信・日本経済新聞",
+   "label": "G7では？",
+   "label_icon": "globe",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "中国の過剰生産も、問題視されました。",
+     "reading": "ちゅうごくの、かじょうせいさんも、もんだいしされました。",
+     "kw": [
+      {
+       "t": "中国の *過剰生産* も",
+       "icon": "factory"
+      },
+      "問題視されました"
+     ]
+    },
+    {
+     "say": "EVや鉄鋼などが、各国の雇用を損なっているとしています。",
+     "reading": "イーブイや、てっこうなどが、かっこくの、こようを、そこなっていると、しています。",
+     "kw": [
+      "EVや鉄鋼などが、",
+      {
+       "t": "各国の *雇用* を",
+       "icon": "people"
+      },
+      "損なっているとしています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜ウクライナ支援",
+   "source": "共同通信・日本経済新聞",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "G7の議長国は来年、フランスから米国に引き継がれます。",
+     "reading": "ジーセブンの、ぎちょうこくわ、らいねん、フランスから、べいこくに、ひきつがれます。",
+     "kw": [
+      "G7の議長国は来年、",
+      {
+       "t": "フランスから *米国* に",
+       "icon": "calendar"
+      },
+      "引き継がれます"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "共同通信・日本経済新聞",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "来年度予算案",
+     "state": "140兆円超で過去最大",
+     "icon": "key"
+    },
+    {
+     "label": "ウクライナ支援",
+     "state": "世銀通じ5600億円",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
