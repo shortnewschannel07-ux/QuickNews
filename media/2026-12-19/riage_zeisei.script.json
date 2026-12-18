@@ -1,0 +1,295 @@
+{
+ "direction": "1本目は金融政策。陽色の pop で『日銀 1.5%に利上げ』を1コマ目から出し、自由演出の階段グラフで0.75%→1.0%→1.25%→1.5%と1段ずつ上がる様子を見せて『年3回・37年ぶり』を一目で伝え、用語『政策金利』→ミント『私たちへの影響（住宅ローン）』→珊瑚『これからどうなる？』。2本目は暮らしの税なので、白地から青へ移る morph（書類の束→4800億円）で入り、紫『何が変わる？』→青『これからどうなる？』。前日の橙 pop・横棒・headline・nodes、前々日の紫 pop・3枚の札を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.19 SAT",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "日銀、1.5%に利上げ｜税制改正大綱を決定",
+ "cover": {
+  "label": "経済｜暮らし　きょうの2本",
+  "title": "日銀が利上げ\n金利 *1.5%* へ\n税制改正も決定",
+  "sub": "住宅ローンはどうなる？\n子育て支援に新しい減税"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜金融政策",
+   "source": "NHK",
+   "bg": "sun",
+   "kicker": "日本銀行・12月18日",
+   "text": "日銀が利上げ\n金利 *1.5%* へ",
+   "size": 116,
+   "icon": "up",
+   "marquee": "利上げ",
+   "sub": "政策金利を 1.25%から引き上げ",
+   "beats": [
+    {
+     "say": "日銀は、政策金利を1.5%程度に引き上げると決めました。",
+     "reading": "にちぎんわ、せいさくきんりを、いってんごパーセントていどに、ひきあげると、きめました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜金融政策",
+   "source": "NHK・日本銀行",
+   "title": "ことし *3回目* の利上げ",
+   "html": "<div class=\"sw\"><div class=\"st\" id=\"s0\"><div class=\"sv\">0.75%</div><div class=\"sb\"></div><div class=\"sl\">25年12月</div></div><div class=\"st\" id=\"s1\"><div class=\"sv\">1.0%</div><div class=\"sb\"></div><div class=\"sl\">26年6月</div></div><div class=\"st\" id=\"s2\"><div class=\"sv\">1.25%</div><div class=\"sb\"></div><div class=\"sl\">9月</div></div><div class=\"st n\" id=\"s3\"><div class=\"sv\">1.5%</div><div class=\"sb\"></div><div class=\"sl\">12月</div></div></div><div class=\"stag\" id=\"stag\">年3回は バブル期以来 37年ぶり</div>",
+   "css": ".sw{position:absolute;left:96px;top:540px;width:888px;height:470px}\n.st{position:absolute;bottom:70px;width:192px;opacity:0}\n#s0{left:0}#s1{left:232px}#s2{left:464px}#s3{left:696px}\n.sb{position:absolute;bottom:0;left:0;width:192px;height:0;border-radius:16px 16px 0 0;background:#C9CFDB}\n.st.n .sb{background:#1F5BD8}\n.sv{position:absolute;left:0;width:192px;text-align:center;font-size:48px;font-weight:900;color:#14213D;white-space:nowrap}\n.st.n .sv{color:#1F5BD8;font-size:58px}\n.sl{position:absolute;left:0;width:192px;top:16px;text-align:center;font-size:40px;font-weight:700;color:#5A6478;white-space:nowrap}\n.stag{position:absolute;left:96px;top:1030px;font-size:46px;font-weight:900;color:#fff;background:#F28C28;padding:10px 26px;border-radius:14px;opacity:0;white-space:nowrap}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst H=[160,213,267,320];\nconst t2=(__B[1]||2.6);\nconst tg=document.getElementById('stag');\n__tick.push(t=>{for(let i=0;i<4;i++){const el=document.getElementById('s'+i);const s0=0.15+i*0.45;const v=ez((t-s0)/0.35);el.style.opacity=v.toFixed(3);\n const h=H[i]*ez((t-s0)/0.6);el.querySelector('.sb').style.height=h.toFixed(1)+'px';el.querySelector('.sv').style.bottom=(h+14).toFixed(1)+'px';}\n const a=ez((t-t2)/0.4);tg.style.opacity=a.toFixed(3);tg.style.transform='translateY('+(24*(1-a)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "6月、9月に続いて、ことし3回目の利上げです。",
+     "reading": "ろくがつ、くがつに、つづいて、ことし、さんかいめの、りあげです。"
+    },
+    {
+     "say": "1年に3回の利上げは、バブル期以来、37年ぶりです。",
+     "reading": "いちねんに、さんかいの、りあげわ、バブルきいらい、さんじゅうななねんぶりです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜金融政策",
+   "source": "NHK・日本銀行",
+   "term": "政策金利",
+   "reading": "せいさくきんり",
+   "eyebrow": "今日の用語",
+   "definition": "日銀が金融政策で目標にする短期の金利。預金やローンの金利のもとになる。",
+   "icon": "yen",
+   "beats": [
+    {
+     "say": "政策金利は、預金やローンの金利のもとになる、短期の金利です。",
+     "reading": "せいさくきんりわ、よきんや、ローンの、きんりの、もとになる、たんきの、きんりです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜金融政策",
+   "source": "All About",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "変動型の住宅ローンの金利が0.25%上がると、3000万円の借り入れで、利息は月6250円増えます。",
+     "reading": "へんどうがたの、じゅうたくローンの、きんりが、れいてんにじゅうごパーセント、あがると、さんぜんまんえんの、かりいれで、りそくわ、つきに、ろくせんにひゃくごじゅうえん、ふえます。",
+     "kw": [
+      {
+       "t": "変動型の *住宅ローン* の金利が",
+       "icon": "home"
+      },
+      "3000万円の借り入れで、",
+      "利息は月6250円増えます"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜金融政策",
+   "source": "NHK・OANDA",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "植田総裁は会見で、今後も利上げを進める考えを示しました。",
+     "reading": "うえだそうさいわ、かいけんで、こんごも、りあげを、すすめる、かんがえを、しめしました。",
+     "kw": [
+      "植田総裁は会見で、",
+      {
+       "t": "今後も *利上げ* を進める考えを示しました",
+       "icon": "up"
+      }
+     ]
+    },
+    {
+     "say": "為替の動きが、重要な判断材料になるとしています。",
+     "reading": "かわせの、うごきが、じゅうような、はんだんざいりょうに、なると、しています。",
+     "kw": [
+      {
+       "t": " *為替* の動きが、",
+       "icon": "coin"
+      },
+      "重要な判断材料になるとしています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜税制",
+   "source": "時事通信・NHK",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "2本目は 税制",
+     "big": "税制改正大綱\n *決定*",
+     "size": 96
+    },
+    {
+     "bg": "blue",
+     "icon": "arrow",
+     "visual": "cards",
+     "kicker": "東京都の税収",
+     "number": 4800,
+     "unit": "億円",
+     "big": "地方へ *配り直し*",
+     "size": 84
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。自民党と維新の会は、税制改正大綱を決めました。",
+     "reading": "にほんめ。じみんとうと、いしんのかいわ、ぜいせいかいせいたいこうを、きめました。"
+    },
+    {
+     "say": "東京都の税収、およそ4800億円を、地方に配り直します。",
+     "reading": "とうきょうとの、ぜいしゅう、およそ、よんせんはっぴゃくおくえんを、ちほうに、くばりなおします。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "暮らし｜税制",
+   "source": "時事通信",
+   "term": "税制改正大綱",
+   "reading": "ぜいせいかいせいたいこう",
+   "eyebrow": "今日の用語",
+   "definition": "与党が毎年まとめる税の見直し方針。",
+   "icon": "doc",
+   "beats": [
+    {
+     "say": "税制改正大綱は、与党が毎年まとめる、税の見直し方針です。",
+     "reading": "ぜいせいかいせいたいこうわ、よとうが、まいとし、まとめる、ぜいの、みなおし、ほうしんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜税制",
+   "source": "時事通信",
+   "label": "何が変わる？",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "ベビーシッターなどの利用料は、20%が所得税から差し引かれます。",
+     "reading": "ベビーシッターなどの、りようりょうわ、にじゅっパーセントが、しょとくぜいから、さしひかれます。",
+     "kw": [
+      {
+       "t": " *ベビーシッター* などの利用料は、",
+       "icon": "people"
+      },
+      "20%が所得税から差し引かれます"
+     ]
+    },
+    {
+     "say": "電気自動車は2028年5月から、重さに応じて税が上乗せされます。",
+     "reading": "でんきじどうしゃわ、にせんにじゅうはちねん、ごがつから、おもさに、おうじて、ぜいが、うわのせされます。",
+     "kw": [
+      {
+       "t": " *電気自動車* は2028年5月から、",
+       "icon": "car"
+      },
+      "重さに応じて税が上乗せされます"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜税制",
+   "source": "時事通信",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "防衛費の財源となる法人税の増税は、来年末までに検討します。",
+     "reading": "ぼうえいひの、ざいげんとなる、ほうじんぜいの、ぞうぜいわ、らいねんまつまでに、けんとうします。",
+     "kw": [
+      {
+       "t": " *防衛費* の財源となる",
+       "icon": "gov"
+      },
+      "法人税の増税は、",
+      "来年末までに検討します"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・時事通信",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "日銀",
+     "state": "金利1.5%に 年3回目",
+     "icon": "key"
+    },
+    {
+     "label": "税制改正大綱",
+     "state": "子育て支援に減税",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
