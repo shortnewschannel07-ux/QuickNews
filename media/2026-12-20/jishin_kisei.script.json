@@ -1,0 +1,320 @@
+{
+ "direction": "1本目は防災。場所が核心なので、地球儀で北海道東方沖へ寄る hero で『M7.4の地震』を1コマ目から出し、白→青の morph（揺れの波紋→182市町村の点の群れ）で『後発地震注意情報』の範囲を見せ、用語→ミント『私たちが気をつけること』→珊瑚『これからどうなる？』。2本目は国際経済なので白地の headline（半導体のピクト）で入り、nodes で『半導体・サーバー→認められない相手→規制リスト』の因果を示し、用語→紫『なぜ大事？』。前日の陽色 pop・階段グラフ・書類の morph を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.20 SUN",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "北海道沖M7.4、後発地震注意情報｜日本企業3社、米が輸出規制",
+ "cover": {
+  "label": "防災｜国際　きょうの2本",
+  "title": "北海道沖で地震\n *後発地震* に注意\n米が日本企業規制",
+  "sub": "25日までの備えは？\nAI半導体の流出に関与と指摘"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "mode": "zoom",
+   "story": 1,
+   "section": "防災｜地震",
+   "source": "気象庁・NHK",
+   "target": [
+    145.3,
+    43.2
+   ],
+   "hl": [
+    "392"
+   ],
+   "stages": [
+    "世界",
+    "東アジア",
+    "日本",
+    "北海道東方沖"
+   ],
+   "pin": "別海町 震度5強",
+   "pin_sub": "18日 午後9時54分",
+   "title": "北海道東方沖\n *M7.4* の地震",
+   "title_at": -0.6,
+   "hero": true,
+   "hero_size": 136,
+   "map_h": 560,
+   "hero_top": 900,
+   "hero_sub": "別海町で 震度5強を観測",
+   "beats": [
+    {
+     "say": "北海道東方沖でマグニチュード7.4の地震があり、別海町で震度5強を観測しました。",
+     "reading": "ほっかいどうとうほうおきで、マグニチュード、ななてんよんの、じしんがあり、べつかいちょうで、しんどごきょうを、かんそくしました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "防災｜地震",
+   "source": "気象庁・NHK",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "dot",
+     "visual": "ripple",
+     "kicker": "気象庁・12月19日",
+     "big": "後発地震\n *注意情報*",
+     "size": 96
+    },
+    {
+     "bg": "blue",
+     "icon": "dot",
+     "visual": "globe",
+     "kicker": "北海道から千葉県",
+     "number": 182,
+     "unit": "市町村",
+     "big": "7道県が *対象*",
+     "size": 84,
+     "hl": [
+      "392"
+     ],
+     "target": [
+      142.0,
+      40.5
+     ],
+     "pin": "7道県182市町村"
+    }
+   ],
+   "beats": [
+    {
+     "say": "気象庁は、北海道・三陸沖後発地震注意情報を出しました。",
+     "reading": "きしょうちょうわ、ほっかいどう、さんりくおき、こうはつじしん、ちゅういじょうほうを、だしました。"
+    },
+    {
+     "say": "7つの道と県の、182市町村が対象です。",
+     "reading": "ななつの、どうとけんの、ひゃくはちじゅうに、しちょうそんが、たいしょうです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "title": " *後発地震注意情報* ",
+   "html": "<div class=\"tw\"><div class=\"tey\" id=\"tey\">今日の用語</div><div class=\"trd\" id=\"trd\">こうはつじしん ちゅういじょうほう</div><div class=\"tdf\" id=\"tdf\">巨大地震の可能性が、ふだんより高まったときに出る情報。</div><div class=\"tpg\" id=\"tpg\">{{picto:alert:150:0.3}}</div></div>",
+   "css": ".tw{position:absolute;left:96px;top:560px;width:888px;height:470px}\n.tey{position:absolute;left:0;top:0;font-size:40px;font-weight:900;color:#fff;background:#1F5BD8;padding:8px 24px;border-radius:12px;opacity:0}\n.trd{position:absolute;left:4px;top:100px;font-size:34px;color:#5A6478;letter-spacing:.12em;opacity:0;white-space:nowrap}\n.tdf{position:absolute;left:0;top:170px;width:700px;font-size:48px;line-height:1.6;font-weight:700;color:#14213D;padding-top:26px;border-top:3px solid #DCE4F0;opacity:0}\n.tpg{position:absolute;right:0;top:-10px;width:170px;height:170px;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst q=id=>document.getElementById(id);\n__tick.push(t=>{[['tey',0.1],['trd',0.35],['tdf',0.6],['tpg',0.3]].forEach(([id,s])=>{const a=ez((t-s)/0.45);const e=q(id);e.style.opacity=a.toFixed(3);e.style.transform='translateY('+(30*(1-a)).toFixed(1)+'px)';});});",
+   "story": 1,
+   "section": "防災｜地震",
+   "source": "気象庁",
+   "beats": [
+    {
+     "say": "後発地震注意情報は、さらに大きな地震への備えを呼びかける情報です。",
+     "reading": "こうはつじしんちゅういじょうほうわ、さらに、おおきな、じしんへの、そなえを、よびかける、じょうほうです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "防災｜地震",
+   "source": "気象庁・東京報道新聞",
+   "label": "私たちが気をつけること",
+   "label_icon": "home",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "家具の固定や、避難経路の確認など、備えを見直しましょう。",
+     "reading": "かぐの、こていや、ひなんけいろの、かくにんなど、そなえを、みなおしましょう。",
+     "kw": [
+      {
+       "t": " *家具の固定* や、",
+       "icon": "home"
+      },
+      "避難経路の確認など、",
+      "備えを見直しましょう"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "防災｜地震",
+   "source": "気象庁・東京報道新聞",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "呼びかけは、25日の夜10時まで続きます。",
+     "reading": "よびかけわ、にじゅうごにちの、よる、じゅうじまで、つづきます。",
+     "kw": [
+      "呼びかけは、",
+      {
+       "t": " *25日* の夜10時まで続きます",
+       "icon": "calendar"
+      }
+     ]
+    },
+    {
+     "say": "巨大地震の確率はおよそ1%ですが、ふだんより高い状態です。",
+     "reading": "きょだいじしんの、かくりつわ、およそ、いちパーセントですが、ふだんより、たかい、じょうたいです。",
+     "kw": [
+      "巨大地震の確率はおよそ1%ですが、",
+      {
+       "t": " *ふだんより高い* 状態です",
+       "icon": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "open": true,
+   "story": 2,
+   "section": "国際｜経済安全保障",
+   "source": "NHK・テレビ朝日",
+   "icon": "chip",
+   "eyebrow": "2本目は 国際",
+   "text": "日本企業3社\n *輸出規制* の対象に",
+   "size": 104,
+   "sub": "アメリカ商務省が 18日に発表",
+   "beats": [
+    {
+     "say": "2本目。アメリカ商務省は、日本企業3社を輸出規制の対象に加えました。",
+     "reading": "にほんめ。アメリカしょうむしょうわ、にほんきぎょう、さんしゃを、ゆしゅつきせいの、たいしょうに、くわえました。"
+    }
+   ]
+  },
+  {
+   "type": "nodes",
+   "story": 2,
+   "section": "国際｜経済安全保障",
+   "source": "NHK・テレビ朝日",
+   "title": "なぜ *規制* ？",
+   "nodes": [
+    {
+     "key": "AI半導体・サーバー",
+     "value": "先端AIの開発に使う",
+     "icon": "chip"
+    },
+    {
+     "key": "認められない相手へ",
+     "value": "流出させたと指摘",
+     "icon": "ship"
+    },
+    {
+     "key": "規制の対象に",
+     "value": "12の国・地域の47の会社や個人",
+     "icon": "doc"
+    }
+   ],
+   "beats": [
+    {
+     "say": "先端AIに使う半導体などを、",
+     "reading": "せんたんエーアイに、つかう、はんどうたいなどを、"
+    },
+    {
+     "say": "認められていない相手に、流出させたとしています。",
+     "reading": "みとめられていない、あいてに、りゅうしゅつさせたと、しています。"
+    },
+    {
+     "say": "対象は、12の国と地域の47の会社や個人です。",
+     "reading": "たいしょうわ、じゅうにの、くにと、ちいきの、よんじゅうななの、かいしゃや、こじんです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "title": " *エンティティ・リスト* ",
+   "html": "<div class=\"tw\"><div class=\"tey\" id=\"tey\">今日の用語</div><div class=\"trd\" id=\"trd\">Entity List</div><div class=\"tdf\" id=\"tdf\">アメリカ製品などの輸出に、政府の許可が必要な相手の一覧。</div><div class=\"tpg\" id=\"tpg\">{{picto:doc:150:0.3}}</div></div>",
+   "css": ".tw{position:absolute;left:96px;top:560px;width:888px;height:470px}\n.tey{position:absolute;left:0;top:0;font-size:40px;font-weight:900;color:#fff;background:#1F5BD8;padding:8px 24px;border-radius:12px;opacity:0}\n.trd{position:absolute;left:4px;top:100px;font-size:34px;color:#5A6478;letter-spacing:.12em;opacity:0;white-space:nowrap}\n.tdf{position:absolute;left:0;top:170px;width:700px;font-size:48px;line-height:1.6;font-weight:700;color:#14213D;padding-top:26px;border-top:3px solid #DCE4F0;opacity:0}\n.tpg{position:absolute;right:0;top:-10px;width:170px;height:170px;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst q=id=>document.getElementById(id);\n__tick.push(t=>{[['tey',0.1],['trd',0.35],['tdf',0.6],['tpg',0.3]].forEach(([id,s])=>{const a=ez((t-s)/0.45);const e=q(id);e.style.opacity=a.toFixed(3);e.style.transform='translateY('+(30*(1-a)).toFixed(1)+'px)';});});",
+   "story": 2,
+   "section": "国際｜経済安全保障",
+   "source": "CRYPTO TIMES・米商務省",
+   "beats": [
+    {
+     "say": "エンティティ・リストは、アメリカ製品の輸出に、政府の許可が必要な相手の一覧です。",
+     "reading": "エンティティリストわ、アメリカせいひんの、ゆしゅつに、せいふの、きょかが、ひつような、あいての、いちらんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜経済安全保障",
+   "source": "CRYPTO TIMES・米商務省",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "許可の審査は、原則として認められず、アメリカの半導体などを手に入れにくくなります。",
+     "reading": "きょかの、しんさわ、げんそくとして、みとめられず、アメリカの、はんどうたいなどを、てにいれにくく、なります。",
+     "kw": [
+      "許可の審査は、",
+      {
+       "t": " *原則として認められず* 、",
+       "icon": "gavel"
+      },
+      "半導体などを手に入れにくくなります"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "気象庁・NHK",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "後発地震注意情報",
+     "state": "25日夜まで備え",
+     "icon": "home"
+    },
+    {
+     "label": "米の輸出規制",
+     "state": "日本3社も対象",
+     "icon": "key"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
