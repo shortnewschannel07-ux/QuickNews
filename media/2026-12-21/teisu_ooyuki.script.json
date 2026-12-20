@@ -1,0 +1,262 @@
+{
+ "direction": "1本目は国会。紫の pop で『定数削減法案 審議入りできず』を1コマ目から出し、自由演出で衆院の議席を小選挙区289（そのまま）と比例176→145の2本の帯で並べて『どこが減るのか』を一目で見せ、青『なぜ止まった？』→用語『継続審議』→珊瑚『これからどうなる？』。2本目は暮らしなので白地の headline に『けさの通勤』の問いで入り、白→紺の morph（低気圧の波紋→23区5センチ）、黄『滑りやすい場所』。前日の地球儀 hero・nodes・ミント kw、前々日の陽色 pop・階段グラフを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.21 MON",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "定数削減法案、参院で審議入りできず｜関東で大雪、23区も積雪か",
+ "cover": {
+  "label": "政治｜暮らし　きょうの2本",
+  "title": "衆院の定数削減\n *審議入り* できず\n関東で大雪",
+  "sub": "会期末23日までに間に合う？\n23区も積雪のおそれ"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "NHK・時事通信",
+   "bg": "violet",
+   "kicker": "参議院・会期末は23日",
+   "text": "定数削減法案\n *審議入り* できず",
+   "size": 112,
+   "icon": "gov",
+   "marquee": "定数",
+   "sub": "衆議院の議員を 31人減らす法案",
+   "beats": [
+    {
+     "say": "衆議院の議員定数を減らす法案が、参議院で審議に入れないままです。",
+     "reading": "しゅうぎいんの、ぎいんていすうを、へらす、ほうあんが、さんぎいんで、しんぎに、はいれないままです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・衆議院",
+   "title": "比例代表を *31減*",
+   "html": "<div class=\"sw\"><div class=\"sr\" id=\"r0\"><div class=\"sl\">いまの定数　<b>465</b></div><div class=\"sb\"><i class=\"a\"></i><i class=\"p\"></i></div></div><div class=\"sr\" id=\"r1\"><div class=\"sl\">法案の定数　<b class=\"bl\">434</b></div><div class=\"sb\"><i class=\"a\"></i><i class=\"p n\"></i></div></div><div class=\"lg\" id=\"lg\"><div><span class=\"k a\"></span>小選挙区 289 そのまま</div><div><span class=\"k n\"></span>比例代表 176 → <b>145</b></div></div></div>",
+   "css": ".sw{position:absolute;left:96px;top:600px;width:888px}\n.sr{position:relative;margin-bottom:34px;opacity:0}\n.sl{font-size:44px;font-weight:700;color:#5A6478;margin-bottom:10px;white-space:nowrap}\n.sl b{font-size:56px;color:#14213D}\n.sl b.bl{color:#1F5BD8}\n.sb{display:flex;height:80px}\n.sb i{display:block;height:80px;width:0}\n.sb i.a{background:#14213D;border-radius:18px 0 0 18px}\n.sb i.p{background:#C9CFDB;border-radius:0 18px 18px 0}\n.sb i.p.n{background:#1F5BD8}\n.lg{opacity:0;margin-top:0}\n.lg div{font-size:44px;font-weight:700;color:#14213D;margin-bottom:10px;white-space:nowrap;display:flex;align-items:center}\n.lg b{color:#F28C28;font-size:52px;margin-left:10px}\n.k{display:inline-block;width:40px;height:40px;border-radius:10px;margin-right:18px}\n.k.a{background:#14213D}\n.k.n{background:#1F5BD8}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);\nconst q=id=>document.getElementById(id);\nconst W=[[552,336],[552,277]];\nconst t2=(__B[1]||3.0);\n__tick.push(t=>{[0,1].forEach(i=>{const s0=i==0?0.15:t2-0.2;const r=q('r'+i);r.style.opacity=ez((t-s0)/0.4).toFixed(3);\n const a=r.querySelector('i.a'),p=r.querySelector('i.p');a.style.width=(W[i][0]*ez((t-s0-0.1)/0.7)).toFixed(1)+'px';p.style.width=(W[i][1]*ez((t-s0-0.6)/0.7)).toFixed(1)+'px';});\n const g=ez((t-t2-0.9)/0.45);q('lg').style.opacity=g.toFixed(3);q('lg').style.transform='translateY('+(24*(1-g)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "法案は、自民、維新、国民民主の3党が出し、衆議院を通過しました。",
+     "reading": "ほうあんわ、じみん、いしん、こくみんみんしゅの、さんとうが、だし、しゅうぎいんを、つうかしました。"
+    },
+    {
+     "say": "比例代表を31減らし、定数を465から434にします。",
+     "reading": "ひれいだいひょうを、さんじゅういち、へらし、ていすうを、よんひゃくろくじゅうごから、よんひゃくさんじゅうよんに、します。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "時事通信・8and",
+   "label": "なぜ止まった？",
+   "label_icon": "key",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "野党側は、首相が出席する集中審議を求めていて、与党と折り合っていません。",
+     "reading": "やとうがわわ、しゅしょうが、しゅっせきする、しゅうちゅうしんぎを、もとめていて、よとうと、おりあって、いません。",
+     "kw": [
+      "野党側は、",
+      {
+       "t": "首相が出席する *集中審議* を",
+       "icon": "gov"
+      },
+      "求めていて、与党と折り合っていません"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "衆議院",
+   "term": "継続審議",
+   "reading": "けいぞくしんぎ",
+   "eyebrow": "今日の用語",
+   "definition": "会期中に議決されなかった法案を、次の国会に持ち越して審議すること。",
+   "icon": "doc",
+   "beats": [
+    {
+     "say": "継続審議は、会期中に決まらなかった法案を、次の国会に持ち越すことです。",
+     "reading": "けいぞくしんぎわ、かいきちゅうに、きまらなかった、ほうあんを、つぎの、こっかいに、もちこすことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・8and",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "会期末の23日までに審議に入れなければ、継続審議となる可能性があります。",
+     "reading": "かいきまつの、にじゅうさんにちまでに、しんぎに、はいれなければ、けいぞくしんぎと、なる、かのうせいが、あります。",
+     "kw": [
+      "会期末の23日までに",
+      "審議に入れなければ、",
+      {
+       "t": " *継続審議* となる可能性",
+       "icon": "calendar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "open": true,
+   "story": 2,
+   "section": "暮らし｜天気",
+   "source": "NHK",
+   "icon": "alert",
+   "eyebrow": "2本目は 暮らし",
+   "text": "けさの通勤\n *雪* に注意",
+   "size": 112,
+   "sub": "関東甲信で大雪 23区も積雪のおそれ",
+   "beats": [
+    {
+     "say": "2本目。関東甲信では、21日の朝にかけて大雪となり、東京23区でも雪が積もるおそれがあります。",
+     "reading": "にほんめ。かんとうこうしんでわ、にじゅういちにちの、あさにかけて、おおゆきとなり、とうきょう、にじゅうさんくでも、ゆきが、つもる、おそれが、あります。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜天気",
+   "source": "NHK・日本気象協会",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "dot",
+     "visual": "ripple",
+     "kicker": "本州の南を進む低気圧",
+     "big": "山沿いを中心に\n *大雪*",
+     "size": 96
+    },
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "kicker": "日本気象協会・19日の予想",
+     "big": "東京23区で\n *5センチ* 予想",
+     "size": 84,
+     "visual": "ripple"
+    }
+   ],
+   "beats": [
+    {
+     "say": "本州の南を進む、低気圧の影響です。",
+     "reading": "ほんしゅうの、みなみを、すすむ、ていきあつの、えいきょうです。"
+    },
+    {
+     "say": "日本気象協会の19日の予想では、東京23区で、多い所5センチです。",
+     "reading": "にほんきしょうきょうかいの、じゅうくにちの、よそうでわ、とうきょう、にじゅうさんくで、おおいところ、ごせんちです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜天気",
+   "source": "日本気象協会",
+   "label": "滑りやすい場所",
+   "label_icon": "alert",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "歩道橋や橋の上、横断歩道の白い線、建物の出入り口は、特に滑りやすくなります。",
+     "reading": "ほどうきょうや、はしのうえ、おうだんほどうの、しろいせん、たてものの、でいりぐちわ、とくに、すべりやすく、なります。",
+     "kw": [
+      "歩道橋や橋の上、",
+      {
+       "t": "横断歩道の *白い線* 、",
+       "icon": "alert"
+      },
+      "建物の出入り口は"
+     ]
+    },
+    {
+     "say": "時間に余裕をもって、最新の交通情報を確認しましょう。",
+     "reading": "じかんに、よゆうを、もって、さいしんの、こうつうじょうほうを、かくにん、しましょう。",
+     "kw": [
+      "時間に余裕をもって、",
+      {
+       "t": "最新の *交通情報* を確認しましょう",
+       "icon": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・共同通信・日本気象協会",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "定数削減法案",
+     "state": "23日の会期末が焦点",
+     "icon": "key"
+    },
+    {
+     "label": "関東の大雪",
+     "state": "足元と交通に注意",
+     "icon": "home"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
