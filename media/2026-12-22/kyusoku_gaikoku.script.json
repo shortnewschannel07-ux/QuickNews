@@ -1,0 +1,302 @@
+{
+ "direction": "1本目は働き方。ミントの pop で『仕事のあとの休息 義務化案』を1コマ目から出し、自由演出で『仕事→休息→仕事』の帯の真ん中の休息が伸びて開く絵を見せて制度を一目で説明、青『いまは？』→珊瑚『なぜ大事？』→黄『労使の意見』と両論を並べる。2本目は安全保障なので、自由演出の縦の流れ図（外国政府→働きかける人→日本の政策）で入り、真ん中に『届け出』の札が押される。紺→白の morph で会議と届け出先、紫『ねらいは？』→橙『課題とこれから』。前日の紫 pop・議席の帯・headline の雪・用語カードを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.22 TUE",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "勤務間の休息、企業に義務付け案｜外国の働きかけに届け出制",
+ "cover": {
+  "label": "働き方｜政治　きょうの2本",
+  "title": "仕事のあとの\n *休息* 義務化案\n外国の影響に届け出",
+  "sub": "いま導入している企業は9.3%\n誰の依頼か、見えるように"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "暮らし｜働き方",
+   "source": "共同通信・NHK",
+   "bg": "mint",
+   "kicker": "厚生労働省・21日",
+   "text": "仕事のあとの\n *休息* 義務化案",
+   "size": 116,
+   "icon": "home",
+   "marquee": "休息",
+   "sub": "勤務間インターバルを 企業の義務に",
+   "beats": [
+    {
+     "say": "仕事を終えてから、次に働くまでの休息。企業に義務付ける案を、厚生労働省が示しました。",
+     "reading": "しごとを、おえてから、つぎに、はたらくまでの、きゅうそく。きぎょうに、ぎむづける、あんを、こうせいろうどうしょうが、しめしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "暮らし｜働き方",
+   "source": "時事通信・MSA",
+   "title": " *休息* をあける制度",
+   "html": "<div class=\"w\"><div class=\"row\"><div class=\"bk wk\" id=\"a\"><span>仕事</span></div><div class=\"bk rs\" id=\"r\"><div class=\"pi\">{{picto:home:120:0.9}}</div><span>休息</span></div><div class=\"bk wk\" id=\"c\"><span>仕事</span></div></div><div class=\"tk\" id=\"t1\" style=\"left:0\">終業</div><div class=\"tk r\" id=\"t2\">次の始業</div><div class=\"eu\" id=\"eu\"><div class=\"el\">イギリス・フランス・ドイツ</div><div class=\"en\"><b id=\"n\">0</b>時間 の休息</div></div></div>",
+   "css": ".w{position:absolute;left:96px;top:560px;width:850px;height:500px}\n.row{display:flex;gap:12px;height:180px}\n.bk{height:180px;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:900;color:#fff;opacity:0;white-space:nowrap;overflow:hidden}\n.wk{width:190px;background:#14213D}\n.rs{width:446px;background:#1F5BFF;gap:24px;font-size:68px}\n.pi{width:120px;height:120px;color:#fff;--blue:#fff}.pi svg{color:#fff}\n.tk{position:absolute;top:196px;font-size:42px;font-weight:700;color:#5A6478;opacity:0;white-space:nowrap}\n#t1{left:112px!important}.tk.r{right:72px}\n.eu{position:absolute;left:0;top:280px;width:850px;opacity:0;border-left:12px solid #F28C28;padding-left:32px;box-sizing:border-box}\n.el{font-size:46px;font-weight:700;color:#14213D}\n.en{font-size:52px;font-weight:900;color:#14213D;margin-top:2px}.en b{font-size:104px;color:#1F5BFF;line-height:1.1;margin-right:8px}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const e0=(__B[1]||4)-0.1;\n__tick.push(t=>{const f=(i,s)=>{const g=ez((t-s)/0.45);q(i).style.opacity=g.toFixed(3);return g};\nf('a',0.2);f('t1',0.6);const g=ez((t-0.8)/0.8);q('r').style.opacity=g.toFixed(3);q('r').style.clipPath='inset(0 '+(100*(1-g)).toFixed(1)+'% 0 0 round 22px)';f('c',1.5);f('t2',1.7);\nconst h=f('eu',e0);q('eu').style.transform='translateY('+(30*(1-h)).toFixed(1)+'px)';q('n').textContent=Math.round(11*ez((t-e0-0.2)/0.9));});",
+   "beats": [
+    {
+     "say": "終業から次の始業まで、一定の休息時間をあける制度です。",
+     "reading": "しゅうぎょうから、つぎの、しぎょうまで、いっていの、きゅうそくじかんを、あける、せいどです。"
+    },
+    {
+     "say": "イギリス、フランス、ドイツでは、11時間と決められています。",
+     "reading": "イギリス、フランス、ドイツでわ、じゅういちじかんと、きめられています。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "暮らし｜働き方",
+   "source": "共同通信・厚生労働省",
+   "label": "いまは？",
+   "label_icon": "key",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "いまは努力義務で、導入した企業は、9.3%にとどまっています。",
+     "reading": "いまわ、どりょくぎむで、どうにゅうした、きぎょうわ、きゅうてんさんパーセントに、とどまっています。",
+     "kw": [
+      "いまは努力義務で、",
+      "導入した企業は、",
+      {
+       "t": " *9.3%* にとどまっています",
+       "icon": "chart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "暮らし｜働き方",
+   "source": "共同通信・MSA",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "睡眠や生活の時間を確保し、働きすぎを防ぐねらいがあります。",
+     "reading": "すいみんや、せいかつの、じかんを、かくほし、はたらきすぎを、ふせぐ、ねらいが、あります。",
+     "kw": [
+      "睡眠や生活の時間を確保し、",
+      {
+       "t": " *働きすぎ* を防ぐ",
+       "icon": "person"
+      },
+      "ねらいがあります"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "暮らし｜働き方",
+   "source": "時事通信",
+   "label": "労使の意見（10月）",
+   "label_icon": "scale",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "労働者側は、原則11時間以上にすべきだと主張。",
+     "reading": "ろうどうしゃがわわ、げんそく、じゅういちじかん、いじょうに、すべきだと、しゅちょう。",
+     "kw": [
+      "労働者側は、",
+      {
+       "t": "原則 *11時間以上* に",
+       "icon": "people"
+      },
+      "すべきだと主張"
+     ]
+    },
+    {
+     "say": "経営側は、各社の労使の判断に委ねるべきだと反対。",
+     "reading": "けいえいがわわ、かくしゃの、ろうしの、はんだんに、ゆだねるべきだと、はんたい。",
+     "kw": [
+      "経営側は、",
+      {
+       "t": " *各社の労使* の判断に",
+       "icon": "factory"
+      },
+      "委ねるべきだと反対"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "政治｜安全保障",
+   "source": "時事通信・MediaDogs",
+   "title": "2本目は *外国の影響力* ",
+   "html": "<div class=\"w\"><div class=\"nd\" id=\"n0\"><div class=\"pi\">{{picto:globe:96:0.3}}</div><div><small>指示・依頼する</small>外国の政府など</div></div><div class=\"ar\" id=\"a0\"><i></i></div><div class=\"nd m\" id=\"n1\"><div class=\"pi\">{{picto:people:96:1.2}}</div><div><small>働きかける</small>個人・団体</div><em id=\"st\">届け出</em></div><div class=\"ar\" id=\"a1\"><i></i></div><div class=\"nd\" id=\"n2\"><div class=\"pi\">{{picto:gov:96:2.2}}</div><div><small>影響を受ける</small>日本の選挙・政策</div></div></div>",
+   "css": ".w{position:absolute;left:96px;top:560px;width:850px}\n.nd{position:relative;height:138px;border-radius:24px;border:3px solid #D5DBE8;background:#fff;display:flex;align-items:center;gap:32px;padding:0 32px;font-size:50px;font-weight:900;color:#14213D;opacity:0;white-space:nowrap;box-sizing:border-box}\n.nd small{display:block;font-size:40px;font-weight:700;color:#5A6478;line-height:1.2}\n.nd .pi{width:96px;height:96px;color:#1F5BFF}\n.nd.m{background:#14213D;border-color:#14213D;color:#fff}.nd.m small{color:#C9D6F5}.nd.m .pi{--blue:#fff;color:#fff}\n.ar{height:44px;margin-left:78px;overflow:hidden}.ar i{display:block;width:8px;height:44px;background:#F28C28;transform-origin:top;border-radius:4px}\nem{position:absolute;right:32px;font-style:normal;font-size:52px;font-weight:900;background:#F28C28;color:#fff;border-radius:16px;padding:10px 28px;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const D=__D;\n__tick.push(t=>{[0.1,1.2,2.3].forEach((s,i)=>{const g=ez((t-s)/0.45);const n=q('n'+i);n.style.opacity=g.toFixed(3);n.style.transform='translateY('+(-26*(1-g)).toFixed(1)+'px)';});\n[0.7,1.8].forEach((s,i)=>{q('a'+i).firstChild.style.transform='scaleY('+ez((t-s)/0.5).toFixed(3)+')';});\nconst s=D*0.56,g=ez((t-s)/0.35);q('st').style.opacity=g.toFixed(3);q('st').style.transform='scale('+(1.7-0.7*g).toFixed(3)+')';});",
+   "beats": [
+    {
+     "say": "2本目。外国政府などの指示で、日本の選挙や政策に働きかける人に、届け出を義務付ける案です。",
+     "reading": "にほんめ。がいこくせいふなどの、しじで、にほんの、せんきょや、せいさくに、はたらきかけるひとに、とどけでを、ぎむづける、あんです。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "政治｜安全保障",
+   "source": "時事通信・MediaDogs",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "bubble",
+     "visual": "cards",
+     "kicker": "政府の有識者会議・21日",
+     "big": "提言の *骨子*\nを公表",
+     "size": 84
+    },
+    {
+     "bg": "white",
+     "icon": "lock",
+     "visual": "ripple",
+     "kicker": "無届け・うその申告は罰則の対象",
+     "big": "届け出先は\n *国家公安委員会*",
+     "size": 84
+    }
+   ],
+   "beats": [
+    {
+     "say": "政府の有識者会議が、骨子を公表。",
+     "reading": "せいふの、ゆうしきしゃかいぎが、こっしを、こうひょう。"
+    },
+    {
+     "say": "届け出先は国家公安委員会で、無届けや、うその申告には、罰則を設ける案です。",
+     "reading": "とどけでさきわ、こっかこうあんいいんかいで、むとどけや、うその、しんこくにわ、ばっそくを、もうける、あんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "政治｜安全保障",
+   "source": "時事通信",
+   "label": "ねらいは？",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "活動の背後にいる外国政府を、国民に見えるようにするねらいです。",
+     "reading": "かつどうの、はいごに、いる、がいこくせいふを、こくみんに、みえるように、する、ねらいです。",
+     "kw": [
+      "活動の背後にいる",
+      {
+       "t": " *外国政府* を、",
+       "icon": "globe"
+      },
+      "国民に見えるようにする"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "政治｜安全保障",
+   "source": "時事通信・MediaDogs",
+   "label": "課題とこれから",
+   "label_icon": "calendar",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "一方、報道や研究の自由を妨げないかが、課題です。",
+     "reading": "いっぽう、ほうどうや、けんきゅうの、じゆうを、さまたげないかが、かだいです。",
+     "kw": [
+      "一方、",
+      {
+       "t": " *報道や研究* の自由を",
+       "icon": "doc"
+      },
+      "妨げないかが、課題です"
+     ]
+    },
+    {
+     "say": "会議は、来年1月に提言をまとめる方針です。",
+     "reading": "かいぎわ、らいねん、いちがつに、ていげんを、まとめる、ほうしんです。",
+     "kw": [
+      "会議は、",
+      {
+       "t": " *来年1月* に",
+       "icon": "calendar"
+      },
+      "提言をまとめる方針です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "共同通信・時事通信",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "仕事のあとの休息",
+     "state": "義務化の案",
+     "icon": "home"
+    },
+    {
+     "label": "外国の働きかけ",
+     "state": "届け出制の案",
+     "icon": "key"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
