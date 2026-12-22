@@ -1,0 +1,275 @@
+{
+ "direction": "1本目は経済の節目なので、橙の pop で『名目GDP 初の700兆円超え』を1コマ目から出し、自由演出で『500兆円台＝30年余りの長い帯／600兆円台＝3年の短い帯／700兆円台へ』を並べて伸びの速さを一目で見せ、用語→陽色『なぜ増えた？』→青『これからの課題』。2本目は裁判なので白地の headline（槌のピクト）で入り、紺→白の morph（記事の札→20件の投稿の群れ）、紫『判決のポイント』→ミント『私たちへの影響』。前日のミント pop・休息の帯・縦の流れ図、12/19 の陽色 pop・階段グラフを避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.23 WED",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "名目GDP、初の700兆円超えへ｜誤報もとの投稿、Xに削除命令",
+ "cover": {
+  "label": "経済｜社会　きょうの2本",
+  "title": "名目GDP\n *700兆円* 超えへ\n誤報投稿に削除命令",
+  "sub": "500兆円台は30年続いたのに\nなぜ3年で100兆円増えた？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜景気",
+   "source": "NHK",
+   "bg": "orange",
+   "kicker": "2026年度の見通し",
+   "text": "名目GDP\n初の *700兆円* 超え",
+   "size": 116,
+   "icon": "up",
+   "marquee": "GDP",
+   "sub": "政府が近く示す方向で調整",
+   "beats": [
+    {
+     "say": "2026年度の名目GDPが、初めて700兆円を超える見通しです。",
+     "reading": "にせんにじゅうろくねんどの、めいもくジーディーピーが、はじめて、ななひゃくちょうえんを、こえる、みとおしです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜景気",
+   "source": "NHK",
+   "title": "100兆円増えるのに *3年* ",
+   "html": "<div class=\"w\"><div class=\"r r1\" id=\"r1\"><div class=\"yr\">1991〜2022年度</div><div class=\"ln\"><div class=\"lv\">500兆円台</div><div class=\"bar\" id=\"b1\" style=\"width:420px\"></div><div class=\"dur\" id=\"d1\">30年余り</div></div></div><div class=\"r r2\" id=\"r2\"><div class=\"yr\">2023年度〜</div><div class=\"ln\"><div class=\"lv\">600兆円台</div><div class=\"bar\" id=\"b2\" style=\"width:48px\"></div><div class=\"dur\" id=\"d2\">3年</div></div></div><div class=\"r r3\" id=\"r3\"><div class=\"yr\">2026年度（見通し）</div><div class=\"ln\"><div class=\"lv\">700兆円台</div><div class=\"pi\" style=\"width:96px;height:96px;color:#F28C28\">{{picto:up:96:0}}</div><div class=\"tag\" id=\"tg\">初</div></div></div></div>",
+   "css": ".w{position:absolute;left:96px;top:560px;width:888px}\n.r{position:relative;height:178px;opacity:0}\n.yr{font-size:40px;font-weight:700;color:#5A6478;white-space:nowrap}\n.ln{display:flex;align-items:center;gap:24px;margin-top:6px}\n.lv{font-size:60px;font-weight:900;color:#14213D;width:270px;white-space:nowrap}\n.bar{height:56px;border-radius:14px;background:#14213D;transform-origin:left;transform:scaleX(0)}\n.r2 .bar{background:#1F5BFF}\n.dur{font-size:46px;font-weight:900;color:#14213D;white-space:nowrap;opacity:0}\n.r2 .dur{color:#1F5BFF}\n.r3 .lv{color:#1F5BFF;font-size:72px;width:auto}\n.tag{font-size:44px;font-weight:900;color:#fff;background:#F28C28;border-radius:16px;padding:8px 24px;white-space:nowrap;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const b1=(__B[1]||3.5);\n__tick.push(t=>{const f=(i,s,d)=>{const g=ez((t-s)/(d||0.45));q(i).style.opacity=g.toFixed(3);return g};\nconst a=f('r1',0.1);q('r1').style.transform='translateY('+(24*(1-a)).toFixed(1)+'px)';q('b1').style.transform='scaleX('+ez((t-0.5)/1.6).toFixed(3)+')';f('d1',1.9);\nconst c=f('r2',b1-0.1);q('r2').style.transform='translateY('+(24*(1-c)).toFixed(1)+'px)';q('b2').style.transform='scaleX('+ez((t-b1+0.1)/0.4).toFixed(3)+')';f('d2',b1+0.3);\nconst e=f('r3',b1+1.2);q('r3').style.transform='translateY('+(24*(1-e)).toFixed(1)+'px)';const g=ez((t-b1-1.7)/0.35);q('tg').style.opacity=g.toFixed(3);q('tg').style.transform='scale('+(1.6-0.6*g).toFixed(3)+')';});",
+   "beats": [
+    {
+     "say": "名目GDPは、30年余りにわたって、500兆円台が続きました。",
+     "reading": "めいもくジーディーピーわ、さんじゅうねんあまりに、わたって、ごひゃくちょうえんだいが、つづきました。"
+    },
+    {
+     "say": "2023年度に600兆円を超え、わずか3年で、700兆円台に届く見込みです。",
+     "reading": "にせんにじゅうさんねんどに、ろっぴゃくちょうえんを、こえ、わずか、さんねんで、ななひゃくちょうえんだいに、とどく、みこみです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜景気",
+   "source": "NHK",
+   "term": "GDP",
+   "reading": "ジーディーピー（国内総生産）",
+   "eyebrow": "今日の用語",
+   "definition": "国内で生み出されたモノやサービスの価値の合計。名目は物価の変動を含めた額。",
+   "icon": "chart",
+   "beats": [
+    {
+     "say": "GDPは国内総生産のことで、名目は、物価の変動を含めた金額です。",
+     "reading": "ジーディーピーわ、こくないそうせいさんの、ことで、めいもくわ、ぶっかの、へんどうを、ふくめた、きんがくです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜景気",
+   "source": "NHK",
+   "label": "なぜ増えた？",
+   "label_icon": "key",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "好調な企業業績と、ここ数年の物価上昇が、背景にあります。",
+     "reading": "こうちょうな、きぎょうぎょうせきと、ここすうねんの、ぶっかじょうしょうが、はいけいに、あります。",
+     "kw": [
+      "好調な企業業績と、",
+      {
+       "t": "ここ数年の *物価上昇* が",
+       "icon": "factory"
+      },
+      "背景にあります"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜景気",
+   "source": "NHK",
+   "label": "これからの課題",
+   "label_icon": "calendar",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "物価を上回る賃上げで、消費が増える好循環につなげられるかが、課題です。",
+     "reading": "ぶっかを、うわまわる、ちんあげで、しょうひが、ふえる、こうじゅんかんに、つなげられるかが、かだいです。",
+     "kw": [
+      {
+       "t": "物価を上回る *賃上げ* で",
+       "icon": "yen"
+      },
+      "消費が増える好循環に",
+      "つなげられるかが、課題です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "story": 2,
+   "section": "社会｜裁判・ネット",
+   "source": "NHK・共同通信",
+   "open": true,
+   "icon": "gavel",
+   "eyebrow": "東京地裁・12月22日",
+   "text": "誤報もとの投稿\nXに *削除* 命令",
+   "size": 112,
+   "sub": "新聞の誤った記事を引用した投稿",
+   "beats": [
+    {
+     "say": "2本目。誤った新聞記事をもとにしたXの投稿に、東京地裁が削除を命じました。",
+     "reading": "にほんめ。あやまった、しんぶんきじを、もとにした、エックスの、とうこうに、とうきょうちさいが、さくじょを、めいじました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "社会｜裁判・ネット",
+   "source": "共同通信・朝日新聞",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "bubble",
+     "visual": "cards",
+     "kicker": "訴えたのは 日本維新の会・池下卓衆院議員",
+     "big": "元は読売新聞の\n *誤報* 記事",
+     "size": 84
+    },
+    {
+     "bg": "white",
+     "icon": "card",
+     "icon2": "lock",
+     "visual": "records",
+     "kicker": "一般の利用者の投稿",
+     "big": " *20件* すべて\n削除を命令",
+     "size": 84
+    }
+   ],
+   "beats": [
+    {
+     "say": "訴えたのは日本維新の会の池下卓衆院議員で、元は読売新聞の誤報でした。",
+     "reading": "うったえたのわ、にっぽんいしんのかいの、いけしたたかし、しゅういんぎいんで、もとわ、よみうりしんぶんの、ごほうでした。"
+    },
+    {
+     "say": "判決は、一般の利用者の投稿、20件すべての削除を命じました。",
+     "reading": "はんけつわ、いっぱんの、りようしゃの、とうこう、にじゅっけん、すべての、さくじょを、めいじました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "社会｜裁判・ネット",
+   "source": "NHK",
+   "label": "判決のポイント",
+   "label_icon": "gavel",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "判決は、こうした投稿は、有権者の選挙での判断を誤らせる危険があると指摘しました。",
+     "reading": "はんけつわ、こうした、とうこうわ、ゆうけんしゃの、せんきょでの、はんだんを、あやまらせる、きけんが、あると、してきしました。",
+     "kw": [
+      "こうした投稿は、",
+      {
+       "t": "有権者の *選挙での判断* を",
+       "icon": "vote"
+      },
+      "誤らせる危険があると指摘"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "社会｜裁判・ネット",
+   "source": "NHK",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "記事を引用して広めるときも、その記事が正しいか、確かめることが大切です。",
+     "reading": "きじを、いんようして、ひろめるときも、そのきじが、ただしいか、たしかめることが、たいせつです。",
+     "kw": [
+      "記事を引用して広めるときも、",
+      {
+       "t": "その記事が *正しいか* ",
+       "icon": "phone"
+      },
+      "確かめることが大切です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・共同通信",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "名目GDP",
+     "state": "初の700兆円台へ",
+     "icon": "key"
+    },
+    {
+     "label": "誤報もとの投稿",
+     "state": "Xに削除命令",
+     "icon": "phone"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
