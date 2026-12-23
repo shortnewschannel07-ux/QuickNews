@@ -1,0 +1,298 @@
+{
+ "direction": "1本目は国会の節目なので、青の pop で『衆院定数31減 法が成立』を1コマ目から出し、自由演出で465議席を点で並べて比例代表の31議席だけが橙に変わって消える絵を見せ（小選挙区は残る）、黄『賛成と反対』→珊瑚『これからどうなる？』。2本目は日米の外交なので、ワシントンと東京を弧で結ぶ地球儀の route で入り、紺→白の morph（書類の束→現行との比較）、用語カード『思いやり予算』→橙『なぜ増える？』→ミント『何に使う？』。前日の橙 pop・横帯・headline、12/21 の紫 pop・2本の帯（定数削減）を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.24 THU",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "衆院定数31減法が成立｜米軍駐留経費、過去最大へ",
+ "cover": {
+  "label": "政治｜外交　きょうの2本",
+  "title": "衆院定数\n *31減* が成立\n米軍経費も最大へ",
+  "sub": "減るのは比例代表だけ\n何がどう変わる？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・NHK",
+   "bg": "blue",
+   "kicker": "臨時国会・12月23日",
+   "text": "衆院定数\n *31減* 法が成立",
+   "size": 120,
+   "icon": "gov",
+   "marquee": "定数",
+   "sub": "比例代表を176から145へ",
+   "beats": [
+    {
+     "say": "衆議院の定数を31減らす法律が、23日、成立しました。",
+     "reading": "しゅうぎいんの、ていすうを、さんじゅういち、へらす、ほうりつが、にじゅうさんにち、せいりつしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・NHK",
+   "title": "減るのは *比例代表* だけ",
+   "html": "<div class=\"w\"><div class=\"grid\" id=\"grid\"></div><div class=\"lg l1\" id=\"l1\"><i class=\"sw s1\"></i>小選挙区<b>289</b><span class=\"kp\">そのまま</span></div><div class=\"lg l2\" id=\"l2\"><i class=\"sw s2\"></i>比例代表<b id=\"pn\">176</b><span class=\"ar\" id=\"ar\">→ 145</span></div><div class=\"tot\" id=\"tot\">総定数 <b id=\"tn\">465</b></div></div>",
+   "css": ".w{position:absolute;left:96px;top:500px;width:888px;height:540px}\n.grid{position:relative;width:888px;height:372px}\n.d{position:absolute;width:20px;height:20px;border-radius:50%;background:#14213D;opacity:0}\n.d.pr{background:#1F5BFF}\n.d.cut{background:#F28C28}\n.lg{position:absolute;left:0;font-size:44px;font-weight:800;color:#14213D;white-space:nowrap;opacity:0;display:flex;align-items:center;gap:18px}\n.l1{top:395px}.l2{top:465px}\n.lg b{font-size:54px;font-weight:900}\n.l2 b{color:#1F5BFF}\n.sw{display:inline-block;width:34px;height:34px;border-radius:50%}\n.s1{background:#14213D}.s2{background:#1F5BFF}\n.kp{font-size:40px;color:#5A6478;font-weight:700}\n.ar{font-size:54px;font-weight:900;color:#F28C28;opacity:0}\n.tot{position:absolute;right:0;top:390px;text-align:right;line-height:1.1;font-size:40px;font-weight:800;color:#14213D;white-space:nowrap;opacity:0}\n.tot b{display:block;font-size:110px;font-weight:900;color:#1F5BFF}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const g=q('grid');const P=888/31;const PY=24.8;const ds=[];\nfor(let i=0;i<465;i++){const d=document.createElement('div');d.className='d'+(i>=289?' pr':'');d.style.left=((i%31)*P+3).toFixed(1)+'px';d.style.top=(Math.floor(i/31)*PY+2).toFixed(1)+'px';g.appendChild(d);ds.push(d);}\nconst b1=(__B[1]||3.2);const c0=Math.max(1.6,(__B[0]||0)+1.4);const c1=b1+0.2;\n__tick.push(t=>{for(let i=0;i<465;i++){const d=ds[i];let o=ez((t-0.1-i*0.0016)/0.25);let s=1;\nif(i>=434){if(t>=c0)d.classList.add('cut');else d.classList.remove('cut');const k=ez((t-c1-(i-434)*0.012)/0.3);s=1-k;o=o*(1-k*0.9);}\nd.style.opacity=o.toFixed(3);d.style.transform='scale('+(s*(1+0.5*Math.max(0,1-Math.abs(t-c0-0.15)/0.15)*(i>=434?1:0))).toFixed(3)+')';}\nq('l1').style.opacity=ez((t-0.9)/0.4).toFixed(3);q('l2').style.opacity=ez((t-1.1)/0.4).toFixed(3);\nq('ar').style.opacity=ez((t-c0)/0.3).toFixed(3);q('tot').style.opacity=ez((t-c1)/0.4).toFixed(3);\nconst p=ez((t-c1-0.1)/0.7);q('tn').textContent=String(Math.round(465-31*p));});",
+   "beats": [
+    {
+     "say": "定数465のうち、比例代表を31減らします。",
+     "reading": "ていすう、よんひゃくろくじゅうごの、うち、ひれいだいひょうを、さんじゅういち、へらします。"
+    },
+    {
+     "say": "小選挙区はそのままで、定数は434に。戦後最大の削減です。",
+     "reading": "しょうせんきょくわ、そのままで、ていすうわ、よんひゃくさんじゅうよんに。せんごさいだいの、さくげんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・NHK",
+   "label": "賛成と反対",
+   "label_icon": "scale",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "自民、維新、国民民主の3党が賛成しました。",
+     "reading": "じみん、いしん、こくみんみんしゅの、さんとうが、さんせいしました。",
+     "kw": [
+      "自民、維新、国民民主の",
+      {
+       "t": " *3党* が賛成しました",
+       "icon": "vote"
+      }
+     ]
+    },
+    {
+     "say": "ほかの野党は、多様な民意を反映しにくくなると、反対しました。",
+     "reading": "ほかの、やとうわ、たような、みんいを、はんえいしにくくなると、はんたいしました。",
+     "kw": [
+      "ほかの野党は、",
+      {
+       "t": " *多様な民意* を",
+       "icon": "people"
+      },
+      "反映しにくくなると、反対しました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜国会",
+   "source": "共同通信・NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "施行は、小選挙区の区割りを見直す法改正と同じ日で、2027年中の見込みです。",
+     "reading": "しこうわ、しょうせんきょくの、くわりを、みなおす、ほうかいせいと、おなじひで、にせんにじゅうななねんちゅうの、みこみです。",
+     "kw": [
+      "施行は、小選挙区の区割りを",
+      "見直す法改正と同じ日で、",
+      {
+       "t": " *2027年中* の見込みです",
+       "icon": "doc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "globe",
+   "mode": "route",
+   "open": true,
+   "story": 2,
+   "section": "外交｜日米同盟",
+   "source": "NHK・共同通信",
+   "title": "駐留経費 *過去最大* へ",
+   "from": [
+    "ワシントン",
+    "アメリカ"
+   ],
+   "from_at": [
+    -77.04,
+    38.9
+   ],
+   "from_id": "840",
+   "to": [
+    "東京",
+    "日本"
+   ],
+   "to_at": [
+    139.69,
+    35.69
+   ],
+   "to_id": "392",
+   "chip": "dot",
+   "beats": [
+    {
+     "say": "2本目。在日アメリカ軍の駐留経費で、日本の負担が過去最大になる見通しです。",
+     "reading": "にほんめ。ざいにち、アメリカぐんの、ちゅうりゅうけいひで、にほんの、ふたんが、かこさいだいに、なる、みとおしです。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "外交｜日米同盟",
+   "source": "NHK・共同通信",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "2027年度から5年間の総額",
+     "big": " *1兆6000億円台* ",
+     "size": 88
+    },
+    {
+     "bg": "white",
+     "icon": "arrow",
+     "kicker": "いまの5年間は 1兆551億円",
+     "big": "大きく *上回る* 見通し",
+     "size": 84
+    }
+   ],
+   "beats": [
+    {
+     "say": "NHKによると、日米は5年間で1兆6000億円台とする方向で、最終調整しています。",
+     "reading": "エヌエイチケーに、よると、にちべいわ、ごねんかんで、いっちょうろくせんおくえんだいと、する、ほうこうで、さいしゅうちょうせいしています。"
+    },
+    {
+     "say": "いまの1兆551億円を、大きく上回ります。",
+     "reading": "いまの、いっちょうごひゃくごじゅういちおくえんを、おおきく、うわまわります。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "外交｜日米同盟",
+   "source": "NHK・共同通信",
+   "html": "<div class=\"tey\" id=\"t1\">今日の用語</div><div class=\"tic\" id=\"t5\">{{picto:coin:120:0.5}}</div><div class=\"ttm\" id=\"t2\">思いやり予算</div><div class=\"trd\" id=\"t3\">おもいやりよさん</div><div class=\"tdf\" id=\"t4\">在日米軍の駐留経費のうち、<br>日本が負担する分の通称。</div>",
+   "css": ".tey{position:absolute;left:96px;top:430px;font-size:36px;font-weight:800;color:#1F5BFF;letter-spacing:.08em;opacity:0}\n.tic{position:absolute;right:96px;top:396px;width:120px;height:120px;color:#1F5BFF;opacity:0}\n.ttm{position:absolute;left:92px;top:526px;font-size:124px;font-weight:900;color:#0B1B33;letter-spacing:-.03em;white-space:nowrap;line-height:1.1;opacity:0}\n.trd{position:absolute;left:100px;top:700px;font-size:32px;color:#5B6B82;letter-spacing:.14em;opacity:0}\n.tdf{position:absolute;left:96px;right:150px;top:780px;font-size:46px;line-height:1.7;font-weight:600;color:#0B1B33;padding-top:30px;border-top:2px solid #D5DCE8;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\n__tick.push(t=>{[['t1',0.05],['t2',0.2],['t5',0.4],['t3',0.55],['t4',0.8]].forEach(([i,s])=>{const g=ez((t-s)/0.45);q(i).style.opacity=g.toFixed(3);q(i).style.transform='translateY('+(28*(1-g)).toFixed(1)+'px)';});});",
+   "beats": [
+    {
+     "say": "思いやり予算は、在日アメリカ軍の経費のうち、日本が負担する分です。",
+     "reading": "おもいやりよさんわ、ざいにち、アメリカぐんの、けいひの、うち、にほんが、ふたんする、ぶんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "外交｜日米同盟",
+   "source": "共同通信",
+   "label": "なぜ増える？",
+   "label_icon": "key",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "アメリカ側は、いまの約3倍、3兆円超を求めていました。",
+     "reading": "アメリカがわわ、いまの、やく、さんばい、さんちょうえんちょうを、もとめていました。",
+     "kw": [
+      "アメリカ側は、いまの約3倍、",
+      {
+       "t": " *3兆円超* を",
+       "icon": "coin"
+      },
+      "求めていました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "外交｜日米同盟",
+   "source": "共同通信",
+   "label": "何に使う？",
+   "label_icon": "alert",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "基地が攻撃を受けても、被害を小さくする、防護の費用も盛り込む方向です。",
+     "reading": "きちが、こうげきを、うけても、ひがいを、ちいさくする、ぼうごの、ひようも、もりこむ、ほうこうです。",
+     "kw": [
+      "基地が攻撃を受けても、",
+      {
+       "t": "被害を小さくする、 *防護* の",
+       "icon": "gov"
+      },
+      "費用も盛り込む方向です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "共同通信・NHK",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "衆院定数",
+     "state": "465→434に",
+     "icon": "key"
+    },
+    {
+     "label": "米軍駐留経費",
+     "state": "過去最大の見通し",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
