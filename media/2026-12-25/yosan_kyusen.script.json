@@ -1,0 +1,289 @@
+{
+ "direction": "1本目は経済・財政なので、黄（sun）の pop で『来年度予算案 151.7兆円』の数が数え上がって始め、紺→白の morph（書類の束＝国債の発行→矢印＝税収）、用語『国債費』を前半に置き、紫『なぜ大事？』→ミント『これからどうなる？』。2本目は自由演出の時間軸から入り、『2025年10月の合意→1月10日の期限→7月10日へ＋6か月』と線が伸びる絵で延長を見せ、珊瑚『背景』→青『私たちへの影響』。前日の青 pop＋議席の点・地球儀の route、12/23 の橙 pop・headline を避けた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.25 FRI",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "来年度予算案、過去最大151.7兆円｜米中の貿易休戦、半年延長",
+ "cover": {
+  "label": "経済｜国際　きょうの2本",
+  "title": "来年度予算\n *151.7兆円* \n過去最大に",
+  "sub": "米中の貿易休戦も半年延長\n家計と株価はどうなる？"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "NHK・ロイター",
+   "bg": "sun",
+   "kicker": "2027年度予算案・12月25日",
+   "text": "来年度予算案\n *過去最大* に",
+   "size": 118,
+   "icon": "yen",
+   "marquee": "予算",
+   "number": 151.7,
+   "decimals": 1,
+   "unit": "兆円",
+   "beats": [
+    {
+     "say": "来年度の国の予算案が、きょう閣議決定されます。総額は過去最大の151.7兆円です。",
+     "reading": "らいねんどの、くにの、よさんあんが、きょう、かくぎけっていされます。そうがくわ、かこさいだいの、ひゃくごじゅういってんななちょうえんです。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "NHK・ロイター",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "新たに発行する国債",
+     "big": " *39.5兆円* に抑える",
+     "size": 84
+    },
+    {
+     "bg": "white",
+     "icon": "arrow",
+     "kicker": "主な財源の税収",
+     "big": "100兆円に *迫る* ",
+     "size": 84
+    }
+   ],
+   "beats": [
+    {
+     "say": "新たな借金にあたる国債の発行は、39.5兆円に抑えます。",
+     "reading": "あらたな、しゃっきんに、あたる、こくさいの、はっこうわ、さんじゅうきゅうてんごちょうえんに、おさえます。"
+    },
+    {
+     "say": "税収が100兆円に迫ると見込むためです。",
+     "reading": "ぜいしゅうが、ひゃくちょうえんに、せまると、みこむ、ためです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "NHK・ロイター",
+   "term": "国債費",
+   "reading": "こくさいひ",
+   "icon": "coin",
+   "beats": [
+    {
+     "say": "国債費は、国の借金の返済や、利払いにあてるお金のことです。",
+     "reading": "こくさいひわ、くにの、しゃっきんの、へんさいや、りばらいに、あてる、おかねの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "ロイター",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "その国債費は34.7兆円と、過去最大になる見込みです。",
+     "reading": "その、こくさいひわ、さんじゅうよんてんななちょうえんと、かこさいだいに、なる、みこみです。",
+     "kw": [
+      "その国債費は",
+      {
+       "t": " *34.7兆円* と、",
+       "icon": "up"
+      },
+      "過去最大になる見込みです"
+     ]
+    },
+    {
+     "say": "金利が上がり、利払いの負担が増えているためです。",
+     "reading": "きんりが、あがり、りばらいの、ふたんが、ふえている、ためです。",
+     "kw": [
+      {
+       "t": " *金利* が上がり、",
+       "icon": "chart"
+      },
+      "利払いの負担が増えているためです"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜国の予算",
+   "source": "NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "予算案は、年明けの通常国会で審議されます。",
+     "reading": "よさんあんわ、としあけの、つうじょうこっかいで、しんぎされます。",
+     "kw": [
+      "予算案は、",
+      {
+       "t": "年明けの *通常国会* で",
+       "icon": "gov"
+      },
+      "審議されます"
+     ]
+    },
+    {
+     "say": "NHKによると、高市首相は、速やかな成立を目指す考えを示しました。",
+     "reading": "エヌエイチケーに、よると、たかいちしゅしょうわ、すみやかな、せいりつを、めざす、かんがえを、しめしました。",
+     "kw": [
+      "NHKによると、高市首相は、",
+      {
+       "t": "速やかな *成立* を",
+       "icon": "doc"
+      },
+      "目指す考えを示しました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "国際｜米中関係",
+   "source": "NHK・日本テレビ",
+   "title": "米中の貿易休戦\n *半年* 延長へ",
+   "html": "<div class=\"tl\"><div class=\"ic\" id=\"ic\">{{picto:globe:120:0.3}}</div><div class=\"rail\"></div><div class=\"fill\" id=\"f1\"></div><div class=\"fill ext\" id=\"f2\"></div><div class=\"pt p0\" id=\"p0\"><i></i><b>2025年10月</b><span>首脳会談で<br>休戦に合意</span></div><div class=\"pt p1\" id=\"p1\"><i></i><b>1月10日</b><span>これまでの<br>期限</span></div><div class=\"pt p2\" id=\"p2\"><i></i><b>7月10日</b><span>新しい<br>期限</span></div><div class=\"chip\" id=\"ch\">＋6か月</div></div>",
+   "css": ".tl{position:absolute;left:96px;top:640px;width:888px;height:440px}\n.ic{position:absolute;left:0;top:0;width:120px;height:120px;color:#1F5BFF;opacity:0}\n.rail{position:absolute;left:0;top:190px;width:888px;height:10px;border-radius:5px;background:#D5DCE8}\n.fill{position:absolute;left:0;top:190px;height:10px;border-radius:5px;background:#1F5BFF;width:0}\n.fill.ext{background:#F28C28;left:444px}\n.pt{position:absolute;top:170px;width:300px;opacity:0}\n.pt i{position:absolute;left:0;top:0;width:50px;height:50px;border-radius:50%;background:#fff;border:10px solid #14213D;box-sizing:border-box}\n.pt b{position:absolute;left:0;top:76px;font-size:50px;font-weight:900;color:#14213D;white-space:nowrap}\n.pt span{position:absolute;left:0;top:146px;font-size:40px;line-height:1.35;font-weight:700;color:#5A6478;white-space:nowrap}\n.p0{left:0}.p1{left:420px}.p2{left:838px}\n.p1 i{border-color:#1F5BFF}\n.p2 i{border-color:#F28C28}.p2 b{color:#F28C28;right:0;left:auto;text-align:right}.p2 span{right:0;left:auto;text-align:right}\n.p2{left:auto;right:0;width:300px}.p2 i{left:auto;right:0}\n.p1.old b{color:#9AA3B2;text-decoration:line-through;text-decoration-thickness:5px}\n.chip{position:absolute;left:560px;top:96px;padding:8px 26px;border-radius:40px;background:#F28C28;color:#fff;font-size:46px;font-weight:900;white-space:nowrap;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\nconst b1=(__B[1]||4.5);\n__tick.push(t=>{q('ic').style.opacity=ez((t-0.3)/0.4).toFixed(3);\nconst a=ez((t-0.6)/0.4);q('p0').style.opacity=a.toFixed(3);\nconst f=ez((t-0.9)/1.2);q('f1').style.width=(444*f).toFixed(1)+'px';\nq('p1').style.opacity=ez((t-1.6)/0.4).toFixed(3);\nif(t>=b1+0.3)q('p1').classList.add('old');else q('p1').classList.remove('old');\nconst g=ez((t-b1-0.3)/1.0);q('f2').style.width=(444*g).toFixed(1)+'px';\nconst c=ez((t-b1-1.1)/0.4);q('p2').style.opacity=c.toFixed(3);\nconst h=ez((t-b1-0.6)/0.4);q('ch').style.opacity=h.toFixed(3);q('ch').style.transform='translateY('+(20*(1-h)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "2本目。アメリカと中国が、貿易の休戦を、6か月延長することで合意しました。",
+     "reading": "にほんめ。アメリカと、ちゅうごくが、ぼうえきの、きゅうせんを、ろっかげつ、えんちょうすることで、ごういしました。"
+    },
+    {
+     "say": "1月10日だった期限は、7月10日になります。",
+     "reading": "いちがつとおかだった、きげんわ、しちがつとおかに、なります。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜米中関係",
+   "source": "日本テレビ",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "休戦は、去年10月の米中首脳会談で合意しました。",
+     "reading": "きゅうせんわ、きょねん、じゅうがつの、べいちゅう、しゅのうかいだんで、ごういしました。",
+     "kw": [
+      "休戦は、去年10月の",
+      {
+       "t": " *米中首脳会談* で",
+       "icon": "globe"
+      },
+      "合意しました"
+     ]
+    },
+    {
+     "say": "高い関税を、互いにかけ合う事態を避けるためです。",
+     "reading": "たかい、かんぜいを、たがいに、かけあう、じたいを、さける、ためです。",
+     "kw": [
+      {
+       "t": "高い *関税* を、",
+       "icon": "ship"
+      },
+      "互いにかけ合う事態を避けるためです"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "国際｜米中関係",
+   "source": "NHK",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "24日の東京市場では、AIや半導体の銘柄を中心に、株価が値上がりしました。",
+     "reading": "にじゅうよっかの、とうきょうしじょうでわ、エーアイや、はんどうたいの、めいがらを、ちゅうしんに、かぶかが、ねあがりしました。",
+     "kw": [
+      "24日の東京市場では、",
+      {
+       "t": "AIや *半導体* の銘柄を中心に、",
+       "icon": "chip"
+      },
+      "株価が値上がりしました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・ロイター・日本テレビ",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "来年度予算案",
+     "state": "過去最大151.7兆円",
+     "icon": "card"
+    },
+    {
+     "label": "米中の貿易休戦",
+     "state": "7月10日まで延長",
+     "icon": "calendar"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
