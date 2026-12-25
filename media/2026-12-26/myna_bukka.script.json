@@ -1,0 +1,292 @@
+{
+ "direction": "1本目は情報漏えいの事件なので、珊瑚（coral）の pop に『30万人分』が数え上がって始め、紺→白の morph（人の記録が散らばる→書類の束）で中身を見せ、用語『マイナポータル』の後にミント『これからどうなる？』→黄『私たちが気をつけること』。2本目は自由演出の横棒グラフ（総合3.1%・電気代11.6%・ガス代18.1%が伸びる）から入り、紫『背景』→青『なぜ大事？』。前日の黄 pop＋時間軸の custom、12/24 の青 pop・route と並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.26 SAT",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "マイナポータル、30万人分漏えいか｜東京の物価3.1%上昇",
+ "cover": {
+  "label": "暮らし｜経済　きょうの2本",
+  "title": "マイナポータル\n *30万人分* \n漏えいか",
+  "sub": "東京の物価は3.1%上昇\n電気・ガス代が大きく上がる"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "暮らし｜個人情報",
+   "source": "NHK・ITmedia",
+   "bg": "coral",
+   "kicker": "デジタル庁・12月25日発表",
+   "text": "マイナポータルに\n *不正アクセス* ",
+   "size": 110,
+   "icon": "alert",
+   "marquee": "個人情報",
+   "number": 30,
+   "unit": "万人分",
+   "beats": [
+    {
+     "say": "マイナポータルから使うシステムに不正アクセスがあり、約30万人分の個人情報が、漏れたおそれがあります。",
+     "reading": "マイナポータルから、つかう、システムに、ふせいアクセスが、あり、やく、さんじゅうまんにんぶんの、こじんじょうほうが、もれた、おそれが、あります。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "暮らし｜個人情報",
+   "source": "ITmedia・読売新聞",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "card",
+     "visual": "cards",
+     "kicker": "うちマイナンバーを含む",
+     "big": " *約9000人* 分",
+     "size": 88
+    },
+    {
+     "bg": "white",
+     "icon": "lock",
+     "icon2": "lock_open",
+     "icon2_at": 0.7,
+     "kicker": "申請書にあった口座番号",
+     "big": " *1万1000人* 分",
+     "size": 88
+    }
+   ],
+   "beats": [
+    {
+     "say": "デジタル庁によると、マイナンバーを含むのは、約9000人分です。",
+     "reading": "デジタルちょうに、よると、マイナンバーを、ふくむのわ、やく、きゅうせんにんぶんです。"
+    },
+    {
+     "say": "申請書に書かれた口座番号も、1万1000人分が含まれます。",
+     "reading": "しんせいしょに、かかれた、こうざばんごうも、いちまんせんにんぶんが、ふくまれます。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "暮らし｜個人情報",
+   "source": "ITmedia",
+   "term": "マイナポータル",
+   "reading": "まいなぽーたる",
+   "icon": "phone",
+   "beats": [
+    {
+     "say": "マイナポータルは、行政の手続きをオンラインでできる、国のサイトのことです。",
+     "reading": "マイナポータルわ、ぎょうせいの、てつづきを、オンラインで、できる、くにの、サイトの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "暮らし｜個人情報",
+   "source": "ITmedia",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "2つのシステムは止まっていて、来年1月の早い時期の再開を目指しています。",
+     "reading": "ふたつの、システムわ、とまっていて、らいねん、いちがつの、はやい、じきの、さいかいを、めざしています。",
+     "kw": [
+      "2つのシステムは止まっていて、",
+      {
+       "t": "来年1月の早い時期の *再開* を",
+       "icon": "calendar"
+      },
+      "目指しています"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "暮らし｜個人情報",
+   "source": "ITmedia",
+   "label": "私たちが気をつけること",
+   "label_icon": "alert",
+   "bg": "yellow",
+   "beats": [
+    {
+     "say": "デジタル庁を名乗る、不審なメールや電話に注意してください。",
+     "reading": "デジタルちょうを、なのる、ふしんな、メールや、でんわに、ちゅういして、ください。",
+     "kw": [
+      "デジタル庁を名乗る、",
+      {
+       "t": "不審な *メールや電話* に",
+       "icon": "phone"
+      },
+      "注意してください"
+     ]
+    },
+    {
+     "say": "リンクや添付ファイルは、開かないようにしましょう。",
+     "reading": "リンクや、てんぷファイルわ、ひらかない、ように、しましょう。",
+     "kw": [
+      "リンクや添付ファイルは、",
+      {
+       "t": " *開かない* ように",
+       "icon": "key"
+      },
+      "しましょう"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "経済｜物価",
+   "source": "総務省統計局",
+   "title": "東京の物価\n *3.1%* 上昇",
+   "html": "<div class=\"bx\"><div class=\"ic\" id=\"ic\">{{picto:up:110:0.2}}</div><div class=\"cap\">12月・前年同月比（東京都区部）</div><div class=\"row r0\" id=\"r0\"><b>物価全体</b><div class=\"bar\" id=\"b0\"></div><span id=\"v0\">3.1%</span></div><div class=\"row r1\" id=\"r1\"><b>電気代</b><div class=\"bar o\" id=\"b1\"></div><span class=\"o\" id=\"v1\">11.6%</span></div><div class=\"row r2\" id=\"r2\"><b>ガス代</b><div class=\"bar o\" id=\"b2\"></div><span class=\"o\" id=\"v2\">18.1%</span></div></div>",
+   "css": ".bx{position:absolute;left:96px;top:660px;width:888px;height:405px}\n.ic{position:absolute;right:0;top:-10px;width:110px;height:110px;color:#1F5BFF;opacity:0}\n.cap{position:absolute;left:0;top:10px;font-size:40px;font-weight:700;color:#5A6478;white-space:nowrap}\n.row{position:absolute;left:0;width:888px;height:105px;opacity:0}\n.r0{top:80px}.r1{top:190px}.r2{top:300px}\n.row b{position:absolute;left:0;top:0;font-size:46px;font-weight:900;color:#14213D;white-space:nowrap}\n.bar{position:absolute;left:0;top:58px;height:44px;border-radius:10px;background:#1F5BFF;width:0}\n.bar.o{background:#F28C28}\n.row span{position:absolute;top:46px;font-size:54px;font-weight:900;color:#1F5BFF;white-space:nowrap;opacity:0}\nspan.o{color:#F28C28}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\nconst W=[106,397,620];const b1=(__B[1]||3.5);const T=[0.5,b1+0.1,b1+0.6];\n__tick.push(t=>{q('ic').style.opacity=ez((t-0.2)/0.4).toFixed(3);\nfor(let k=0;k<3;k++){const a=ez((t-T[k])/0.35);q('r'+k).style.opacity=a.toFixed(3);\nconst g=ez((t-T[k]-0.15)/0.9);const w=W[k]*g;q('b'+k).style.width=w.toFixed(1)+'px';\nconst s=q('v'+k);s.style.left=(w+24).toFixed(1)+'px';s.style.opacity=ez((t-T[k]-0.6)/0.3).toFixed(3);}});",
+   "beats": [
+    {
+     "say": "2本目。東京23区の12月の物価は、去年より3.1%上がりました。",
+     "reading": "にほんめ。とうきょう、にじゅうさんくの、じゅうにがつの、ぶっかわ、きょねんより、さんてんいちパーセント、あがりました。"
+    },
+    {
+     "say": "電気代は11.6%、ガス代は18.1%上がっています。",
+     "reading": "でんきだいわ、じゅういってんろくパーセント、ガスだいわ、じゅうはってんいちパーセント、あがっています。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜物価",
+   "source": "総務省統計局",
+   "label": "背景",
+   "label_icon": "key",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "上がり方は、11月の2.8%から大きくなりました。",
+     "reading": "あがりかたわ、じゅういちがつの、にてんはちパーセントから、おおきく、なりました。",
+     "kw": [
+      "上がり方は、",
+      {
+       "t": "11月の *2.8%* から",
+       "icon": "up"
+      },
+      "大きくなりました"
+     ]
+    },
+    {
+     "say": "電気やガス、ガソリンなど、エネルギーの値上がりが押し上げました。",
+     "reading": "でんきや、ガス、ガソリンなど、エネルギーの、ねあがりが、おしあげました。",
+     "kw": [
+      "電気やガス、ガソリンなど、",
+      {
+       "t": " *エネルギー* の値上がりが",
+       "icon": "bolt"
+      },
+      "押し上げました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜物価",
+   "source": "総務省統計局",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "東京の数字は、全国の物価を先に映す指標です。",
+     "reading": "とうきょうの、すうじわ、ぜんこくの、ぶっかを、さきに、うつす、しひょうです。",
+     "kw": [
+      "東京の数字は、",
+      {
+       "t": "全国の物価を *先に映す* ",
+       "icon": "chart"
+      },
+      "指標です"
+     ]
+    },
+    {
+     "say": "全国の12月分は、1月22日に発表されます。",
+     "reading": "ぜんこくの、じゅうにがつぶんわ、いちがつ、にじゅうににちに、はっぴょうされます。",
+     "kw": [
+      "全国の12月分は、",
+      {
+       "t": " *1月22日* に発表されます",
+       "icon": "calendar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・ITmedia・総務省統計局",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "マイナポータル",
+     "state": "約30万人分 漏えいか",
+     "neg": true,
+     "icon": "phone"
+    },
+    {
+     "label": "東京の物価",
+     "state": "12月は3.1%上昇",
+     "icon": "home"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
