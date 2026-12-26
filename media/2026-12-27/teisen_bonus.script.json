@@ -1,0 +1,314 @@
+{
+ "direction": "1本目は戦況の転機なので、紺の pop で『クリスマス停戦 終了』を1コマ目から出し、自由演出の時間の帯（48時間の停戦が満ちて終わり→橙の点線で約1時間後→キーウに攻撃）で順番を見せ、珊瑚『被害』→用語『一時停戦』→青『背景』→黄（sun）『これからどうなる？』。2本目は紺→白ではなく白→紺の morph（数字が伸びる線＝104.9万円→矢印＝5年連続）から入り、橙『なぜ増えた？』→用語『経団連』→ミント『どう見る？』。前日の珊瑚 pop＋横棒、12/25 の黄 pop＋時間軸の延長、12/24 の青 pop・route と並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.27 SUN",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "クリスマス停戦が終了、直後にキーウ攻撃｜冬のボーナス、過去最高",
+ "cover": {
+  "label": "国際｜経済　きょうの2本",
+  "title": "クリスマス停戦\n *終了* \n直後に攻撃",
+  "sub": "冬のボーナスは過去最高\n大手平均 104.9万円"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・テレビ朝日",
+   "bg": "navy",
+   "kicker": "ロシアとウクライナ・12月26日",
+   "text": "クリスマス停戦\n *終了* ",
+   "size": 112,
+   "icon": "alert",
+   "marquee": "停戦",
+   "sub": "直後に首都キーウへ攻撃",
+   "beats": [
+    {
+     "say": "ロシアとウクライナの、クリスマスの一時停戦が終わりました。",
+     "reading": "ロシアと、ウクライナの、クリスマスの、いちじていせんが、おわりました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "国際｜ウクライナ",
+   "source": "テレビ朝日",
+   "title": "停戦が終わって\n *1時間後* ",
+   "html": "<div class=\"bx\"><div class=\"tcap\">停戦の時間（日本時間）</div>\n<div class=\"trk\"></div><div class=\"fill\" id=\"f\"><b id=\"fl\">48時間</b></div>\n<div class=\"end\" id=\"e\"><i></i><span>26日 午前6時1分<br>停戦が終了</span></div>\n<div class=\"gap\" id=\"g\"></div>\n<div class=\"hit\" id=\"h\">{{picto:alert:120:0.1}}</div>\n<div class=\"hl\" id=\"hl\">約1時間後<br><b>キーウに攻撃</b></div></div>",
+   "css": ".bx{position:absolute;left:96px;top:640px;width:888px;height:440px}\n.tcap{position:absolute;left:0;top:0;font-size:40px;font-weight:700;color:#5A6478;white-space:nowrap}\n.trk{position:absolute;left:0;top:110px;width:520px;height:84px;border-radius:14px;background:rgba(31,91,255,.12)}\n.fill{position:absolute;left:0;top:110px;width:0;height:84px;border-radius:14px;background:#1F5BFF;overflow:hidden}\n.fill b{position:absolute;left:28px;top:12px;font-size:52px;font-weight:900;color:#fff;white-space:nowrap}\n.end{position:absolute;left:516px;top:80px;opacity:0}\n.end i{position:absolute;left:0;top:0;width:8px;height:144px;background:#0B1B33;border-radius:4px}\n.end span{position:absolute;left:-410px;top:170px;width:400px;font-size:40px;font-weight:800;color:#0B1B33;line-height:1.3;text-align:right;white-space:nowrap}\n.gap{position:absolute;left:536px;top:148px;height:0;border-top:8px dashed #F28C28;width:0}\n.hit{position:absolute;left:716px;top:92px;width:120px;height:120px;color:#E5484D;opacity:0}\n.hl{position:absolute;left:546px;top:250px;width:342px;font-size:40px;font-weight:800;color:#F28C28;line-height:1.3;text-align:left;opacity:0;white-space:nowrap}\n.hl b{font-size:48px;color:#E5484D}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\nconst b1=(__B[1]||3.2);\n__tick.push(t=>{const g=ez((t-0.3)/1.4);q('f').style.width=(520*g).toFixed(1)+'px';\nq('e').style.opacity=ez((t-1.7)/0.35).toFixed(3);\nconst gg=ez((t-b1)/0.7);q('g').style.width=(170*gg).toFixed(1)+'px';\nq('h').style.opacity=ez((t-b1-0.6)/0.3).toFixed(3);\nq('hl').style.opacity=ez((t-b1-0.8)/0.35).toFixed(3);});",
+   "beats": [
+    {
+     "say": "停戦は48時間続き、日本時間の26日朝に終わりました。",
+     "reading": "ていせんわ、よんじゅうはちじかん、つづき、にほんじかんの、にじゅうろくにち、あさに、おわりました。"
+    },
+    {
+     "say": "その約1時間後、首都キーウに弾道ミサイルが撃ち込まれました。",
+     "reading": "その、やく、いちじかんご、しゅと、キーウに、だんどうミサイルが、うちこまれました。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜ウクライナ",
+   "source": "テレビ朝日・Kyiv Independent",
+   "label": "被害",
+   "label_icon": "alert",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "キーウの当局によると、少なくとも1人が死亡し、13人がけがをしました。",
+     "reading": "キーウの、とうきょくに、よると、すくなくとも、ひとりが、しぼうし、じゅうさんにんが、けがを、しました。",
+     "kw": [
+      "キーウの当局によると、",
+      {
+       "t": "少なくとも *1人が死亡* し、",
+       "icon": "people"
+      },
+      "13人がけがをしました"
+     ]
+    },
+    {
+     "say": "インフラも攻撃され、停電や断水が起きました。",
+     "reading": "インフラも、こうげきされ、ていでんや、だんすいが、おきました。",
+     "kw": [
+      {
+       "t": " *インフラ* も攻撃され、",
+       "icon": "bolt"
+      },
+      "停電や断水が起きました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "国際｜ウクライナ",
+   "source": "一般的な定義",
+   "term": "一時停戦",
+   "reading": "いちじていせん",
+   "icon": "calendar",
+   "beats": [
+    {
+     "say": "一時停戦は、期間を区切って、戦闘を止めることです。",
+     "reading": "いちじていせんわ、きかんを、くぎって、せんとうを、とめる、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "国際｜ウクライナ",
+   "source": "NHK・Kyiv Independent",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "年末年始にも、一時停戦が予定されています。",
+     "reading": "ねんまつねんしにも、いちじていせんが、よていされています。",
+     "kw": [
+      "年末年始にも、",
+      {
+       "t": "一時停戦が *予定* されています",
+       "icon": "calendar"
+      }
+     ]
+    },
+    {
+     "say": "ゼレンスキー大統領は、ロシアが大規模な攻撃を準備していると警告しました。",
+     "reading": "ゼレンスキーだいとうりょうわ、ロシアが、だいきぼな、こうげきを、じゅんびしていると、けいこくしました。",
+     "kw": [
+      "ゼレンスキー大統領は、",
+      {
+       "t": "ロシアが *大規模な攻撃* を",
+       "icon": "alert"
+      },
+      "準備していると警告しました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "経済｜賃金",
+   "source": "テレビ朝日（経団連の集計）",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "chart",
+     "visual": "spark",
+     "kicker": "2本目｜大手企業の冬のボーナス",
+     "number": 104.9,
+     "decimals": 1,
+     "prefix": "平均",
+     "unit": "万円"
+    },
+    {
+     "bg": "navy",
+     "icon": "arrow",
+     "kicker": "経団連・大手170社",
+     "big": " *5年連続* で増加",
+     "size": 92
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。大手企業の冬のボーナスは、平均約105万円で、過去最高になりました。",
+     "reading": "にほんめ。おおてきぎょうの、ふゆの、ボーナスわ、へいきん、やく、ひゃくごまんえんで、かこさいこうに、なりました。"
+    },
+    {
+     "say": "前の年を上回るのは、5年連続です。",
+     "reading": "まえのとしを、うわまわるのわ、ごねんれんぞくです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜賃金",
+   "source": "テレビ朝日（経団連の分析）",
+   "label": "なぜ増えた？",
+   "label_icon": "key",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "ボーナスの計算のもとになる、基本給が上がりました。",
+     "reading": "ボーナスの、けいさんの、もとになる、きほんきゅうが、あがりました。",
+     "kw": [
+      "ボーナスの計算のもとになる、",
+      {
+       "t": " *基本給* が上がりました",
+       "icon": "yen"
+      }
+     ]
+    },
+    {
+     "say": "企業の業績が伸びたことも、理由です。",
+     "reading": "きぎょうの、ぎょうせきが、のびたことも、りゆうです。",
+     "kw": [
+      "企業の業績が伸びたことも、",
+      {
+       "t": " *理由* です",
+       "icon": "chart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "経済｜賃金",
+   "source": "一般的な定義",
+   "term": "経団連",
+   "reading": "けいだんれん",
+   "icon": "factory",
+   "beats": [
+    {
+     "say": "経団連は、大手企業などが加わる、日本最大の経済団体です。",
+     "reading": "けいだんれんわ、おおてきぎょうなどが、くわわる、にほんさいだいの、けいざいだんたいです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜賃金",
+   "source": "テレビ朝日（経団連の分析）",
+   "label": "どう見る？",
+   "label_icon": "people",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "経団連は、賃上げの流れが、さらに定着してきたとみています。",
+     "reading": "けいだんれんわ、ちんあげの、ながれが、さらに、ていちゃくしてきたと、みています。",
+     "kw": [
+      "経団連は、",
+      {
+       "t": " *賃上げ* の流れが",
+       "icon": "up"
+      },
+      "さらに定着してきたとみています"
+     ]
+    },
+    {
+     "say": "ただし、これは大手企業の平均です。",
+     "reading": "ただし、これわ、おおてきぎょうの、へいきんです。",
+     "kw": [
+      "ただし、これは",
+      {
+       "t": " *大手企業* の平均です",
+       "icon": "factory"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・テレビ朝日・Kyiv Independent",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "クリスマス停戦",
+     "state": "終了直後に攻撃",
+     "neg": true,
+     "icon": "calendar"
+    },
+    {
+     "label": "冬のボーナス",
+     "state": "平均104.9万円で最高",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
