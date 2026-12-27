@@ -1,0 +1,304 @@
+{
+ "direction": "1本目は場所が核心（ロシアから国境を越えて北欧の上空へ）なので、地球儀でフィンランドへ寄る hero で『ミサイル撃墜』を1コマ目から出し、自由演出の飛行の線（国境→橙の点線が伸びて約35分を数える→戦闘機が撃墜）で経緯を見せ、用語『巡航ミサイル』→珊瑚『なぜ大事？』→紫『各国の反応』。2本目は選挙なので白地の headline（投票のピクト）で入り、白→紺の morph（4期16年の現職→19市町村で上回る）、用語『多選』→ミント『何が争点？』。前日の紺 pop＋時間帯の custom・橙 kw、12/26 の珊瑚 pop と冒頭・並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.28 MON",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "フィンランド上空のミサイル、ロシア製と断定｜宮崎知事に東国原氏",
+ "cover": {
+  "label": "国際｜政治　きょうの2本",
+  "title": "フィンランドで\n *ミサイル* \n撃墜",
+  "sub": "当局はロシアのものと断定\n宮崎知事に東国原氏 16年ぶり"
+ },
+ "scenes": [
+  {
+   "story": 1,
+   "section": "国際｜北欧・ロシア",
+   "type": "globe",
+   "mode": "zoom",
+   "source": "NHK・AFP",
+   "target": [
+    25.6,
+    63.4
+   ],
+   "hl": [
+    "246"
+   ],
+   "stages": [
+    "世界",
+    "ヨーロッパ",
+    "北欧",
+    "フィンランド"
+   ],
+   "pin": "フィンランド中部",
+   "pin_sub": "12月23日",
+   "title": "フィンランド上空\n *ミサイル撃墜* ",
+   "title_at": -0.6,
+   "hero": true,
+   "hero_size": 132,
+   "map_h": 560,
+   "hero_top": 900,
+   "hero_sub": "当局がロシアのものと断定",
+   "beats": [
+    {
+     "say": "フィンランド上空で撃墜されたミサイルは、ロシアのものと、当局が断定しました。",
+     "reading": "フィンランド、じょうくうで、げきついされた、ミサイルわ、ロシアの、ものと、とうきょくが、だんていしました。"
+    }
+   ]
+  },
+  {
+   "story": 1,
+   "section": "国際｜北欧・ロシア",
+   "type": "custom",
+   "source": "AFP・ロイター",
+   "title": "国境を越えて\n *約35分* ",
+   "html": "<div class=\"bx\">\n<div class=\"lb l1\">ロシア</div><div class=\"lb l2\">フィンランド</div>\n<div class=\"bd\" id=\"bd\"></div><div class=\"bdl\" id=\"bdl\">国境</div>\n<div class=\"pt\" id=\"pt\"></div><div class=\"hd\" id=\"hd\"></div>\n<div class=\"tl\" id=\"tl\">領空を飛行</div>\n<div class=\"tm\" id=\"tm\"><span>約</span><b id=\"tn\">0</b><span>分</span></div>\n<div class=\"xx\" id=\"xx\">{{picto:alert:110:0.1}}</div>\n<div class=\"xl\" id=\"xl\">戦闘機が<br><b>撃墜</b></div>\n</div>",
+   "css": ".bx{position:absolute;left:96px;top:600px;width:888px;height:400px}\n.lb{position:absolute;top:0;font-size:40px;font-weight:800;color:#5A6478;white-space:nowrap}\n.l1{left:0}.l2{left:170px;color:#0B1B33}\n.bd{position:absolute;left:140px;top:70px;width:8px;height:0;background:#0B1B33;border-radius:4px}\n.bdl{position:absolute;left:0;top:130px;font-size:40px;font-weight:700;color:#0B1B33;opacity:0;white-space:nowrap}\n.pt{position:absolute;left:148px;top:146px;height:0;border-top:10px dashed #F28C28;width:0}\n.hd{position:absolute;left:140px;top:135px;width:32px;height:32px;border-radius:50%;background:#F28C28;opacity:0}\n.tl{position:absolute;left:190px;top:210px;font-size:40px;font-weight:700;color:#5A6478;opacity:0;white-space:nowrap}\n.tm{position:absolute;left:190px;top:255px;color:#1F5BFF;opacity:0;white-space:nowrap;line-height:1}\n.tm b{font-size:130px;font-weight:900;letter-spacing:-.03em;display:inline-block;min-width:150px;text-align:right}\n.tm span{font-size:56px;font-weight:900;margin:0 8px}\n.xx{position:absolute;left:740px;top:92px;width:110px;height:110px;opacity:0}\n.xl{position:absolute;left:600px;top:215px;width:288px;font-size:40px;font-weight:800;color:#0B1B33;line-height:1.3;text-align:right;opacity:0;white-space:nowrap}\n.xl b{font-size:72px;color:#E5484D}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\nconst b1=(__B[1]||3.2);\n__tick.push(t=>{const a=ez((t-0.2)/0.5);q('bd').style.height=(240*a).toFixed(1)+'px';q('bdl').style.opacity=ez((t-0.5)/0.3).toFixed(3);\nconst g=ez((t-0.7)/Math.max(1,b1-0.9));const L=560*g;q('pt').style.width=L.toFixed(1)+'px';q('hd').style.left=(140+L).toFixed(1)+'px';q('hd').style.opacity=(g>0&&t<b1+0.4?1:0);\nq('tm').style.opacity=ez((t-0.8)/0.3).toFixed(3);q('tl').style.opacity=ez((t-0.8)/0.3).toFixed(3);q('tn').textContent=Math.round(35*g);\nq('xx').style.opacity=ez((t-b1-0.3)/0.3).toFixed(3);q('xl').style.opacity=ez((t-b1-0.5)/0.35).toFixed(3);});",
+   "beats": [
+    {
+     "say": "ミサイルは23日、ロシアから国境を越え、約35分飛びました。",
+     "reading": "ミサイルわ、にじゅうさんにち、ロシアから、こっきょうを、こえ、やく、さんじゅうごふん、とびました。"
+    },
+    {
+     "say": "空軍の戦闘機が、撃ち落としました。",
+     "reading": "くうぐんの、せんとうきが、うちおとしました。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "国際｜北欧・ロシア",
+   "source": "一般的な定義",
+   "html": "<div class=\"tey\">今日の用語</div><div class=\"ttm\" id=\"ttm\">巡航ミサイル</div><div class=\"trd\" id=\"trd\">じゅんこうミサイル</div>\n<div class=\"tln\" id=\"tln\"></div><div class=\"tpc\" id=\"tpc\">{{picto:plane:120:0.6}}</div>\n<div class=\"tdf\" id=\"tdf\"><b>翼とエンジン</b>で飛び<br>目標をねらうミサイル</div>",
+   "css": ".tey{position:absolute;left:96px;top:430px;font-size:30px;font-weight:700;color:var(--blue);letter-spacing:.08em}\n.ttm{position:absolute;left:96px;top:480px;font-size:136px;font-weight:900;color:var(--ink);letter-spacing:-.03em;white-space:nowrap;line-height:1.1;opacity:0}\n.trd{position:absolute;left:100px;top:650px;font-size:30px;color:var(--sub);letter-spacing:.14em;opacity:0}\n.tln{position:absolute;left:96px;top:730px;width:0;height:2px;background:var(--line)}\n.tpc{position:absolute;left:96px;top:780px;width:150px;height:150px;border-radius:50%;background:#E8EFFF;color:var(--blue);display:flex;align-items:center;justify-content:center;opacity:0}\n.tdf{position:absolute;left:290px;top:790px;font-size:46px;font-weight:700;line-height:1.5;color:var(--ink);white-space:nowrap;opacity:0}\n.tdf b{color:var(--blue)}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);\n__tick.push(t=>{const a=ez((t-0.1)/0.4);q('ttm').style.opacity=a.toFixed(3);q('ttm').style.transform='translateY('+(30*(1-a)).toFixed(1)+'px)';\nq('trd').style.opacity=ez((t-0.4)/0.4).toFixed(3);q('tln').style.width=(888*ez((t-0.5)/0.6)).toFixed(1)+'px';\nq('tpc').style.opacity=ez((t-0.6)/0.3).toFixed(3);const d=ez((t-0.9)/0.4);q('tdf').style.opacity=d.toFixed(3);q('tdf').style.transform='translateX('+(24*(1-d)).toFixed(1)+'px)';});",
+   "beats": [
+    {
+     "say": "巡航ミサイルは、翼とエンジンで飛び、目標をねらうミサイルです。",
+     "reading": "じゅんこうミサイルわ、つばさと、エンジンで、とび、もくひょうを、ねらう、ミサイルです。"
+    }
+   ]
+  },
+  {
+   "story": 1,
+   "section": "国際｜北欧・ロシア",
+   "type": "kw",
+   "source": "ロイター・AFP",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "ウクライナ侵攻のあと、北欧などで巡航ミサイルを迎え撃ったのは、初めてと報じられています。",
+     "reading": "ウクライナしんこうの、あと、ほくおうなどで、じゅんこうミサイルを、むかえうったのわ、はじめてと、ほうじられています。",
+     "kw": [
+      "ウクライナ侵攻のあと、",
+      "北欧などで巡航ミサイルを",
+      "迎え撃ったのは、",
+      {
+       "t": " *初めて* と報じられています",
+       "icon": "alert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "story": 1,
+   "section": "国際｜北欧・ロシア",
+   "type": "kw",
+   "source": "ロイター・AFP",
+   "label": "各国の反応",
+   "label_icon": "globe",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "ロイターによると、NATOの事務総長は、加盟国フィンランドとの連帯を示しました。",
+     "reading": "ロイターに、よると、ナトーの、じむそうちょうわ、かめいこく、フィンランドとの、れんたいを、しめしました。",
+     "kw": [
+      {
+       "t": " *NATO* の事務総長は、",
+       "icon": "globe"
+      },
+      "加盟国フィンランドとの",
+      "連帯を示しました"
+     ]
+    },
+    {
+     "say": "ロシア側は、調査が終わるまでコメントしないとしています。",
+     "reading": "ロシアがわわ、ちょうさが、おわるまで、コメントしないと、しています。",
+     "kw": [
+      "ロシア側は、",
+      "調査が終わるまで",
+      {
+       "t": " *コメントしない* としています",
+       "icon": "mail"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "story": 2,
+   "section": "政治｜宮崎県知事選",
+   "type": "headline",
+   "source": "NHK・共同通信",
+   "eyebrow": "2本目｜宮崎県知事選・12月27日",
+   "icon": "vote",
+   "text": "東国原英夫氏\n *16年ぶり* 復帰",
+   "size": 112,
+   "sub": "宮崎県知事選挙で当選",
+   "beats": [
+    {
+     "say": "2本目。宮崎県知事選挙で、東国原英夫氏が当選し、16年ぶりに知事に返り咲きます。",
+     "reading": "にほんめ。みやざきけん、ちじせんきょで、ひがしこくばる、ひでおしが、とうせんし、じゅうろくねんぶりに、ちじに、かえりざきます。"
+    }
+   ]
+  },
+  {
+   "story": 2,
+   "section": "政治｜宮崎県知事選",
+   "type": "morph",
+   "source": "共同通信・UMKテレビ宮崎",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "calendar",
+     "visual": "cards",
+     "kicker": "5選をめざした現職",
+     "big": "4期16年の\n *現職* を破る",
+     "size": 92
+    },
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "visual": "records",
+     "kicker": "市町村別の結果",
+     "big": "19市町村で\n *現職を上回る* ",
+     "size": 88
+    }
+   ],
+   "beats": [
+    {
+     "say": "5選をめざした、4期16年の現職などを破りました。",
+     "reading": "ごせんを、めざした、よんき、じゅうろくねんの、げんしょくなどを、やぶりました。"
+    },
+    {
+     "say": "19の市町村で、現職を上回りました。",
+     "reading": "じゅうきゅうの、しちょうそんで、げんしょくを、うわまわりました。"
+    }
+   ]
+  },
+  {
+   "story": 2,
+   "section": "政治｜宮崎県知事選",
+   "type": "term",
+   "source": "一般的な定義",
+   "term": "多選",
+   "reading": "たせん",
+   "icon": "calendar",
+   "beats": [
+    {
+     "say": "多選は、同じ人が何回も続けて当選することです。",
+     "reading": "たせんわ、おなじ、ひとが、なんかいも、つづけて、とうせんする、ことです。"
+    }
+   ]
+  },
+  {
+   "story": 2,
+   "section": "政治｜宮崎県知事選",
+   "type": "kw",
+   "source": "共同通信・テレビ宮崎",
+   "label": "何が争点？",
+   "label_icon": "key",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "16年続いた県政をどう見るかが、争点でした。",
+     "reading": "じゅうろくねん、つづいた、けんせいを、どう、みるかが、そうてんでした。",
+     "kw": [
+      {
+       "t": "16年続いた *県政* を",
+       "icon": "gov"
+      },
+      "どう見るかが、争点でした"
+     ]
+    },
+    {
+     "say": "共同通信の出口調査では、77%が、多選を考慮したと答えました。",
+     "reading": "きょうどうつうしんの、でぐちちょうさでわ、ななじゅうななパーセントが、たせんを、こうりょしたと、こたえました。",
+     "kw": [
+      "共同通信の出口調査では、",
+      {
+       "t": " *77%* が、",
+       "icon": "chart"
+      },
+      "多選を考慮したと答えました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・AFP・ロイター・共同通信",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "フィンランド",
+     "state": "ロシアのミサイル撃墜",
+     "neg": true,
+     "icon": "key"
+    },
+    {
+     "label": "宮崎県知事",
+     "state": "東国原氏が16年ぶり",
+     "icon": "person"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
