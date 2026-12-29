@@ -1,0 +1,308 @@
+{
+ "direction": "1本目は閣僚の辞任なので、紫の pop（国会のピクト・『辞任』が流れる）で1コマ目から見出しを出し、白→青の morph（書類が散る『2人目』→後任の名前）、用語『政治資金パーティー』→珊瑚『なぜ今？』→黄『これからどうなる？』。2本目は暮らしの値上げなので、紺の morph で『4445品目』の数字が数え上がって入り、自由演出の横棒（今年1493品目→来年4445品目が伸びて『約3倍』）、用語『消費税』→橙『なぜ前倒し？』→ミント『私たちへの影響』。前日の地球儀 route＋headline、12/28 の地球儀 zoom と冒頭・並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.30 WED",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "関文科相が辞任、後任に高階氏｜食品値上げ、1〜3月は今年の3倍",
+ "cover": {
+  "label": "政治｜暮らし　きょうの2本",
+  "title": "関文科相が\n *辞任* ",
+  "sub": "改造内閣で閣僚の辞任は2人目\n1〜3月の食品値上げは今年の3倍"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "政治｜内閣",
+   "source": "NHK",
+   "bg": "violet",
+   "kicker": "文部科学大臣・12月28日",
+   "text": "関文科相が\n *辞任* ",
+   "size": 118,
+   "icon": "gov",
+   "marquee": "辞任",
+   "sub": "後任は高階恵美子氏",
+   "beats": [
+    {
+     "say": "関文部科学大臣が、政治資金パーティーをめぐる指摘が相次ぐ中、辞任しました。",
+     "reading": "せきもんぶかがくだいじんが、せいじしきんパーティーを、めぐる、してきが、あいつぐ、なか、じにんしました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "政治｜内閣",
+   "source": "NHK",
+   "shots": [
+    {
+     "bg": "white",
+     "icon": "doc",
+     "visual": "cards",
+     "kicker": "改造内閣で",
+     "big": "閣僚の辞任は *2人目* ",
+     "size": 92
+    },
+    {
+     "bg": "blue",
+     "icon": "person",
+     "kicker": "後任｜元厚生労働副大臣",
+     "big": " *高階恵美子* 氏",
+     "size": 96
+    }
+   ],
+   "beats": [
+    {
+     "say": "改造した内閣で、閣僚の辞任は2人目です。",
+     "reading": "かいぞうした、ないかくで、かくりょうの、じにんわ、ふたりめです。"
+    },
+    {
+     "say": "後任は、元厚生労働副大臣の、高階恵美子氏です。",
+     "reading": "こうにんわ、もと、こうせいろうどう、ふくだいじんの、たかしな、えみこしです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "政治｜内閣",
+   "source": "一般的な定義",
+   "term": "閣僚",
+   "reading": "かくりょう",
+   "icon": "people",
+   "beats": [
+    {
+     "say": "閣僚は、内閣を構成する大臣のことです。",
+     "reading": "かくりょうわ、ないかくを、こうせいする、だいじんの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜内閣",
+   "source": "NHK",
+   "label": "なぜ今？",
+   "label_icon": "key",
+   "bg": "coral",
+   "beats": [
+    {
+     "say": "関氏は、通常国会への影響を避けたいという考えを示しました。",
+     "reading": "せきしわ、つうじょうこっかいへの、えいきょうを、さけたいという、かんがえを、しめしました。",
+     "kw": [
+      "関氏は、",
+      {
+       "t": " *通常国会* への影響を",
+       "icon": "gov"
+      },
+      "避けたいという考えを示しました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "政治｜内閣",
+   "source": "NHK",
+   "label": "これからどうなる？",
+   "label_icon": "calendar",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "政府・与党は、来月の通常国会で、予算案の年度内成立を目指します。",
+     "kw": [
+      "政府・与党は、来月の通常国会で、",
+      {
+       "t": " *予算案* の年度内成立を",
+       "icon": "yen"
+      },
+      "目指します"
+     ],
+     "reading": "せいふ、よとうわ、らいげつの、つうじょうこっかいで、よさんあんの、ねんどない、せいりつを、めざします。"
+    },
+    {
+     "say": "野党側は、辞任は遅きに失したと、一斉に批判しています。",
+     "kw": [
+      "野党側は、",
+      {
+       "t": "辞任は *遅きに失した* と、",
+       "icon": "alert"
+      },
+      "一斉に批判しています"
+     ],
+     "reading": "やとうがわわ、じにんわ、おそきに、しっしたと、いっせいに、ひはんしています。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "暮らし｜物価",
+   "source": "帝国データバンク（時事・テレビ朝日）",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "chart",
+     "visual": "cards",
+     "kicker": "2本目｜来年1〜3月の食品値上げ",
+     "number": 4445,
+     "unit": "品目"
+    }
+   ],
+   "beats": [
+    {
+     "say": "2本目。来年1月から3月の食品の値上げは、4445品目です。",
+     "reading": "にほんめ。らいねん、いちがつから、さんがつの、しょくひんの、ねあげわ、よんせんよんひゃくよんじゅうごひんもくです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 2,
+   "section": "暮らし｜物価",
+   "source": "帝国データバンク（時事）",
+   "title": "今年の *約3倍* ",
+   "html": "<div class=\"w\"><div class=\"r r1\" id=\"r1\"><div class=\"yr\">2026年1〜3月</div><div class=\"ln\"><div class=\"bar\" id=\"b1\" style=\"width:200px\"></div><div class=\"v\" id=\"v1\">1493品目</div></div></div><div class=\"r r2\" id=\"r2\"><div class=\"yr\">2027年1〜3月（判明分）</div><div class=\"ln\"><div class=\"bar\" id=\"b2\" style=\"width:596px\"></div><div class=\"v\" id=\"v2\">4445品目</div></div></div><div class=\"tg\" id=\"tg\"><span style=\"width:64px;height:64px;display:inline-block;color:#fff\">{{picto:up:64:0}}</span>約3倍</div></div>",
+   "css": ".w{position:absolute;left:96px;top:600px;width:888px}\n.r{position:relative;height:210px;opacity:0}\n.yr{font-size:44px;font-weight:700;color:#5A6478;white-space:nowrap}\n.ln{display:flex;align-items:center;gap:24px;margin-top:10px}\n.bar{height:64px;border-radius:16px;background:#14213D;transform-origin:left;transform:scaleX(0)}\n.r2 .bar{background:#1F5BFF}\n.v{font-size:56px;font-weight:900;color:#14213D;white-space:nowrap;opacity:0}\n.r2 .v{color:#1F5BFF}\n.tg{position:relative;display:inline-flex;align-items:center;gap:16px;margin-top:20px;font-size:56px;font-weight:900;color:#fff;background:#F28C28;border-radius:18px;padding:10px 30px;white-space:nowrap;opacity:0}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const b1=(__B[1]||2.6);\n__tick.push(t=>{const f=(i,s,d)=>{const g=ez((t-s)/(d||0.45));q(i).style.opacity=g.toFixed(3);return g};\nconst a=f('r1',0.1);q('r1').style.transform='translateY('+(24*(1-a)).toFixed(1)+'px)';q('b1').style.transform='scaleX('+ez((t-0.4)/0.8).toFixed(3)+')';f('v1',1.0);\nconst c=f('r2',1.2);q('r2').style.transform='translateY('+(24*(1-c)).toFixed(1)+'px)';q('b2').style.transform='scaleX('+ez((t-1.4)/1.2).toFixed(3)+')';f('v2',2.4);\nconst g=ez((t-2.8)/0.35);q('tg').style.opacity=g.toFixed(3);q('tg').style.transform='scale('+(1.5-0.5*g).toFixed(3)+')';});",
+   "beats": [
+    {
+     "say": "帝国データバンクによると、今年の同じ時期の、約3倍です。",
+     "reading": "ていこくデータバンクによると、ことしの、おなじ、じきの、やく、さんばいです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "暮らし｜物価",
+   "source": "一般的な定義",
+   "term": "消費税",
+   "reading": "しょうひぜい",
+   "icon": "card",
+   "beats": [
+    {
+     "say": "消費税は、商品やサービスを買うときにかかる税金です。",
+     "reading": "しょうひぜいわ、しょうひんや、サービスを、かう、ときに、かかる、ぜいきんです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜物価",
+   "source": "時事・NHK",
+   "label": "なぜ前倒し？",
+   "label_icon": "key",
+   "bg": "orange",
+   "beats": [
+    {
+     "say": "食料品の消費税は、4月1日から、8%から1%に下がる予定です。",
+     "kw": [
+      "食料品の消費税は、4月1日から、",
+      {
+       "t": "8%から *1%* に下がる予定です",
+       "icon": "down"
+      }
+     ],
+     "reading": "しょくりょうひんの、しょうひぜいわ、しがつついたちから、はちパーセントから、いちパーセントに、さがる、よていです。"
+    },
+    {
+     "say": "その前に、値上げを前倒しするメーカーが、相次いだ可能性があります。",
+     "kw": [
+      "その前に、",
+      {
+       "t": "値上げを *前倒し* するメーカーが、",
+       "icon": "factory"
+      },
+      "相次いだ可能性があります"
+     ],
+     "reading": "その、まえに、ねあげを、まえだおしする、メーカーが、あいついだ、かのうせいが、あります。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "暮らし｜物価",
+   "source": "帝国データバンク（時事・テレビ朝日）",
+   "label": "私たちへの影響",
+   "label_icon": "home",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "冷凍食品や調味料など、幅広い食品が値上がりします。",
+     "kw": [
+      "冷凍食品や調味料など、",
+      {
+       "t": "幅広い *食品* が値上がりします",
+       "icon": "home"
+      }
+     ],
+     "reading": "れいとうしょくひんや、ちょうみりょうなど、はばひろい、しょくひんが、ねあがりします。"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "NHK・時事・テレビ朝日",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "関文科相が辞任",
+     "state": "後任は高階氏",
+     "icon": "key"
+    },
+    {
+     "label": "1〜3月の食品値上げ",
+     "state": "今年の約3倍",
+     "icon": "card"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
