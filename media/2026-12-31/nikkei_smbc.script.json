@@ -1,0 +1,338 @@
+{
+ "direction": "1本目は株価なので、橙の pop（上向きのピクト・『株価』が流れる）で『6万円台で越年』を出し、紺の spark で上げ幅1万720円が数え上がり→白『過去最大』、自由演出の折れ線（2025年末→6月の最高値→年末の3点を橙の線でたどる）、用語『大納会』→黄『なぜ上がった？』→紫『注意したい点』。2本目は日本の銀行のインド進出なので、東京→インドを結ぶ地球儀の route で始め、青・紺の morph（投資額→出資比率）、用語『子会社化』→ミント『なぜインド？』→青『なぜ大事？』。前日の紫 pop＋custom 横棒、12/29 の route 始まり（1本目）と並びを変えた。",
+ "channel": "Quick News",
+ "tagline": "1日1分で社会がわかる",
+ "date_label": "2026.12.31 THU",
+ "voice": {
+  "file": "1.vvm",
+  "id": 14,
+  "name": "冥鳴ひまり",
+  "intonation": 1.15,
+  "pause": 0.2
+ },
+ "speed": 1.25,
+ "min_seconds": 58,
+ "max_seconds": 62,
+ "density": 2.5,
+ "style": "pop",
+ "title": "日経平均、6万円台で越年｜三井住友、インドの銀行を子会社化",
+ "cover": {
+  "label": "経済｜きょうの2本",
+  "title": "日経平均\n *6万円台* で越年",
+  "sub": "年間の上げ幅は過去最大\n三井住友、インドの銀行を子会社化"
+ },
+ "scenes": [
+  {
+   "type": "pop",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "株探・ニッキン",
+   "bg": "orange",
+   "kicker": "東京株式市場・12月30日",
+   "text": "日経平均\n *6万円台* で越年",
+   "size": 118,
+   "icon": "up",
+   "marquee": "株価",
+   "sub": "年末の終値は6万1060円",
+   "beats": [
+    {
+     "say": "大納会で、日経平均株価は、6万1060円で取り引きを終えました。",
+     "reading": "だいのうかいで、にっけいへいきんかぶかわ、ろくまんせんろくじゅうえんで、とりひきを、おえました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "株探・ニッキン",
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "chart",
+     "visual": "spark",
+     "kicker": "1年間の上げ幅",
+     "number": 10720,
+     "unit": "円"
+    },
+    {
+     "bg": "white",
+     "icon": "up",
+     "visual": "cards",
+     "kicker": "2年連続",
+     "big": " *過去最大* を更新",
+     "size": 96
+    }
+   ],
+   "beats": [
+    {
+     "say": "1年間の上げ幅は、1万720円。",
+     "reading": "いちねんかんの、あげ幅わ、いちまんななひゃくにじゅうえん。"
+    },
+    {
+     "say": "2年連続で、過去最大です。",
+     "reading": "にねんれんぞくで、かこさいだいです。"
+    }
+   ]
+  },
+  {
+   "type": "custom",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "ニッキン（終値）",
+   "title": "上下した *1年* ",
+   "html": "<div class=\"w\"><svg class=\"ch\" width=\"888\" height=\"520\" viewBox=\"0 0 888 520\"><line id=\"l1\" x1=\"90\" y1=\"380\" x2=\"444\" y2=\"80\" pathLength=\"1\"/><line id=\"l2\" x1=\"444\" y1=\"80\" x2=\"800\" y2=\"235\" pathLength=\"1\"/><circle id=\"c1\" cx=\"90\" cy=\"380\" r=\"18\"/><circle id=\"c2\" cx=\"444\" cy=\"80\" r=\"22\"/><circle id=\"c3\" cx=\"800\" cy=\"235\" r=\"18\"/></svg>\n<div class=\"lb\" id=\"p1\" style=\"left:0;top:410px\"><div class=\"d\">2025年末</div><div class=\"v\">5万339円</div></div>\n<div class=\"lb c\" id=\"p2\" style=\"left:444px;top:-80px\"><div class=\"d\">6月25日・最高値</div><div class=\"v hi\">7万2366円</div></div>\n<div class=\"lb r\" id=\"p3\" style=\"right:0;top:270px\"><div class=\"d\">2026年末</div><div class=\"v bl\">6万1060円</div></div></div>",
+   "css": ".w{position:absolute;left:96px;top:640px;width:888px;height:520px}\n.ch{position:absolute;left:0;top:0;overflow:visible}\n.ch line{stroke:#F28C28;stroke-width:12;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}\n.ch circle{fill:#14213D;opacity:0}\n.lb{position:absolute;opacity:0;white-space:nowrap}\n.lb.c{transform:translateX(-50%)}\n.lb.r{text-align:right}\n.d{font-size:42px;font-weight:700;color:#5A6478}\n.v{font-size:60px;font-weight:900;color:#14213D}\n.v.hi{color:#14213D}.v.bl{color:#1F5BFF}",
+   "js": "const ez=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);const q=i=>document.getElementById(i);const b1=(__B[1]||3.0);\n__tick.push(t=>{const f=(i,s)=>{const g=ez((t-s)/0.4);q(i).style.opacity=g.toFixed(3);return g};\nf('c1',0.1);f('p1',0.15);q('l1').style.strokeDashoffset=(1-ez((t-0.4)/0.9)).toFixed(3);f('c2',1.2);f('p2',1.25);\nq('l2').style.strokeDashoffset=(1-ez((t-b1)/0.9)).toFixed(3);f('c3',b1+0.8);f('p3',b1+0.85);});",
+   "beats": [
+    {
+     "say": "6月には、7万2366円の最高値に。",
+     "reading": "ろくがつにわ、ななまんにせんさんびゃくろくじゅうろくえんの、たかねに。"
+    },
+    {
+     "say": "その後下がり、6万円前後で越年です。",
+     "reading": "そのご、さがり、ろくまんえん、ぜんごで、えつねんです。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "一般的な定義",
+   "term": "大納会",
+   "reading": "だいのうかい",
+   "icon": "calendar",
+   "beats": [
+    {
+     "say": "大納会は、その年最後の、取り引きの日のことです。",
+     "reading": "だいのうかいわ、そのとし、さいごの、とりひきの、ひの、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "ニッキン",
+   "label": "なぜ上がった？",
+   "label_icon": "key",
+   "bg": "sun",
+   "beats": [
+    {
+     "say": "AI需要と、半導体関連の業績拡大が、押し上げました。",
+     "reading": "エーアイじゅようと、はんどうたい、かんれんの、ぎょうせき、かくだいが、おしあげました。",
+     "kw": [
+      "AI需要と、",
+      {
+       "t": " *半導体* 関連の業績拡大が、",
+       "icon": "chip"
+      },
+      "押し上げました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 1,
+   "section": "経済｜株価",
+   "source": "ニッキン",
+   "label": "注意したい点",
+   "label_icon": "alert",
+   "bg": "violet",
+   "beats": [
+    {
+     "say": "後半は、AI投資の過熱感で、値動きが大きくなりました。",
+     "reading": "こうはんわ、エーアイとうしの、かねつかんで、ねうごきが、おおきく、なりました。",
+     "kw": [
+      "後半は、",
+      {
+       "t": " *AI投資* の過熱感で、",
+       "icon": "alert"
+      },
+      "値動きが大きくなりました"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "globe",
+   "mode": "route",
+   "open": true,
+   "story": 2,
+   "section": "経済｜銀行・インド",
+   "source": "NHK・ニッキン",
+   "title": "三井住友、 *インド* へ",
+   "from": [
+    "東京",
+    "日本"
+   ],
+   "from_at": [
+    139.69,
+    35.69
+   ],
+   "from_id": "392",
+   "to": [
+    "イエス銀行",
+    "インド"
+   ],
+   "to_at": [
+    72.88,
+    19.08
+   ],
+   "to_id": "356",
+   "chip": "coin",
+   "beats": [
+    {
+     "say": "2本目。三井住友が、インドのイエス銀行を、子会社にすると発表しました。",
+     "reading": "にほんめ。みついすみともが、インドの、イエスぎんこうを、こがいしゃに、すると、はっぴょうしました。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 2,
+   "section": "経済｜銀行・インド",
+   "source": "ニッキン",
+   "shots": [
+    {
+     "bg": "blue",
+     "icon": "coin",
+     "visual": "cards",
+     "kicker": "関連の投資額",
+     "big": "約 *1兆3000億円* ",
+     "size": 84
+    },
+    {
+     "bg": "navy",
+     "icon": "chart",
+     "icon2": "up",
+     "visual": "bars",
+     "kicker": "出資比率",
+     "big": "24.9%→ *62%以上* ",
+     "size": 88
+    }
+   ],
+   "beats": [
+    {
+     "say": "投資額は、これまでの出資も含め、約1兆3000億円。",
+     "reading": "とうしがくわ、これまでの、しゅっしも、ふくめ、やく、いっちょうさんぜんおくえん。"
+    },
+    {
+     "say": "出資比率を、62%以上に引き上げます。",
+     "reading": "しゅっしひりつを、ろくじゅうにパーセントいじょうに、ひきあげます。"
+    }
+   ]
+  },
+  {
+   "type": "term",
+   "story": 2,
+   "section": "経済｜銀行・インド",
+   "source": "一般的な定義",
+   "term": "子会社化",
+   "reading": "こがいしゃか",
+   "icon": "factory",
+   "beats": [
+    {
+     "say": "子会社化は、株式の過半数などを持ち、経営を支配することです。",
+     "reading": "こがいしゃかわ、かぶしきの、かはんすうなどを、もち、けいえいを、しはいする、ことです。"
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜銀行・インド",
+   "source": "NHK・ニッキン",
+   "label": "なぜインド？",
+   "label_icon": "key",
+   "bg": "mint",
+   "beats": [
+    {
+     "say": "成長が続くインドで、現地企業の資金需要を、取り込むねらいです。",
+     "reading": "せいちょうが、つづく、インドで、げんちきぎょうの、しきんじゅようを、とりこむ、ねらいです。",
+     "kw": [
+      "成長が続くインドで、",
+      {
+       "t": "現地企業の *資金需要* を、",
+       "icon": "coin"
+      },
+      "取り込むねらいです"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kw",
+   "story": 2,
+   "section": "経済｜銀行・インド",
+   "source": "ニッキン",
+   "label": "なぜ大事？",
+   "label_icon": "alert",
+   "bg": "blue",
+   "beats": [
+    {
+     "say": "インドで事業を広げたい日本企業が増える中での、大きな一歩です。",
+     "reading": "インドで、じぎょうを、ひろげたい、にほんきぎょうが、ふえる、なかでの、おおきな、いっぽです。",
+     "kw": [
+      "インドで事業を広げたい",
+      {
+       "t": " *日本企業* が増える中での、",
+       "icon": "globe"
+      },
+      "大きな一歩です"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "story": 0,
+   "section": "",
+   "source": "株探・ニッキン・NHK",
+   "title": "ここだけ *押さえる*",
+   "min_dur": 3.0,
+   "rows": [
+    {
+     "label": "日経平均の年末終値",
+     "state": "6万1060円",
+     "icon": "chart"
+    },
+    {
+     "label": "三井住友",
+     "state": "印イエス銀行を子会社化",
+     "icon": "key"
+    }
+   ],
+   "beats": [
+    {
+     "say": "きょうの2本、ここだけ押さえましょう。",
+     "reading": "きょうの、にほん、ここだけ、おさえましょう。"
+    }
+   ]
+  },
+  {
+   "type": "morph",
+   "story": 0,
+   "section": "",
+   "source": "",
+   "anchor_offset": 3,
+   "min_dur": 2.4,
+   "shots": [
+    {
+     "bg": "navy",
+     "icon": "dot",
+     "logo": true,
+     "tagline": "1日1分で社会がわかる",
+     "cta": "フォローして毎朝の習慣に"
+    }
+   ],
+   "beats": [
+    {
+     "say": "フォローして、毎朝の習慣に。"
+    }
+   ]
+  }
+ ]
+}
